@@ -16,7 +16,7 @@ header h1{margin:0 auto;max-width:900px;font-size:1.6rem;line-height:1.25}
 header p{margin:6px auto 0;max-width:900px;opacity:.85;font-size:.95rem}
 main{max-width:900px;margin:0 auto;padding:16px}
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:4px 0 14px}
-input[type=search]{flex:1;min-width:200px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem}
+input[type=search]{flex:1 1 100%;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem}
 .count{color:var(--muted);font-size:.9rem}
 select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem;margin-bottom:16px}
 button.more{margin-top:8px;background:var(--chip);color:var(--link);border:0;border-radius:8px;padding:8px 12px;font-size:.9rem;cursor:pointer}
@@ -43,7 +43,7 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
 </header>
 <main>
   <div class="tools">
-    <input type="search" id="q" placeholder="Search by author, title or journal" aria-label="Search">
+    <input type="search" id="q" placeholder="Search author, title or journal" aria-label="Search">
     <span class="count" id="count"></span>
   </div>
   <select id="who" aria-label="Author"><option value="">All authors</option></select>
