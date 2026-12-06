@@ -18,9 +18,8 @@ main{max-width:900px;margin:0 auto;padding:16px}
 .tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:4px 0 14px}
 input[type=search]{flex:1;min-width:200px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem}
 .count{color:var(--muted);font-size:.9rem}
-nav.index{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
-nav.index a{background:var(--chip);color:var(--ink);text-decoration:none;padding:4px 10px;border-radius:999px;font-size:.88rem}
-nav.index a span{color:var(--muted);margin-left:4px}
+select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem;margin-bottom:16px}
+button.more{margin-top:8px;background:var(--chip);color:var(--link);border:0;border-radius:8px;padding:8px 12px;font-size:.9rem;cursor:pointer}
 section.author{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px;scroll-margin-top:12px}
 section.author h2{margin:0 0 8px;font-size:1.15rem}
 section.author h2 small{color:var(--muted);font-weight:normal;font-size:.85rem;margin-left:6px}
@@ -47,7 +46,7 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
     <input type="search" id="q" placeholder="Search by author, title or journal" aria-label="Search">
     <span class="count" id="count"></span>
   </div>
-  <nav class="index" id="index" aria-label="Authors"></nav>
+  <select id="who" aria-label="Author"><option value="">All authors</option></select>
   <div id="list"></div>
 </main>
 <p class="disclaimer">Unofficial list. This page is not affiliated with, maintained by or endorsed by the University of British Columbia or its Division of Infectious Diseases. For official information visit <a href="https://id.med.ubc.ca/">id.med.ubc.ca</a>.</p>
@@ -57,34 +56,50 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const surname = n => n.trim().split(/\s+/).pop();
 const slug = n => n.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-");
 let pubs = [];
+const SINCE = 2020, YEAR_AGO = Date.now() / 1000 - 365 * 86400;
+const expanded = new Set();
+function fillAuthors() {
+  const by = {};
+  for (const p of pubs) for (const a of p.authors) by[a] = (by[a] || 0) + 1;
+  const sel = document.getElementById("who");
+  sel.innerHTML = '<option value="">All authors</option>' + Object.keys(by)
+    .sort((a, b) => surname(a).localeCompare(surname(b)) || a.localeCompare(b))
+    .map(n => `<option value="${esc(n)}">${esc(n)} (${by[n]})</option>`).join("");
+}
 function render() {
   const q = document.getElementById("q").value.trim().toLowerCase();
+  const who = document.getElementById("who").value;
   const by = {};
   for (const p of pubs) {
     const hay = (p.title + " " + (p.journal || "") + " " + p.authors.join(" ")).toLowerCase();
     for (const a of p.authors) {
+      if (who && a !== who) continue;
       if (q && !hay.includes(q) && !a.toLowerCase().includes(q)) continue;
       (by[a] ||= []).push(p);
     }
   }
   const names = Object.keys(by).sort((a, b) => surname(a).localeCompare(surname(b)) || a.localeCompare(b));
-  document.getElementById("index").innerHTML = names.map(n =>
-    `<a href="#${slug(n)}">${esc(n)}<span>${by[n].length}</span></a>`).join("");
   const shown = new Set(names.flatMap(n => by[n]));
   document.getElementById("count").textContent = `${shown.size} paper${shown.size === 1 ? "" : "s"} · ${names.length} author${names.length === 1 ? "" : "s"}`;
   document.getElementById("list").innerHTML = names.length ? names.map(n => {
-    const items = by[n].slice().sort((a, b) => b.posted - a.posted).map(p => {
+    const all = by[n].slice().sort((a, b) => b.posted - a.posted);
+    const open = expanded.has(n) || who === n;
+    const initial = Math.max(3, all.filter(p => p.posted >= YEAR_AGO).length);
+    const items = (open ? all : all.slice(0, initial)).map(p => {
       const others = p.authors.filter(x => x !== n);
       const meta = [p.journal ? `<em>${esc(p.journal)}</em>` : "", p.year || "",
                     others.length ? "with " + others.map(esc).join(", ") : ""].filter(Boolean).join(" · ");
       return `<li><a class="t" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title || p.link)}</a>` +
              (meta ? `<div class="meta">${meta}</div>` : "") + `</li>`;
     }).join("");
-    return `<section class="author" id="${slug(n)}"><h2>${esc(n)}<small>${by[n].length} paper${by[n].length === 1 ? "" : "s"}</small></h2><ul>${items}</ul></section>`;
+    const rest = all.length - initial;
+    const btn = !open && rest > 0 ? `<button class="more" data-n="${esc(n)}">Show all ${all.length} papers</button>` : "";
+    return `<section class="author" id="${slug(n)}"><h2>${esc(n)}<small>${all.length} paper${all.length === 1 ? "" : "s"} since Jan ${SINCE}</small></h2><ul>${items}</ul>${btn}</section>`;
   }).join("") : `<p class="empty">No matching papers.</p>`;
 }
 fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
-  pubs = d;
+  pubs = d.filter(p => !p.year || p.year >= SINCE);
+  fillAuthors();
   const last = Math.max(...pubs.map(p => p.posted));
   if (isFinite(last)) document.getElementById("foot").insertAdjacentText("beforeend",
     " Last updated " + new Date(last * 1000).toLocaleDateString("en-CA", {year: "numeric", month: "long", day: "numeric"}) + ".");
@@ -92,6 +107,11 @@ fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 }).catch(() => { document.getElementById("list").innerHTML = '<p class="empty">Could not load the list.</p>'; });
 document.getElementById("q").addEventListener("input", render);
+document.getElementById("who").addEventListener("change", () => { render(); window.scrollTo(0, 0); });
+document.getElementById("list").addEventListener("click", e => {
+  const b = e.target.closest("button.more");
+  if (b) { expanded.add(b.dataset.n); render(); }
+});
 </script>
 </body>
 </html>
