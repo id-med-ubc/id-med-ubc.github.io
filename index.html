@@ -68,7 +68,7 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
   <div id="list"></div>
 </main>
 <p class="disclaimer">Unofficial list. This page is not affiliated with, maintained by, or endorsed by the University of British Columbia or its Division of Infectious Diseases. For official information visit <a href="https://id.med.ubc.ca/">id.med.ubc.ca</a>.</p>
-<footer id="foot">Compiled from Google Scholar alerts and PubMed (papers since January 2020). Only UBC ID and medical microbiology authors are listed with each paper; each paper links to the journal.</footer>
+<footer id="foot">Impact = the journal's average citations per paper over two years, from OpenAlex (an open stand-in for the impact factor, not the official Clarivate figure). Compiled from Google Scholar alerts and PubMed (papers since January 2020). Only UBC ID and medical microbiology authors are listed with each paper; each paper links to the journal.</footer>
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const surname = n => n.trim().split(/\s+/).pop();
@@ -92,7 +92,7 @@ const DIRS = {
   author: [["asc", "A to Z"], ["desc", "Z to A"]],
   count: [["desc", "Most to least"], ["asc", "Least to most"]],
   date: [["desc", "Newest to oldest"], ["asc", "Oldest to newest"]],
-  journal: [["asc", "A to Z"], ["desc", "Z to A"]],
+  journal: [["asc", "A to Z"], ["desc", "Z to A"], ["impdesc", "Highest to lowest impact"], ["impasc", "Lowest to highest impact"]],
   journalcount: [["desc", "Most to least"], ["asc", "Least to most"]],
   collab: [["desc", "Most to least UBC authors"], ["asc", "Least to most UBC authors"]],
   oa: [["desc", "Newest to oldest"], ["asc", "Oldest to newest"]],
@@ -149,18 +149,26 @@ function render() {
   } else if (sort === "journal" || sort === "journalcount") {
     // PubMed and Crossref spell journals differently ("Open forum infectious diseases" vs
     // "Open Forum Infectious Diseases"; "... : ASHE"), so group on a folded name
-    const by = {}, label = {};
+    const by = {}, label = {}, imp = {};
     const caps = t => (t.match(/[A-Z]/g) || []).length;
     for (const p of hits) {
       const name = (p.journal || "Other").replace(/\s*:\s*[^:]*$/, "").replace(/^the\s+/i, "").trim() || "Other";
       const k = name.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, " ").trim();
       (by[k] ||= []).push(p);
       if (!label[k] || caps(name) > caps(label[k])) label[k] = name;
+      if (p.impact != null) imp[k] = Math.max(imp[k] ?? 0, p.impact);
     }
     const keys = Object.keys(by).sort();
-    if (sort === "journalcount") keys.sort((a, b) => desc ? by[b].length - by[a].length : by[a].length - by[b].length);
+    const dir = $("dir").value;
+    if (dir === "impdesc" || dir === "impasc") keys.sort((a, b) => {
+      const x = imp[a] ?? -1, y = imp[b] ?? -1;  // journals without a score go last
+      if (x < 0 || y < 0) return y - x;
+      return dir === "impdesc" ? y - x : x - y;
+    });
+    else if (sort === "journalcount") keys.sort((a, b) => desc ? by[b].length - by[a].length : by[a].length - by[b].length);
     else if (desc) keys.reverse();
-    html = keys.map(k => section("j:" + k, label[k], by[k], plural(by[k].length, "paper"), undefined, false)).join("");
+    html = keys.map(k => section("j:" + k, label[k], by[k], plural(by[k].length, "paper") +
+      (imp[k] != null ? ` · impact ${imp[k].toFixed(1)}` : ""), undefined, false)).join("");
   } else {
     const by = {};
     for (const p of hits) for (const a of p.authors) if (authorOk(a)) (by[a] ||= []).push(p);
