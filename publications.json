@@ -2342,8 +2342,7 @@
   "key": "pmid:42150112",
   "posted": 1779062400,
   "authors": [
-   "David Forrest",
-   "Steven Reynolds"
+   "David Forrest"
   ],
   "link": "https://doi.org/10.1001/jama.2026.6025",
   "title": "4% Tetrasodium EDTA to Prevent Central Venous Access Device-Associated Complications: A Randomized Clinical Trial",
@@ -3024,7 +3023,6 @@
   "posted": 1775606400,
   "authors": [
    "Shazia Masud",
-   "Steven Reynolds",
    "Diana Whellams"
   ],
   "link": "https://doi.org/10.1186/s13054-026-06008-7",
@@ -4983,21 +4981,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
- },
- {
-  "key": "pmid:41248372",
-  "posted": 1763337600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1136/bmjopen-2025-105227",
-  "title": "Frailty and the risk of ICU-acquired infections in a randomised trial: a protocol and statistical analysis plan",
-  "journal": "BMJ open",
-  "year": 2025,
-  "doi": "10.1136/bmjopen-2025-105227",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
  },
  {
   "key": "pmid:41245385",
@@ -7453,21 +7436,6 @@
   "impact": 2.9
  },
  {
-  "key": "pmid:40366956",
-  "posted": 1747180800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1080/17434440.2025.2504454",
-  "title": "Diaphragm neurostimulation in mechanical ventilation: current status and future prospects",
-  "journal": "Expert review of medical devices",
-  "year": 2025,
-  "doi": "10.1080/17434440.2025.2504454",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.6
- },
- {
   "key": "pmid:40359211",
   "posted": 1747094400,
   "authors": [
@@ -8150,21 +8118,6 @@
   "impact": 7.6
  },
  {
-  "key": "pmid:40081855",
-  "posted": 1741910400,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1136/bmjoq-2024-003164",
-  "title": "Transitioning from night to day transplants: changing the transplant culture for optimisation through a province-wide quality improvement initiative",
-  "journal": "BMJ open quality",
-  "year": 2025,
-  "doi": "10.1136/bmjoq-2024-003164",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.5
- },
- {
   "key": "pmid:40080919",
   "posted": 1741910400,
   "authors": [
@@ -8285,21 +8238,6 @@
   "impact": 4.1
  },
  {
-  "key": "pmid:40043207",
-  "posted": 1741132800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1164/rccm.202407-1483OC",
-  "title": "Continuous On-Demand Diaphragm Neurostimulation to Prevent Diaphragm Inactivity During Mechanical Ventilation: A Phase 1 Clinical Trial (STIMULUS)",
-  "journal": "American journal of respiratory and critical care medicine",
-  "year": 2025,
-  "doi": "10.1164/rccm.202407-1483OC",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 0.7
- },
- {
   "key": "pmid:40043191",
   "posted": 1741132800,
   "authors": [
@@ -8328,21 +8266,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.0
- },
- {
-  "key": "pmid:40024529",
-  "posted": 1740960000,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1016/j.cmi.2025.02.033",
-  "title": "Investigator-initiated randomized clinical trials in infectious diseases: the BALANCE experience",
-  "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
-  "year": 2025,
-  "doi": "10.1016/j.cmi.2025.02.033",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.0
  },
  {
   "key": "pmid:40018107",
@@ -9653,8 +9576,7 @@
   "posted": 1732060800,
   "authors": [
    "Jennifer Grant",
-   "Clement Kwok",
-   "Steven Reynolds"
+   "Clement Kwok"
   ],
   "link": "https://doi.org/10.1056/NEJMoa2404991",
   "title": "Antibiotic Treatment for 7 versus 14 Days in Patients with Bloodstream Infections",
@@ -9679,21 +9601,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 3.1
- },
- {
-  "key": "pmid:39558091",
-  "posted": 1731974400,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1038/s43856-024-00662-0",
-  "title": "Restoring brain connectivity by phrenic nerve stimulation in sedated and mechanically ventilated patients",
-  "journal": "Communications medicine",
-  "year": 2024,
-  "doi": "10.1038/s43856-024-00662-0",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 10.0
  },
  {
   "key": "pmid:39539468",
@@ -10250,7 +10157,6 @@
   "posted": 1727308800,
   "authors": [
    "David Forrest",
-   "Steven Reynolds",
    "Alastair Teale"
   ],
   "link": "https://doi.org/10.1093/cid/ciae306",
@@ -10412,21 +10318,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.2
- },
- {
-  "key": "pmid:39262337",
-  "posted": 1726099200,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1152/japplphysiol.00884.2023",
-  "title": "Transvenous phrenic nerve stimulation reduces diaphragm injury during controlled mechanical ventilation in a preclinical model of ARDS",
-  "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
-  "year": 2024,
-  "doi": "10.1152/japplphysiol.00884.2023",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
  },
  {
   "key": "pmid:39260880",
@@ -11315,8 +11206,7 @@
   "key": "pmid:38875111",
   "posted": 1718323200,
   "authors": [
-   "David Forrest",
-   "Steven Reynolds"
+   "David Forrest"
   ],
   "link": "https://doi.org/10.1056/NEJMoa2404245",
   "title": "Stress Ulcer Prophylaxis during Invasive Mechanical Ventilation",
@@ -13423,21 +13313,6 @@
   "impact": 7.0
  },
  {
-  "key": "pmid:38088791",
-  "posted": 1702425600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1097/ALN.0000000000004873",
-  "title": "An Initial Investigation of Diaphragm Neurostimulation in Patients with Acute Respiratory Distress Syndrome",
-  "journal": "Anesthesiology",
-  "year": 2024,
-  "doi": "10.1097/ALN.0000000000004873",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.5
- },
- {
   "key": "pmid:38081051",
   "posted": 1702252800,
   "authors": [
@@ -13892,21 +13767,6 @@
   "impact": 2.5
  },
  {
-  "key": "pmid:37903857",
-  "posted": 1698710400,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1038/s41746-023-00950-4",
-  "title": "A randomized, clinical trial investigating the use of a digital intervention to reduce delirium-associated agitation",
-  "journal": "NPJ digital medicine",
-  "year": 2023,
-  "doi": "10.1038/s41746-023-00950-4",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 28.1
- },
- {
   "key": "pmid:37903523",
   "posted": 1698710400,
   "authors": [
@@ -14353,21 +14213,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 0.6
- },
- {
-  "key": "pmid:37824460",
-  "posted": 1697068800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1371/journal.pone.0289938",
-  "title": "Locking solutions for prevention of central venous access device complications in the adult critical care population: A systematic review",
-  "journal": "PloS one",
-  "year": 2023,
-  "doi": "10.1371/journal.pone.0289938",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.4
  },
  {
   "key": "pmid:37816653",
@@ -15538,21 +15383,6 @@
   "impact": 2.6
  },
  {
-  "key": "pmid:37360340",
-  "posted": 1687737600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.3389/fneur.2023.1179243",
-  "title": "Meta-analysis of serological biomarkers at hospital admission for the likelihood of developing delirium during hospitalization",
-  "journal": "Frontiers in neurology",
-  "year": 2023,
-  "doi": "10.3389/fneur.2023.1179243",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.2
- },
- {
   "key": "pmid:37342314",
   "posted": 1687305600,
   "authors": [
@@ -16068,21 +15898,6 @@
   "impact": 5.2
  },
  {
-  "key": "pmid:37227182",
-  "posted": 1684972800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1152/japplphysiol.00547.2022",
-  "title": "Transvenous stimulation yields exposure-dependent protection from ventilator-induced diaphragm atrophy",
-  "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
-  "year": 2023,
-  "doi": "10.1152/japplphysiol.00547.2022",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.7
- },
- {
   "key": "pmid:37224160",
   "posted": 1684886400,
   "authors": [
@@ -16126,21 +15941,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
- },
- {
-  "key": "pmid:37215178",
-  "posted": 1684713600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.3389/fphys.2023.1182505",
-  "title": "Phrenic nerve stimulation mitigates hippocampal and brainstem inflammation in an ARDS model",
-  "journal": "Frontiers in physiology",
-  "year": 2023,
-  "doi": "10.3389/fphys.2023.1182505",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.3
  },
  {
   "key": "pmid:37210310",
@@ -16499,21 +16299,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.9
- },
- {
-  "key": "pmid:37056575",
-  "posted": 1681516800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.29390/cjrt-2022-075",
-  "title": "Risk factors for ventilator-induced-lung injury develop three to five times faster after a single episode of lung injury",
-  "journal": "Canadian journal of respiratory therapy : CJRT = Revue canadienne de la therapie respiratoire : RCTR",
-  "year": 2023,
-  "doi": "10.29390/cjrt-2022-075",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.1
  },
  {
   "key": "pmid:37054913",
@@ -17483,21 +17268,6 @@
   "impact": 2.0
  },
  {
-  "key": "pmid:36682909",
-  "posted": 1674432000,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1016/j.jcrc.2023.154254",
-  "title": "Clostridioides difficile infection in mechanically ventilated critically ill patients: A nested cohort study",
-  "journal": "Journal of critical care",
-  "year": 2023,
-  "doi": "10.1016/j.jcrc.2023.154254",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.1
- },
- {
   "key": "pmid:36674005",
   "posted": 1674345600,
   "authors": [
@@ -17772,21 +17542,6 @@
   "impact": 8.9
  },
  {
-  "key": "pmid:36601565",
-  "posted": 1672963200,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1097/CCE.0000000000000820",
-  "title": "Diaphragm Neurostimulation Mitigates Ventilation-Associated Brain Injury in a Preclinical Acute Respiratory Distress Syndrome Model",
-  "journal": "Critical care explorations",
-  "year": 2022,
-  "doi": "10.1097/CCE.0000000000000820",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.5
- },
- {
   "key": "pmid:36597285",
   "posted": 1672876800,
   "authors": [
@@ -18009,21 +17764,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
- },
- {
-  "key": "pmid:36529746",
-  "posted": 1671408000,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1186/s40001-022-00932-4",
-  "title": "Diaphragm neurostimulation reduces mechanical power and mitigates brain injury associated with MV and ARDS",
-  "journal": "European journal of medical research",
-  "year": 2022,
-  "doi": "10.1186/s40001-022-00932-4",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.4
  },
  {
   "key": "pmid:36524023",
@@ -18633,21 +18373,6 @@
   "impact": 3.9
  },
  {
-  "key": "pmid:36306232",
-  "posted": 1667001600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.12968/bjon.2022.31.19.S16",
-  "title": "Central venous access device locking practices in the adult critical care setting: a single-centre, observational study establishing duration of locking per catheter lumen",
-  "journal": "British journal of nursing (Mark Allen Publishing)",
-  "year": 2022,
-  "doi": "10.12968/bjon.2022.31.19.S16",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.2
- },
- {
   "key": "pmid:36286520",
   "posted": 1666828800,
   "authors": [
@@ -18787,21 +18512,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
- },
- {
-  "key": "pmid:36227168",
-  "posted": 1665705600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1152/japplphysiol.00486.2022",
-  "title": "Negative-pressure-assisted ventilation lowers driving pressure and mechanical power in an ARDS model",
-  "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
-  "year": 2022,
-  "doi": "10.1152/japplphysiol.00486.2022",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
  },
  {
   "key": "pmid:36223119",
@@ -19288,21 +18998,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
- },
- {
-  "key": "pmid:36042488",
-  "posted": 1661904000,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1186/s13063-022-06671-5",
-  "title": "Control of Line Complications with KiteLock (CLiCK) in the critical care unit: study protocol for a multi-center, cluster-randomized, double-blinded, crossover trial investigating the effect of a novel locking fluid on central line complications in the critical care population",
-  "journal": "Trials",
-  "year": 2022,
-  "doi": "10.1186/s13063-022-06671-5",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.9
  },
  {
   "key": "pmid:36038707",
@@ -20322,21 +20017,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.9
- },
- {
-  "key": "pmid:35688479",
-  "posted": 1654905600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1136/bmj.o1438",
-  "title": "The resilience myth",
-  "journal": "BMJ (Clinical research ed.)",
-  "year": 2022,
-  "doi": "10.1136/bmj.o1438",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.4
  },
  {
   "key": "pmid:35680501",
@@ -22353,21 +22033,6 @@
   "impact": 4.6
  },
  {
-  "key": "pmid:34978976",
-  "posted": 1641254400,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1164/rccm.202111-2512LE",
-  "title": "Reply to Salimi et al.: Stimulating Neural Pathways to Reduce Mechanical Ventilation-associated Neurocognitive Dysfunction",
-  "journal": "American journal of respiratory and critical care medicine",
-  "year": 2022,
-  "doi": "10.1164/rccm.202111-2512LE",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 0.7
- },
- {
   "key": "pmid:34954716",
   "posted": 1640563200,
   "authors": [
@@ -23864,21 +23529,6 @@
   "impact": 5.8
  },
  {
-  "key": "pmid:34546300",
-  "posted": 1632268800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1001/jama.2021.13355",
-  "title": "Effect of Probiotics on Incident Ventilator-Associated Pneumonia in Critically Ill Patients: A Randomized Clinical Trial",
-  "journal": "JAMA",
-  "year": 2021,
-  "doi": "10.1001/jama.2021.13355",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 10.2
- },
- {
   "key": "pmid:34534564",
   "posted": 1631923200,
   "authors": [
@@ -24030,21 +23680,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.9
- },
- {
-  "key": "pmid:34491883",
-  "posted": 1631059200,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1164/rccm.202101-0076OC",
-  "title": "Transvenous Diaphragm Neurostimulation Mitigates Ventilation-associated Brain Injury",
-  "journal": "American journal of respiratory and critical care medicine",
-  "year": 2021,
-  "doi": "10.1164/rccm.202101-0076OC",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 0.7
  },
  {
   "key": "pmid:34492699",
@@ -25042,21 +24677,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.8
- },
- {
-  "key": "pmid:34110233",
-  "posted": 1623369600,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1152/japplphysiol.00119.2021",
-  "title": "Diaphragm neurostimulation during mechanical ventilation reduces atelectasis and transpulmonary plateau pressure, preserving lung homogeneity and P ⁢ a O ⁢ 2 / F ⁢ I O 2 ",
-  "journal": "Journal of applied physiology (Bethesda, Md. : 1985)",
-  "year": 2021,
-  "doi": "10.1152/japplphysiol.00119.2021",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
  },
  {
   "key": "pmid:34103409",
@@ -26318,21 +25938,6 @@
   "impact": 3.2
  },
  {
-  "key": "pmid:33691752",
-  "posted": 1615507200,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1186/s13054-021-03521-9",
-  "title": "Systematic review of cognitive impairment and brain insult after mechanical ventilation",
-  "journal": "Critical care (London, England)",
-  "year": 2021,
-  "doi": "10.1186/s13054-021-03521-9",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 10.6
- },
- {
   "key": "pmid:33692091",
   "posted": 1615507200,
   "authors": [
@@ -26391,21 +25996,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 1.1
- },
- {
-  "key": "pmid:33658581",
-  "posted": 1614902400,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1038/s41598-021-84440-1",
-  "title": "Brain injury after 50 h of lung-protective mechanical ventilation in a preclinical model",
-  "journal": "Scientific reports",
-  "year": 2021,
-  "doi": "10.1038/s41598-021-84440-1",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.6
  },
  {
   "key": "pmid:33655231",
@@ -28856,21 +28446,6 @@
   "impact": 6.3
  },
  {
-  "key": "pmid:32639469",
-  "posted": 1594252800,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1097/PCC.0000000000002397",
-  "title": "International Survey on Determinants of Antibiotic Duration and Discontinuation in Pediatric Critically Ill Patients",
-  "journal": "Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies",
-  "year": 2020,
-  "doi": "10.1097/PCC.0000000000002397",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.9
- },
- {
   "key": "pmid:32628679",
   "posted": 1594080000,
   "authors": [
@@ -29547,21 +29122,6 @@
   "journal": "BMJ open",
   "year": 2020,
   "doi": "10.1136/bmjopen-2019-033649",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
- },
- {
-  "key": "pmid:32398341",
-  "posted": 1589414400,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1136/bmjopen-2020-038300",
-  "title": "Bacteremia Antibiotic Length Actually Needed for Clinical Effectiveness (BALANCE) randomised clinical trial: study protocol",
-  "journal": "BMJ open",
-  "year": 2020,
-  "doi": "10.1136/bmjopen-2020-038300",
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
@@ -30661,21 +30221,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.1
- },
- {
-  "key": "pmid:31941546",
-  "posted": 1579219200,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1186/s13063-019-4033-9",
-  "title": "A pilot randomized controlled trial of 7 versus 14 days of antibiotic treatment for bloodstream infection on non-intensive care versus intensive care wards",
-  "journal": "Trials",
-  "year": 2020,
-  "doi": "10.1186/s13063-019-4033-9",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.9
  },
  {
   "key": "pmid:31937260",
