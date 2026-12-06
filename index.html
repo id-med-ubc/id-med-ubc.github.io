@@ -176,6 +176,12 @@ function render() {
   $("list").innerHTML = html || `<p class="empty">No matching papers.</p>`;
 }
 fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+  // Show the year a paper came out online: journals often date the print issue a year
+  // ahead (a Dec 2026 paper in a "2027" issue), which split the year headings (Dec 6, 2026)
+  for (const p of d) if (p.posted) {
+    const online = new Date(p.posted * 1000).getUTCFullYear();
+    if (!p.year || p.year > online) p.year = online;
+  }
   pubs = d.filter(p => !p.year || p.year >= SINCE || p.authors.some(a => KEEP_OLDER.includes(a)));
   fillDirs(savedDir);
   const last = Math.max(...pubs.map(p => p.posted));
