@@ -58,6 +58,7 @@ const slug = n => n.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-");
 let pubs = [];
 const SINCE = 2020, YEAR_AGO = Date.now() / 1000 - 365 * 86400;
 const expanded = new Set();
+const KEEP_OLDER = ["David Harris"];  // shows his earlier papers too (David, Dec 6, 2026)
 function fillAuthors() {
   const by = {};
   for (const p of pubs) for (const a of p.authors) by[a] = (by[a] || 0) + 1;
@@ -93,12 +94,13 @@ function render() {
              (meta ? `<div class="meta">${meta}</div>` : "") + `</li>`;
     }).join("");
     const rest = all.length - initial;
+    const since = all.filter(p => !p.year || p.year >= SINCE).length;
     const btn = !open && rest > 0 ? `<button class="more" data-n="${esc(n)}">Show all ${all.length} papers</button>` : "";
-    return `<section class="author" id="${slug(n)}"><h2>${esc(n)}<small>${all.length} paper${all.length === 1 ? "" : "s"} since Jan ${SINCE}</small></h2><ul>${items}</ul>${btn}</section>`;
+    return `<section class="author" id="${slug(n)}"><h2>${esc(n)}<small>${since} paper${since === 1 ? "" : "s"} since Jan ${SINCE}${since < all.length ? ` · ${all.length} in total` : ""}</small></h2><ul>${items}</ul>${btn}</section>`;
   }).join("") : `<p class="empty">No matching papers.</p>`;
 }
 fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
-  pubs = d.filter(p => !p.year || p.year >= SINCE);
+  pubs = d.filter(p => !p.year || p.year >= SINCE || p.authors.some(a => KEEP_OLDER.includes(a)));
   fillAuthors();
   const last = Math.max(...pubs.map(p => p.posted));
   if (isFinite(last)) document.getElementById("foot").insertAdjacentText("beforeend",
