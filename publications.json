@@ -87,21 +87,6 @@
   "impact": 4.0
  },
  {
-  "key": "pmid:43126537",
-  "posted": 1796169600,
-  "authors": [
-   "David Patrick"
-  ],
-  "link": "https://doi.org/10.1136/bmjopen-2025-115150",
-  "title": "Sequelae and death following enteric infection in British Columbia, Canada: a retrospective population-based cohort study",
-  "journal": "BMJ open",
-  "year": 2026,
-  "doi": "10.1136/bmjopen-2025-115150",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
- },
- {
   "key": "pmid:43122091",
   "posted": 1796169600,
   "authors": [
@@ -272,7 +257,8 @@
   "authors": [
    "Chelsea Elwood",
    "Manish Sadarangani",
-   "Deb Money"
+   "Deb Money",
+   "Jeffrey Wong"
   ],
   "link": "https://www.sciencedirect.com/science/article/pii/S0264410X26011746",
   "title": "Differences in patient attitudes on respiratory syncytial virus immunization among Canadian jurisdictions with and without publicly funded universal nirsevimab programs",
@@ -356,16 +342,16 @@
   "impact": 2.5
  },
  {
-  "key": "pmid:43062047",
+  "key": "pmid:43062965",
   "posted": 1795132800,
   "authors": [
    "Valéry Lavergne"
   ],
-  "link": "https://doi.org/10.1093/cid/ciag430",
-  "title": "2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients",
+  "link": "https://doi.org/10.1093/cid/ciag433",
+  "title": "2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients - Liver, Kidney and Pancreas Transplant Recipients",
   "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
   "year": 2026,
-  "doi": "10.1093/cid/ciag430",
+  "doi": "10.1093/cid/ciag433",
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
@@ -386,16 +372,16 @@
   "impact": 7.0
  },
  {
-  "key": "pmid:43062965",
+  "key": "pmid:43062047",
   "posted": 1795132800,
   "authors": [
    "Valéry Lavergne"
   ],
-  "link": "https://doi.org/10.1093/cid/ciag433",
-  "title": "2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients - Liver, Kidney and Pancreas Transplant Recipients",
+  "link": "https://doi.org/10.1093/cid/ciag430",
+  "title": "2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients",
   "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
   "year": 2026,
-  "doi": "10.1093/cid/ciag433",
+  "doi": "10.1093/cid/ciag430",
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
@@ -635,7 +621,7 @@
   "key": "pmid:42964964",
   "posted": 1793404800,
   "authors": [
-   "Josh Douglas"
+   "James Douglas"
   ],
   "link": "https://doi.org/10.4212/cjhp.3898",
   "title": "Discordance in Rates of Central Line-Associated Bloodstream Infection in the Intensive Care Unit (CLABSI-ID Study)",
@@ -1162,21 +1148,6 @@
   "impact": 3.1
  },
  {
-  "key": "pmid:42756604",
-  "posted": 1789689600,
-  "authors": [
-   "Michael Hawkes"
-  ],
-  "link": "https://doi.org/10.1136/bmjph-2026-005434",
-  "title": "Pilot implementation of 'outsourced oxygen to the bedside' models in five countries: a mixed methods impact assessment",
-  "journal": "BMJ public health",
-  "year": 2026,
-  "doi": "10.1136/bmjph-2026-005434",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.8
- },
- {
   "key": "pmid:42756163",
   "posted": 1789689600,
   "authors": [
@@ -1190,6 +1161,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.9
+ },
+ {
+  "key": "pmid:42756604",
+  "posted": 1789689600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1136/bmjph-2026-005434",
+  "title": "Pilot implementation of 'outsourced oxygen to the bedside' models in five countries: a mixed methods impact assessment",
+  "journal": "BMJ public health",
+  "year": 2026,
+  "doi": "10.1136/bmjph-2026-005434",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.8
  },
  {
   "key": "pmid:42751056",
@@ -2024,7 +2010,9 @@
   "key": "doi.org/10.1056/nejmoa2506905",
   "posted": 1781766000,
   "authors": [
-   "David Harris"
+   "David Harris",
+   "Kevin Afra",
+   "Jennifer Grant"
   ],
   "link": "https://doi.org/10.1056/nejmoa2506905",
   "title": "Cefazolin for Methicillin-Susceptible Staphylococcus aureus Bacteremia",
@@ -2491,6 +2479,21 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:42111963",
+  "posted": 1778457600,
+  "authors": [
+   "Daniel Leung"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofag226",
+  "title": "Development and External Validation of a Prognostic Prediction Model for Hospitalization in SARS-CoV-2-Infected Ambulatory Patients",
+  "journal": "Open forum infectious diseases",
+  "year": 2026,
+  "doi": "10.1093/ofid/ofag226",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
+ },
+ {
   "key": "pmid:42111969",
   "posted": 1778457600,
   "authors": [
@@ -2506,21 +2509,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.6
- },
- {
-  "key": "pmid:42111963",
-  "posted": 1778457600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1093/ofid/ofag226",
-  "title": "Development and External Validation of a Prognostic Prediction Model for Hospitalization in SARS-CoV-2-Infected Ambulatory Patients",
-  "journal": "Open forum infectious diseases",
-  "year": 2026,
-  "doi": "10.1093/ofid/ofag226",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
  },
  {
   "key": "pmid:42110881",
@@ -2678,22 +2666,6 @@
   "impact": 6.6
  },
  {
-  "key": "pmid:42053343",
-  "posted": 1777420800,
-  "authors": [
-   "Julie Bettinger",
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.1080/21645515.2026.2664323",
-  "title": "Safety of COVID-19 and influenza vaccines in children and adolescents with immunocompromised or autoimmune conditions: Findings from the Canadian National Vaccine Safety (CANVAS) network",
-  "journal": "Human vaccines & immunotherapeutics",
-  "year": 2026,
-  "doi": "10.1080/21645515.2026.2664323",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.8
- },
- {
   "key": "pmid:42049262",
   "posted": 1777420800,
   "authors": [
@@ -2708,6 +2680,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.5
+ },
+ {
+  "key": "pmid:42053343",
+  "posted": 1777420800,
+  "authors": [
+   "Julie Bettinger",
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1080/21645515.2026.2664323",
+  "title": "Safety of COVID-19 and influenza vaccines in children and adolescents with immunocompromised or autoimmune conditions: Findings from the Canadian National Vaccine Safety (CANVAS) network",
+  "journal": "Human vaccines & immunotherapeutics",
+  "year": 2026,
+  "doi": "10.1080/21645515.2026.2664323",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.8
  },
  {
   "key": "pmid:42048598",
@@ -2726,21 +2714,6 @@
   "impact": 4.8
  },
  {
-  "key": "pmid:42038620",
-  "posted": 1777248000,
-  "authors": [
-   "Kevin Afra"
-  ],
-  "link": "https://doi.org/10.1017/ash.2026.10322",
-  "title": "Piperacillin-tazobactam tolerability in patients with a labeled penicillin allergy (PIPPEN)",
-  "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
-  "year": 2026,
-  "doi": "10.1017/ash.2026.10322",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.1
- },
- {
   "key": "pmid:42038634",
   "posted": 1777248000,
   "authors": [
@@ -2751,6 +2724,21 @@
   "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
   "year": 2026,
   "doi": "10.1017/ash.2026.10359",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.1
+ },
+ {
+  "key": "pmid:42038620",
+  "posted": 1777248000,
+  "authors": [
+   "Kevin Afra"
+  ],
+  "link": "https://doi.org/10.1017/ash.2026.10322",
+  "title": "Piperacillin-tazobactam tolerability in patients with a labeled penicillin allergy (PIPPEN)",
+  "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+  "year": 2026,
+  "doi": "10.1017/ash.2026.10322",
   "source": "pubmed",
   "oa": true,
   "impact": 1.1
@@ -4408,6 +4396,21 @@
   "impact": 6.6
  },
  {
+  "key": "pmid:41419448",
+  "posted": 1766188800,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaf462",
+  "title": "Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2026,
+  "doi": "10.1093/cid/ciaf462",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 7.0
+ },
+ {
   "key": "pmid:41419214",
   "posted": 1766188800,
   "authors": [
@@ -4435,21 +4438,6 @@
   "doi": "10.1093/cid/ciaf460",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
- },
- {
-  "key": "pmid:41419448",
-  "posted": 1766188800,
-  "authors": [
-   "Valéry Lavergne"
-  ],
-  "link": "https://doi.org/10.1093/cid/ciaf462",
-  "title": "Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI",
-  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
-  "year": 2026,
-  "doi": "10.1093/cid/ciaf462",
-  "source": "pubmed",
-  "oa": false,
   "impact": 7.0
  },
  {
@@ -5196,21 +5184,6 @@
   "impact": 2.7
  },
  {
-  "key": "pmid:41165318",
-  "posted": 1761782400,
-  "authors": [
-   "Michael Hawkes"
-  ],
-  "link": "https://doi.org/10.1097/OLQ.0000000000002269",
-  "title": "Serologic Follow-Up of Infants Exposed to Maternal Syphilis During Pregnancy",
-  "journal": "Sexually transmitted diseases",
-  "year": 2026,
-  "doi": "10.1097/OLQ.0000000000002269",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.8
- },
- {
   "key": "pmid:41166354",
   "posted": 1761782400,
   "authors": [
@@ -5224,6 +5197,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
+ },
+ {
+  "key": "pmid:41165318",
+  "posted": 1761782400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000002269",
+  "title": "Serologic Follow-Up of Infants Exposed to Maternal Syphilis During Pregnancy",
+  "journal": "Sexually transmitted diseases",
+  "year": 2026,
+  "doi": "10.1097/OLQ.0000000000002269",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.8
  },
  {
   "key": "pmid:41165434",
@@ -5436,21 +5424,6 @@
   "impact": 5.6
  },
  {
-  "key": "pmid:41062635",
-  "posted": 1759968000,
-  "authors": [
-   "Patrick Tang"
-  ],
-  "link": "https://doi.org/10.1038/s41598-025-19168-3",
-  "title": "Effectiveness and durability of a fourth dose of ancestral-strain mRNA vaccines against SARS-CoV-2 infection: a nationwide matched cohort study in Qatar",
-  "journal": "Scientific reports",
-  "year": 2025,
-  "doi": "10.1038/s41598-025-19168-3",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.6
- },
- {
   "key": "pmid:41065362",
   "posted": 1759968000,
   "authors": [
@@ -5464,6 +5437,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.1
+ },
+ {
+  "key": "pmid:41062635",
+  "posted": 1759968000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41598-025-19168-3",
+  "title": "Effectiveness and durability of a fourth dose of ancestral-strain mRNA vaccines against SARS-CoV-2 infection: a nationwide matched cohort study in Qatar",
+  "journal": "Scientific reports",
+  "year": 2025,
+  "doi": "10.1038/s41598-025-19168-3",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 6.6
  },
  {
   "key": "pmid:41055373",
@@ -5497,21 +5485,6 @@
   "impact": 2.5
  },
  {
-  "key": "pmid:41049475",
-  "posted": 1759708800,
-  "authors": [
-   "Chelsea Elwood"
-  ],
-  "link": "https://doi.org/10.4212/cjhp.3774",
-  "title": "Safety of Cefazolin in Pregnant Patients with Documented Penicillin Allergy: A Retrospective Cohort Study",
-  "journal": "The Canadian journal of hospital pharmacy",
-  "year": 2025,
-  "doi": "10.4212/cjhp.3774",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.0
- },
- {
   "key": "pmid:41047233",
   "posted": 1759708800,
   "authors": [
@@ -5540,6 +5513,21 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.0
+ },
+ {
+  "key": "pmid:41049475",
+  "posted": 1759708800,
+  "authors": [
+   "Chelsea Elwood"
+  ],
+  "link": "https://doi.org/10.4212/cjhp.3774",
+  "title": "Safety of Cefazolin in Pregnant Patients with Documented Penicillin Allergy: A Retrospective Cohort Study",
+  "journal": "The Canadian journal of hospital pharmacy",
+  "year": 2025,
+  "doi": "10.4212/cjhp.3774",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.0
  },
  {
   "key": "pmid:41046814",
@@ -5883,21 +5871,6 @@
   "impact": 1.9
  },
  {
-  "key": "pmid:40920416",
-  "posted": 1757289600,
-  "authors": [
-   "Ashley Roberts"
-  ],
-  "link": "https://doi.org/10.1001/jamapediatrics.2025.2724",
-  "title": "Preterm Birth and Risk of Health Service Use, Morbidity, and Medication Needs at 5 Years",
-  "journal": "JAMA pediatrics",
-  "year": 2025,
-  "doi": "10.1001/jamapediatrics.2025.2724",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.0
- },
- {
   "key": "pmid:40916486",
   "posted": 1757289600,
   "authors": [
@@ -5911,6 +5884,21 @@
   "source": "pubmed",
   "oa": false,
   "impact": 1.2
+ },
+ {
+  "key": "pmid:40920416",
+  "posted": 1757289600,
+  "authors": [
+   "Ashley Roberts"
+  ],
+  "link": "https://doi.org/10.1001/jamapediatrics.2025.2724",
+  "title": "Preterm Birth and Risk of Health Service Use, Morbidity, and Medication Needs at 5 Years",
+  "journal": "JAMA pediatrics",
+  "year": 2025,
+  "doi": "10.1001/jamapediatrics.2025.2724",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 7.0
  },
  {
   "key": "pmid:40910951",
@@ -6152,21 +6140,6 @@
   "impact": 2.1
  },
  {
-  "key": "pmid:40820125",
-  "posted": 1755475200,
-  "authors": [
-   "Patrick Tang"
-  ],
-  "link": "https://doi.org/10.1186/s12879-025-11410-7",
-  "title": "Effectiveness of ChAdOx1 nCoV-19 (Vaxzevria) primary series vaccine against SARS-CoV-2 beta and delta variants: a nationwide study",
-  "journal": "BMC infectious diseases",
-  "year": 2025,
-  "doi": "10.1186/s12879-025-11410-7",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.5
- },
- {
   "key": "pmid:40823718",
   "posted": 1755475200,
   "authors": [
@@ -6180,6 +6153,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.9
+ },
+ {
+  "key": "pmid:40820125",
+  "posted": 1755475200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1186/s12879-025-11410-7",
+  "title": "Effectiveness of ChAdOx1 nCoV-19 (Vaxzevria) primary series vaccine against SARS-CoV-2 beta and delta variants: a nationwide study",
+  "journal": "BMC infectious diseases",
+  "year": 2025,
+  "doi": "10.1186/s12879-025-11410-7",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.5
  },
  {
   "key": "pmid:40818638",
@@ -6649,21 +6637,6 @@
   "impact": 1.6
  },
  {
-  "key": "pmid:40673048",
-  "posted": 1752710400,
-  "authors": [
-   "Muhammad Morshed"
-  ],
-  "link": "https://doi.org/10.3138/jammi-2024-0027",
-  "title": "Canadian Public Health Laboratory Network National Syphilis In-Laboratory Serological Testing Recommendations",
-  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
-  "year": 2025,
-  "doi": "10.3138/jammi-2024-0027",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
   "key": "pmid:40672717",
   "posted": 1752710400,
   "authors": [
@@ -6674,6 +6647,21 @@
   "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
   "year": 2024,
   "doi": "10.3138/jammi-2024-0022",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
+ },
+ {
+  "key": "pmid:40673048",
+  "posted": 1752710400,
+  "authors": [
+   "Muhammad Morshed"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2024-0027",
+  "title": "Canadian Public Health Laboratory Network National Syphilis In-Laboratory Serological Testing Recommendations",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2025,
+  "doi": "10.3138/jammi-2024-0027",
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
@@ -6887,21 +6875,6 @@
   "impact": 3.2
  },
  {
-  "key": "pmid:40565114",
-  "posted": 1750896000,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.3390/ijms26125650",
-  "title": "CEST MRI in the Management/Diagnosis of Neuroinfectious Diseases",
-  "journal": "International journal of molecular sciences",
-  "year": 2025,
-  "doi": "10.3390/ijms26125650",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.1
- },
- {
   "key": "pmid:40568840",
   "posted": 1750896000,
   "authors": [
@@ -6915,6 +6888,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.6
+ },
+ {
+  "key": "pmid:40565114",
+  "posted": 1750896000,
+  "authors": [
+   "Horacio Bach"
+  ],
+  "link": "https://doi.org/10.3390/ijms26125650",
+  "title": "CEST MRI in the Management/Diagnosis of Neuroinfectious Diseases",
+  "journal": "International journal of molecular sciences",
+  "year": 2025,
+  "doi": "10.3390/ijms26125650",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 7.1
  },
  {
   "key": "pmid:40570199",
@@ -7022,21 +7010,6 @@
   "impact": 4.0
  },
  {
-  "key": "pmid:40474941",
-  "posted": 1749168000,
-  "authors": [
-   "Deb Money"
-  ],
-  "link": "https://doi.org/10.1016/j.jpedcp.2025.200146",
-  "title": "Brief Report: Trends of Congenital Syphilis among Neonates in Canada 2012-2023",
-  "journal": "Journal of pediatrics. Clinical practice",
-  "year": 2025,
-  "doi": "10.1016/j.jpedcp.2025.200146",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.3
- },
- {
   "key": "pmid:40472672",
   "posted": 1749168000,
   "authors": [
@@ -7052,6 +7025,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:40474941",
+  "posted": 1749168000,
+  "authors": [
+   "Deb Money"
+  ],
+  "link": "https://doi.org/10.1016/j.jpedcp.2025.200146",
+  "title": "Brief Report: Trends of Congenital Syphilis among Neonates in Canada 2012-2023",
+  "journal": "Journal of pediatrics. Clinical practice",
+  "year": 2025,
+  "doi": "10.1016/j.jpedcp.2025.200146",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.3
  },
  {
   "key": "pmid:40476851",
@@ -7105,24 +7093,6 @@
   "impact": 1.5
  },
  {
-  "key": "pmid:40460587",
-  "posted": 1748995200,
-  "authors": [
-   "Chanson Brumme",
-   "Viviane Lima",
-   "Julio Montaner",
-   "Melanie Murray"
-  ],
-  "link": "https://doi.org/10.1016/j.jcv.2025.105807",
-  "title": "Clinical and sociodemographic correlates of emergent or evolving HIV drug resistance in low viral load specimens in British Columbia, Canada",
-  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
-  "year": 2025,
-  "doi": "10.1016/j.jcv.2025.105807",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.0
- },
- {
   "key": "pmid:40462973",
   "posted": 1748995200,
   "authors": [
@@ -7139,6 +7109,24 @@
   "doi": "10.1101/2025.05.16.654538",
   "source": "pubmed",
   "oa": true
+ },
+ {
+  "key": "pmid:40460587",
+  "posted": 1748995200,
+  "authors": [
+   "Chanson Brumme",
+   "Viviane Lima",
+   "Julio Montaner",
+   "Melanie Murray"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2025.105807",
+  "title": "Clinical and sociodemographic correlates of emergent or evolving HIV drug resistance in low viral load specimens in British Columbia, Canada",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2025,
+  "doi": "10.1016/j.jcv.2025.105807",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.0
  },
  {
   "key": "pmid:40462501",
@@ -7189,21 +7177,6 @@
   "impact": 4.9
  },
  {
-  "key": "pmid:40453520",
-  "posted": 1748822400,
-  "authors": [
-   "Jennifer Grant"
-  ],
-  "link": "https://doi.org/10.1017/ash.2025.181",
-  "title": "Antimicrobial stewardship programs in a network of Canadian acute care hospitals: a cross-sectional survey",
-  "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
-  "year": 2025,
-  "doi": "10.1017/ash.2025.181",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.1
- },
- {
   "key": "pmid:40454224",
   "posted": 1748822400,
   "authors": [
@@ -7217,6 +7190,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.2
+ },
+ {
+  "key": "pmid:40453520",
+  "posted": 1748822400,
+  "authors": [
+   "Jennifer Grant"
+  ],
+  "link": "https://doi.org/10.1017/ash.2025.181",
+  "title": "Antimicrobial stewardship programs in a network of Canadian acute care hospitals: a cross-sectional survey",
+  "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+  "year": 2025,
+  "doi": "10.1017/ash.2025.181",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.1
  },
  {
   "key": "pmid:40446841",
@@ -7585,21 +7573,6 @@
   "impact": 2.6
  },
  {
-  "key": "pmid:40325922",
-  "posted": 1746489600,
-  "authors": [
-   "Michael Hawkes"
-  ],
-  "link": "https://doi.org/10.1002/ppul.71095",
-  "title": "Pre-Hospital Pulse-Oximetry and Supplemental Oxygen Utilization in Malawi: An Exploratory Cost-Effectiveness Analysis",
-  "journal": "Pediatric pulmonology",
-  "year": 2025,
-  "doi": "10.1002/ppul.71095",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.2
- },
- {
   "key": "pmid:40327446",
   "posted": 1746489600,
   "authors": [
@@ -7614,6 +7587,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:40325922",
+  "posted": 1746489600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1002/ppul.71095",
+  "title": "Pre-Hospital Pulse-Oximetry and Supplemental Oxygen Utilization in Malawi: An Exploratory Cost-Effectiveness Analysis",
+  "journal": "Pediatric pulmonology",
+  "year": 2025,
+  "doi": "10.1002/ppul.71095",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.2
  },
  {
   "key": "pmid:40304159",
@@ -8101,21 +8089,6 @@
   "impact": 0.6
  },
  {
-  "key": "pmid:40099894",
-  "posted": 1742256000,
-  "authors": [
-   "Agatha Jassem"
-  ],
-  "link": "https://doi.org/10.1093/infdis/jiaf101",
-  "title": "Recovery of Antibody Immunity After a Resurgence of Respiratory Syncytial Virus Infections",
-  "journal": "The Journal of infectious diseases",
-  "year": 2025,
-  "doi": "10.1093/infdis/jiaf101",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6
- },
- {
   "key": "pmid:40100125",
   "posted": 1742256000,
   "authors": [
@@ -8129,6 +8102,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.9
+ },
+ {
+  "key": "pmid:40099894",
+  "posted": 1742256000,
+  "authors": [
+   "Agatha Jassem"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaf101",
+  "title": "Recovery of Antibody Immunity After a Resurgence of Respiratory Syncytial Virus Infections",
+  "journal": "The Journal of infectious diseases",
+  "year": 2025,
+  "doi": "10.1093/infdis/jiaf101",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.6
  },
  {
   "key": "pmid:40094164",
@@ -8161,21 +8149,6 @@
   "impact": 7.6
  },
  {
-  "key": "pmid:40080919",
-  "posted": 1741910400,
-  "authors": [
-   "Michael Hawkes"
-  ],
-  "link": "https://doi.org/10.1016/j.cyto.2025.156911",
-  "title": "Soluble tumour necrosis factor receptor 1 predicts hospitalization in children and young adults with dengue virus infection in the Philippines",
-  "journal": "Cytokine",
-  "year": 2025,
-  "doi": "10.1016/j.cyto.2025.156911",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.0
- },
- {
   "key": "pmid:40081855",
   "posted": 1741910400,
   "authors": [
@@ -8191,19 +8164,19 @@
   "impact": 3.5
  },
  {
-  "key": "pmid:40068218",
-  "posted": 1741737600,
+  "key": "pmid:40080919",
+  "posted": 1741910400,
   "authors": [
-   "Daniel Leung"
+   "Michael Hawkes"
   ],
-  "link": "https://doi.org/10.4269/ajtmh.24-0597",
-  "title": "Physicians' Perspectives Regarding Informal Health Practitioners in Bangladesh",
-  "journal": "The American journal of tropical medicine and hygiene",
+  "link": "https://doi.org/10.1016/j.cyto.2025.156911",
+  "title": "Soluble tumour necrosis factor receptor 1 predicts hospitalization in children and young adults with dengue virus infection in the Philippines",
+  "journal": "Cytokine",
   "year": 2025,
-  "doi": "10.4269/ajtmh.24-0597",
+  "doi": "10.1016/j.cyto.2025.156911",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 4.0
  },
  {
   "key": "pmid:40070814",
@@ -8219,6 +8192,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
+ },
+ {
+  "key": "pmid:40068218",
+  "posted": 1741737600,
+  "authors": [
+   "Daniel Leung"
+  ],
+  "link": "https://doi.org/10.4269/ajtmh.24-0597",
+  "title": "Physicians' Perspectives Regarding Informal Health Practitioners in Bangladesh",
+  "journal": "The American journal of tropical medicine and hygiene",
+  "year": 2025,
+  "doi": "10.4269/ajtmh.24-0597",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.3
  },
  {
   "key": "pmid:40071600",
@@ -8915,21 +8903,6 @@
   "impact": 7.0
  },
  {
-  "key": "pmid:39874840",
-  "posted": 1738108800,
-  "authors": [
-   "Julio Montaner"
-  ],
-  "link": "https://doi.org/10.1016/j.socscimed.2025.117713",
-  "title": "Housing matters: The long-term impact of stable housing on mortality among people with HIV in British Columbia, Canada",
-  "journal": "Social science & medicine (1982)",
-  "year": 2025,
-  "doi": "10.1016/j.socscimed.2025.117713",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.6
- },
- {
   "key": "pmid:39878676",
   "posted": 1738108800,
   "authors": [
@@ -8943,6 +8916,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
+ },
+ {
+  "key": "pmid:39874840",
+  "posted": 1738108800,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1016/j.socscimed.2025.117713",
+  "title": "Housing matters: The long-term impact of stable housing on mortality among people with HIV in British Columbia, Canada",
+  "journal": "Social science & medicine (1982)",
+  "year": 2025,
+  "doi": "10.1016/j.socscimed.2025.117713",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 5.6
  },
  {
   "key": "pmid:39873139",
@@ -9722,21 +9710,6 @@
   "impact": 1.9
  },
  {
-  "key": "pmid:39515851",
-  "posted": 1731456000,
-  "authors": [
-   "Mark Hull"
-  ],
-  "link": "https://doi.org/10.1136/bmjopen-2024-090565",
-  "title": "HIV risk assessment tools for identifying individuals who could benefit from pre-exposure prophylaxis: a systematic review protocol",
-  "journal": "BMJ open",
-  "year": 2024,
-  "doi": "10.1136/bmjopen-2024-090565",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
- },
- {
   "key": "pmid:39531372",
   "posted": 1731456000,
   "authors": [
@@ -9750,6 +9723,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.1
+ },
+ {
+  "key": "pmid:39515851",
+  "posted": 1731456000,
+  "authors": [
+   "Mark Hull"
+  ],
+  "link": "https://doi.org/10.1136/bmjopen-2024-090565",
+  "title": "HIV risk assessment tools for identifying individuals who could benefit from pre-exposure prophylaxis: a systematic review protocol",
+  "journal": "BMJ open",
+  "year": 2024,
+  "doi": "10.1136/bmjopen-2024-090565",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 3.7
  },
  {
   "key": "pmid:39532933",
@@ -10227,21 +10215,6 @@
   "impact": 4.8
  },
  {
-  "key": "pmid:39326850",
-  "posted": 1727395200,
-  "authors": [
-   "Sara Belga"
-  ],
-  "link": "https://doi.org/10.1016/j.ajt.2024.09.026",
-  "title": "Donor-derived bartonellosis in solid organ transplant recipients from unhoused donors in Alberta",
-  "journal": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
-  "year": 2025,
-  "doi": "10.1016/j.ajt.2024.09.026",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.3
- },
- {
   "key": "pmid:39332021",
   "posted": 1727395200,
   "authors": [
@@ -10255,6 +10228,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.0
+ },
+ {
+  "key": "pmid:39326850",
+  "posted": 1727395200,
+  "authors": [
+   "Sara Belga"
+  ],
+  "link": "https://doi.org/10.1016/j.ajt.2024.09.026",
+  "title": "Donor-derived bartonellosis in solid organ transplant recipients from unhoused donors in Alberta",
+  "journal": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
+  "year": 2025,
+  "doi": "10.1016/j.ajt.2024.09.026",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 5.3
  },
  {
   "key": "pmid:39325643",
@@ -13025,21 +13013,6 @@
   "impact": 1.6
  },
  {
-  "key": "pmid:38250285",
-  "posted": 1705881600,
-  "authors": [
-   "Jennifer Grant"
-  ],
-  "link": "https://doi.org/10.3138/jammi-2022-0031",
-  "title": "A retrospective review of empiric acyclovir prescribing practices for suspected viral central nervous system infections: A single-centre study",
-  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
-  "year": 2023,
-  "doi": "10.3138/jammi-2022-0031",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
   "key": "pmid:38250615",
   "posted": 1705881600,
   "authors": [
@@ -13050,6 +13023,21 @@
   "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
   "year": 2024,
   "doi": "10.3138/jammi-2023-12-07",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
+ },
+ {
+  "key": "pmid:38250285",
+  "posted": 1705881600,
+  "authors": [
+   "Jennifer Grant"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2022-0031",
+  "title": "A retrospective review of empiric acyclovir prescribing practices for suspected viral central nervous system infections: A single-centre study",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2023,
+  "doi": "10.3138/jammi-2022-0031",
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
@@ -13190,7 +13178,8 @@
   "key": "pmid:38204505",
   "posted": 1704931200,
   "authors": [
-   "Josh Douglas"
+   "Josh Douglas",
+   "James Douglas"
   ],
   "link": "https://doi.org/10.4212/cjhp.3398",
   "title": "Characterization of Coinfections in Patients with COVID-19",
@@ -13278,21 +13267,6 @@
   "impact": 2.7
  },
  {
-  "key": "pmid:38169728",
-  "posted": 1704326400,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.3389/fphar.2023.1271618",
-  "title": "Implementation and impact of the global access principles at the University of British Columbia: current successes and future challenges",
-  "journal": "Frontiers in pharmacology",
-  "year": 2023,
-  "doi": "10.3389/fphar.2023.1271618",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.3
- },
- {
   "key": "pmid:38172881",
   "posted": 1704326400,
   "authors": [
@@ -13306,6 +13280,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.7
+ },
+ {
+  "key": "pmid:38169728",
+  "posted": 1704326400,
+  "authors": [
+   "Richard Lester"
+  ],
+  "link": "https://doi.org/10.3389/fphar.2023.1271618",
+  "title": "Implementation and impact of the global access principles at the University of British Columbia: current successes and future challenges",
+  "journal": "Frontiers in pharmacology",
+  "year": 2023,
+  "doi": "10.3389/fphar.2023.1271618",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 6.3
  },
  {
   "key": "pmid:38172409",
@@ -13555,21 +13544,6 @@
   "impact": 2.1
  },
  {
-  "key": "pmid:38043843",
-  "posted": 1701648000,
-  "authors": [
-   "Chelsea Elwood"
-  ],
-  "link": "https://doi.org/10.1016/j.fertnstert.2023.11.031",
-  "title": "Complications after opportunistic salpingectomy compared with tubal ligation at cesarean section: a retrospective cohort study",
-  "journal": "Fertility and sterility",
-  "year": 2024,
-  "doi": "10.1016/j.fertnstert.2023.11.031",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
   "key": "pmid:38048423",
   "posted": 1701648000,
   "authors": [
@@ -13583,6 +13557,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
+ },
+ {
+  "key": "pmid:38043843",
+  "posted": 1701648000,
+  "authors": [
+   "Chelsea Elwood"
+  ],
+  "link": "https://doi.org/10.1016/j.fertnstert.2023.11.031",
+  "title": "Complications after opportunistic salpingectomy compared with tubal ligation at cesarean section: a retrospective cohort study",
+  "journal": "Fertility and sterility",
+  "year": 2024,
+  "doi": "10.1016/j.fertnstert.2023.11.031",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
  },
  {
   "key": "pmid:38035132",
@@ -13632,22 +13621,6 @@
   "impact": 7.0
  },
  {
-  "key": "pmid:37971242",
-  "posted": 1700179200,
-  "authors": [
-   "Jocelyn Srigley",
-   "Titus Wong"
-  ],
-  "link": "https://doi.org/10.1128/aac.00860-23",
-  "title": "Plasmid genomic epidemiology of blaKPC carbapenemase-producing Enterobacterales in Canada, 2010-2021",
-  "journal": "Antimicrobial agents and chemotherapy",
-  "year": 2023,
-  "doi": "10.1128/aac.00860-23",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6
- },
- {
   "key": "pmid:37971267",
   "posted": 1700179200,
   "authors": [
@@ -13662,6 +13635,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.2
+ },
+ {
+  "key": "pmid:37971242",
+  "posted": 1700179200,
+  "authors": [
+   "Jocelyn Srigley",
+   "Titus Wong"
+  ],
+  "link": "https://doi.org/10.1128/aac.00860-23",
+  "title": "Plasmid genomic epidemiology of blaKPC carbapenemase-producing Enterobacterales in Canada, 2010-2021",
+  "journal": "Antimicrobial agents and chemotherapy",
+  "year": 2023,
+  "doi": "10.1128/aac.00860-23",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.6
  },
  {
   "key": "pmid:37965757",
@@ -13808,6 +13797,21 @@
   "impact": 2.0
  },
  {
+  "key": "pmid:37926426",
+  "posted": 1699228800,
+  "authors": [
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1016/j.jmb.2023.168344",
+  "title": "Antibody and B-cell Immune Responses Against Bordetella Pertussis Following Infection and Immunization",
+  "journal": "Journal of molecular biology",
+  "year": 2023,
+  "doi": "10.1016/j.jmb.2023.168344",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.8
+ },
+ {
   "key": "pmid:37930625",
   "posted": 1699228800,
   "authors": [
@@ -13822,21 +13826,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 4.6
- },
- {
-  "key": "pmid:37926426",
-  "posted": 1699228800,
-  "authors": [
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.1016/j.jmb.2023.168344",
-  "title": "Antibody and B-cell Immune Responses Against Bordetella Pertussis Following Infection and Immunization",
-  "journal": "Journal of molecular biology",
-  "year": 2023,
-  "doi": "10.1016/j.jmb.2023.168344",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.8
  },
  {
   "key": "pmid:37930308",
@@ -14023,6 +14012,20 @@
   "impact": 1.3
  },
  {
+  "key": "pmid:37873274",
+  "posted": 1698105600,
+  "authors": [
+   "Daniel Leung"
+  ],
+  "link": "https://doi.org/10.1101/2023.10.12.23296959",
+  "title": "Assessment of Model Estimated and Directly Observed Weather Data for Etiological Prediction of Diarrhea",
+  "journal": "medRxiv : the preprint server for health sciences",
+  "year": 2023,
+  "doi": "10.1101/2023.10.12.23296959",
+  "source": "pubmed",
+  "oa": true
+ },
+ {
   "key": "pmid:37873490",
   "posted": 1698105600,
   "authors": [
@@ -14037,20 +14040,6 @@
   "journal": "medRxiv : the preprint server for health sciences",
   "year": 2023,
   "doi": "10.1101/2023.10.08.23296718",
-  "source": "pubmed",
-  "oa": true
- },
- {
-  "key": "pmid:37873274",
-  "posted": 1698105600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.10.12.23296959",
-  "title": "Assessment of Model Estimated and Directly Observed Weather Data for Etiological Prediction of Diarrhea",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.10.12.23296959",
   "source": "pubmed",
   "oa": true
  },
@@ -14472,7 +14461,8 @@
   "key": "doi.org/10.1186/s40794-023-00201-0",
   "posted": 1696489200,
   "authors": [
-   "David Harris"
+   "David Harris",
+   "Hasan Hamze"
   ],
   "link": "https://doi.org/10.1186/s40794-023-00201-0",
   "title": "Strongyloides hyperinfection syndrome precipitated by immunosuppressive therapy for rheumatoid arthritis and COVID-19 pneumonia",
@@ -15145,21 +15135,6 @@
   "impact": 4.4
  },
  {
-  "key": "pmid:37487168",
-  "posted": 1690156800,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.3201/eid2909.230174",
-  "title": "Population-Based Serologic Survey of Vibrio cholerae Antibody Titers before Cholera Outbreak, Haiti, 2022",
-  "journal": "Emerging infectious diseases",
-  "year": 2023,
-  "doi": "10.3201/eid2909.230174",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.5
- },
- {
   "key": "pmid:37483960",
   "posted": 1690156800,
   "authors": [
@@ -15173,6 +15148,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:37487168",
+  "posted": 1690156800,
+  "authors": [
+   "Daniel Leung"
+  ],
+  "link": "https://doi.org/10.3201/eid2909.230174",
+  "title": "Population-Based Serologic Survey of Vibrio cholerae Antibody Titers before Cholera Outbreak, Haiti, 2022",
+  "journal": "Emerging infectious diseases",
+  "year": 2023,
+  "doi": "10.3201/eid2909.230174",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 6.5
  },
  {
   "key": "pmid:37478805",
@@ -17011,21 +17001,6 @@
   "impact": 4.3
  },
  {
-  "key": "pmid:36861087",
-  "posted": 1677801600,
-  "authors": [
-   "Sara Belga"
-  ],
-  "link": "https://doi.org/10.1093/ofid/ofad081",
-  "title": "Transplantid.net: A Pilot Crowdsourced, Living, Online Library of Resources for the Teaching and Practice of Transplant Infectious Diseases",
-  "journal": "Open forum infectious diseases",
-  "year": 2023,
-  "doi": "10.1093/ofid/ofad081",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
   "key": "pmid:36863978",
   "posted": 1677801600,
   "authors": [
@@ -17039,6 +17014,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.1
+ },
+ {
+  "key": "pmid:36861087",
+  "posted": 1677801600,
+  "authors": [
+   "Sara Belga"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofad081",
+  "title": "Transplantid.net: A Pilot Crowdsourced, Living, Online Library of Resources for the Teaching and Practice of Transplant Infectious Diseases",
+  "journal": "Open forum infectious diseases",
+  "year": 2023,
+  "doi": "10.1093/ofid/ofad081",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
  },
  {
   "key": "pmid:36851599",
@@ -17316,21 +17306,6 @@
   "impact": 2.7
  },
  {
-  "key": "pmid:36729117",
-  "posted": 1675382400,
-  "authors": [
-   "Agatha Jassem"
-  ],
-  "link": "https://doi.org/10.2807/1560-7917.ES.2023.28.5.2300043",
-  "title": "Vaccine effectiveness estimates from an early-season influenza A(H3N2) epidemic, including unique genetic diversity with reassortment, Canada, 2022/23",
-  "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
-  "year": 2023,
-  "doi": "10.2807/1560-7917.ES.2023.28.5.2300043",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 8.1
- },
- {
   "key": "pmid:36731196",
   "posted": 1675382400,
   "authors": [
@@ -17351,6 +17326,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
+ },
+ {
+  "key": "pmid:36729117",
+  "posted": 1675382400,
+  "authors": [
+   "Agatha Jassem"
+  ],
+  "link": "https://doi.org/10.2807/1560-7917.ES.2023.28.5.2300043",
+  "title": "Vaccine effectiveness estimates from an early-season influenza A(H3N2) epidemic, including unique genetic diversity with reassortment, Canada, 2022/23",
+  "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
+  "year": 2023,
+  "doi": "10.2807/1560-7917.ES.2023.28.5.2300043",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 8.1
  },
  {
   "key": "pmid:36726239",
@@ -17812,22 +17802,6 @@
   "impact": 0.7
  },
  {
-  "key": "pmid:36597960",
-  "posted": 1672876800,
-  "authors": [
-   "Elizabeth King",
-   "Melanie Murray"
-  ],
-  "link": "https://doi.org/10.1111/hiv.13454",
-  "title": "Vitamin D intakes among women living with and without HIV in Canada",
-  "journal": "HIV medicine",
-  "year": 2023,
-  "doi": "10.1111/hiv.13454",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.6
- },
- {
   "key": "pmid:38550769",
   "posted": 1672876800,
   "authors": [
@@ -17842,6 +17816,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:36597960",
+  "posted": 1672876800,
+  "authors": [
+   "Elizabeth King",
+   "Melanie Murray"
+  ],
+  "link": "https://doi.org/10.1111/hiv.13454",
+  "title": "Vitamin D intakes among women living with and without HIV in Canada",
+  "journal": "HIV medicine",
+  "year": 2023,
+  "doi": "10.1111/hiv.13454",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 2.6
  },
  {
   "key": "pmid:36595356",
@@ -17919,21 +17909,6 @@
   "impact": 7.6
  },
  {
-  "key": "pmid:36558323",
-  "posted": 1671840000,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.3390/nano12244470",
-  "title": "Mechanisms of Antifungal Properties of Metal Nanoparticles",
-  "journal": "Nanomaterials (Basel, Switzerland)",
-  "year": 2022,
-  "doi": "10.3390/nano12244470",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.8
- },
- {
   "key": "pmid:36560672",
   "posted": 1671840000,
   "authors": [
@@ -17947,6 +17922,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:36558323",
+  "posted": 1671840000,
+  "authors": [
+   "Horacio Bach"
+  ],
+  "link": "https://doi.org/10.3390/nano12244470",
+  "title": "Mechanisms of Antifungal Properties of Metal Nanoparticles",
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "year": 2022,
+  "doi": "10.3390/nano12244470",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 5.8
  },
  {
   "key": "pmid:36545783",
@@ -18333,21 +18323,6 @@
   "impact": 4.8
  },
  {
-  "key": "pmid:36365308",
-  "posted": 1668211200,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.3390/plants11212856",
-  "title": "Phytochemical Screening and Bioactivities of Cactaceae Family Members Endemic to Mexico",
-  "journal": "Plants (Basel, Switzerland)",
-  "year": 2022,
-  "doi": "10.3390/plants11212856",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.5
- },
- {
   "key": "pmid:36367543",
   "posted": 1668211200,
   "authors": [
@@ -18361,6 +18336,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.8
+ },
+ {
+  "key": "pmid:36365308",
+  "posted": 1668211200,
+  "authors": [
+   "Horacio Bach"
+  ],
+  "link": "https://doi.org/10.3390/plants11212856",
+  "title": "Phytochemical Screening and Bioactivities of Cactaceae Family Members Endemic to Mexico",
+  "journal": "Plants (Basel, Switzerland)",
+  "year": 2022,
+  "doi": "10.3390/plants11212856",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 6.5
  },
  {
   "key": "pmid:36345611",
@@ -18394,6 +18384,21 @@
   "impact": 6.7
  },
  {
+  "key": "pmid:36338458",
+  "posted": 1667865600,
+  "authors": [
+   "Linda Hoang"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2021-0002",
+  "title": "Septic arthritis due to Mycoplasma orale in a young patient with hypogammaglobulinemia",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2021,
+  "doi": "10.3138/jammi-2021-0002",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
+ },
+ {
   "key": "pmid:36337988",
   "posted": 1667865600,
   "authors": [
@@ -18420,6 +18425,22 @@
   "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
   "year": 2022,
   "doi": "10.3138/jammi-2021-0029",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.6
+ },
+ {
+  "key": "pmid:36338461",
+  "posted": 1667865600,
+  "authors": [
+   "Elizabeth King",
+   "Melanie Murray"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2021-0014",
+  "title": "A practical clinical guide to counselling on and managing contraception, pre-conception planning, and menopause for women living with HIV",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2021,
+  "doi": "10.3138/jammi-2021-0014",
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
@@ -18481,37 +18502,6 @@
   "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
   "year": 2022,
   "doi": "10.3138/jammi-2021-0023",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
-  "key": "pmid:36338458",
-  "posted": 1667865600,
-  "authors": [
-   "Linda Hoang"
-  ],
-  "link": "https://doi.org/10.3138/jammi-2021-0002",
-  "title": "Septic arthritis due to Mycoplasma orale in a young patient with hypogammaglobulinemia",
-  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
-  "year": 2021,
-  "doi": "10.3138/jammi-2021-0002",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
-  "key": "pmid:36338461",
-  "posted": 1667865600,
-  "authors": [
-   "Elizabeth King",
-   "Melanie Murray"
-  ],
-  "link": "https://doi.org/10.3138/jammi-2021-0014",
-  "title": "A practical clinical guide to counselling on and managing contraception, pre-conception planning, and menopause for women living with HIV",
-  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
-  "year": 2021,
-  "doi": "10.3138/jammi-2021-0014",
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
@@ -18582,7 +18572,9 @@
   "key": "doi.org/10.1016/j.cjco.2022.07.010",
   "posted": 1667286000,
   "authors": [
-   "David Harris"
+   "David Harris",
+   "Eric Partlow",
+   "Peter Phillips"
   ],
   "link": "https://doi.org/10.1016/j.cjco.2022.07.010",
   "title": "Treatment and Prevention of Cardiovascular Implantable Electronic Device (CIED) Infections",
@@ -18910,7 +18902,8 @@
   "key": "pmid:36197074",
   "posted": 1665014400,
   "authors": [
-   "Josh Douglas"
+   "Josh Douglas",
+   "James Douglas"
   ],
   "link": "https://doi.org/10.7554/eLife.80556",
   "title": "An international observational study to assess the impact of the Omicron variant emergence on the clinical epidemiology of COVID-19 in hospitalised patients",
@@ -19049,21 +19042,6 @@
   "impact": 7.3
  },
  {
-  "key": "pmid:36149002",
-  "posted": 1663977600,
-  "authors": [
-   "Julio Montaner"
-  ],
-  "link": "https://doi.org/10.1097/ADM.0000000000001072",
-  "title": "48-hour Induction of Transdermal Buprenorphine to Sublingual Buprenorphine/Naloxone: The IPPAS Method",
-  "journal": "Journal of addiction medicine",
-  "year": 2023,
-  "doi": "10.1097/ADM.0000000000001072",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.0
- },
- {
   "key": "pmid:36148225",
   "posted": 1663977600,
   "authors": [
@@ -19083,6 +19061,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.9
+ },
+ {
+  "key": "pmid:36149002",
+  "posted": 1663977600,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1097/ADM.0000000000001072",
+  "title": "48-hour Induction of Transdermal Buprenorphine to Sublingual Buprenorphine/Naloxone: The IPPAS Method",
+  "journal": "Journal of addiction medicine",
+  "year": 2023,
+  "doi": "10.1097/ADM.0000000000001072",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 3.0
  },
  {
   "key": "pmid:36150042",
@@ -19237,20 +19230,6 @@
   "impact": 3.8
  },
  {
-  "key": "pmid:38106647",
-  "posted": 1661990400,
-  "authors": [
-   "Linda Hoang"
-  ],
-  "link": "https://pubmed.ncbi.nlm.nih.gov/38106647/",
-  "title": "Invasive group A streptococcal disease surveillance in Canada, 2020",
-  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
-  "year": 2022,
-  "doi": null,
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:38124782",
   "posted": 1661990400,
   "authors": [
@@ -19258,6 +19237,20 @@
   ],
   "link": "https://pubmed.ncbi.nlm.nih.gov/38124782/",
   "title": "Invasive pneumococcal disease surveillance in Canada, 2020",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2022,
+  "doi": null,
+  "source": "pubmed",
+  "oa": true
+ },
+ {
+  "key": "pmid:38106647",
+  "posted": 1661990400,
+  "authors": [
+   "Linda Hoang"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/38106647/",
+  "title": "Invasive group A streptococcal disease surveillance in Canada, 2020",
   "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
   "year": 2022,
   "doi": null,
@@ -19311,6 +19304,22 @@
   "impact": 2.9
  },
  {
+  "key": "pmid:36038707",
+  "posted": 1661817600,
+  "authors": [
+   "Ashley Roberts",
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1007/s15010-022-01910-y",
+  "title": "SARS-CoV-2 infection in technology-dependent children: a multicenter case series",
+  "journal": "Infection",
+  "year": 2023,
+  "doi": "10.1007/s15010-022-01910-y",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.6
+ },
+ {
   "key": "pmid:36038173",
   "posted": 1661817600,
   "authors": [
@@ -19326,22 +19335,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
- },
- {
-  "key": "pmid:36038707",
-  "posted": 1661817600,
-  "authors": [
-   "Ashley Roberts",
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.1007/s15010-022-01910-y",
-  "title": "SARS-CoV-2 infection in technology-dependent children: a multicenter case series",
-  "journal": "Infection",
-  "year": 2023,
-  "doi": "10.1007/s15010-022-01910-y",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6
  },
  {
   "key": "pmid:36036920",
@@ -21386,6 +21379,21 @@
   "impact": 5.3
  },
  {
+  "key": "pmid:35273469",
+  "posted": 1647043200,
+  "authors": [
+   "Linda Hoang"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v48i01a07",
+  "title": "Escherichia coli O103 outbreak associated with minced celery among hospitalized individuals in Victoria, British Columbia, 2021",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2022,
+  "doi": "10.14745/ccdr.v48i01a07",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 3.1
+ },
+ {
   "key": "pmid:35273466",
   "posted": 1647043200,
   "authors": [
@@ -21397,21 +21405,6 @@
   "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
   "year": 2022,
   "doi": "10.14745/ccdr.v48i01a04",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.1
- },
- {
-  "key": "pmid:35273469",
-  "posted": 1647043200,
-  "authors": [
-   "Linda Hoang"
-  ],
-  "link": "https://doi.org/10.14745/ccdr.v48i01a07",
-  "title": "Escherichia coli O103 outbreak associated with minced celery among hospitalized individuals in Victoria, British Columbia, 2021",
-  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
-  "year": 2022,
-  "doi": "10.14745/ccdr.v48i01a07",
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
@@ -21536,6 +21529,21 @@
   "impact": 6.3
  },
  {
+  "key": "pmid:35197105",
+  "posted": 1645747200,
+  "authors": [
+   "Dave Goldfarb"
+  ],
+  "link": "https://doi.org/10.1186/s13006-022-00460-1",
+  "title": "Healthcare worker perspectives on mother's insufficient milk supply in Malawi",
+  "journal": "International breastfeeding journal",
+  "year": 2022,
+  "doi": "10.1186/s13006-022-00460-1",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 6.4
+ },
+ {
   "key": "pmid:35196794",
   "posted": 1645747200,
   "authors": [
@@ -21550,21 +21558,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
- },
- {
-  "key": "pmid:35197105",
-  "posted": 1645747200,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s13006-022-00460-1",
-  "title": "Healthcare worker perspectives on mother's insufficient milk supply in Malawi",
-  "journal": "International breastfeeding journal",
-  "year": 2022,
-  "doi": "10.1186/s13006-022-00460-1",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.4
  },
  {
   "key": "pmid:35198979",
@@ -21906,21 +21899,6 @@
   "impact": 4.4
  },
  {
-  "key": "pmid:35078849",
-  "posted": 1643241600,
-  "authors": [
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.1136/bmjopen-2021-055968",
-  "title": "Impact of the COVID-19 pandemic on vaccine coverage for early childhood vaccines in Alberta, Canada: a population-based retrospective cohort study",
-  "journal": "BMJ open",
-  "year": 2022,
-  "doi": "10.1136/bmjopen-2021-055968",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
- },
- {
   "key": "pmid:35078664",
   "posted": 1643241600,
   "authors": [
@@ -21934,6 +21912,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:35078849",
+  "posted": 1643241600,
+  "authors": [
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1136/bmjopen-2021-055968",
+  "title": "Impact of the COVID-19 pandemic on vaccine coverage for early childhood vaccines in Alberta, Canada: a population-based retrospective cohort study",
+  "journal": "BMJ open",
+  "year": 2022,
+  "doi": "10.1136/bmjopen-2021-055968",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 3.7
  },
  {
   "key": "pmid:35078402",
@@ -22624,6 +22617,21 @@
   "impact": 2.0
  },
  {
+  "key": "pmid:34880959",
+  "posted": 1639094400,
+  "authors": [
+   "Julie Bettinger"
+  ],
+  "link": "https://doi.org/10.1093/pch/pxab035",
+  "title": "Listeriosis in infants: Prospective surveillance studies in Canada and Switzerland",
+  "journal": "Paediatrics & child health",
+  "year": 2021,
+  "doi": "10.1093/pch/pxab035",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 1.4
+ },
+ {
   "key": "pmid:34883405",
   "posted": 1639094400,
   "authors": [
@@ -22640,21 +22648,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
- },
- {
-  "key": "pmid:34880959",
-  "posted": 1639094400,
-  "authors": [
-   "Julie Bettinger"
-  ],
-  "link": "https://doi.org/10.1093/pch/pxab035",
-  "title": "Listeriosis in infants: Prospective surveillance studies in Canada and Switzerland",
-  "journal": "Paediatrics & child health",
-  "year": 2021,
-  "doi": "10.1093/pch/pxab035",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.4
  },
  {
   "key": "pmid:34876083",
@@ -23060,6 +23053,21 @@
   "impact": 6.2
  },
  {
+  "key": "pmid:34777332",
+  "posted": 1637020800,
+  "authors": [
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.3389/fimmu.2021.690470",
+  "title": "Machine Learning-Based Single Cell and Integrative Analysis Reveals That Baseline mDC Predisposition Correlates With Hepatitis B Vaccine Antibody Response",
+  "journal": "Frontiers in immunology",
+  "year": 2021,
+  "doi": "10.3389/fimmu.2021.690470",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 7.9
+ },
+ {
   "key": "pmid:34781164",
   "posted": 1637020800,
   "authors": [
@@ -23076,21 +23084,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
- },
- {
-  "key": "pmid:34777332",
-  "posted": 1637020800,
-  "authors": [
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.3389/fimmu.2021.690470",
-  "title": "Machine Learning-Based Single Cell and Integrative Analysis Reveals That Baseline mDC Predisposition Correlates With Hepatitis B Vaccine Antibody Response",
-  "journal": "Frontiers in immunology",
-  "year": 2021,
-  "doi": "10.3389/fimmu.2021.690470",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.9
  },
  {
   "key": "pmid:34780357",
@@ -23127,6 +23120,42 @@
   "impact": 1.2
  },
  {
+  "key": "pmid:34754454",
+  "posted": 1636588800,
+  "authors": [
+   "Rolando Barrios",
+   "Chanson Brumme",
+   "Jeffrey Joy",
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1093/emph/eoab028",
+  "title": "Concordance of HIV transmission risk factors elucidated using viral diversification rate and phylogenetic clustering",
+  "journal": "Evolution, medicine, and public health",
+  "year": 2021,
+  "doi": "10.1093/emph/eoab028",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.6
+ },
+ {
+  "key": "pmid:34757201",
+  "posted": 1636588800,
+  "authors": [
+   "Linda Hoang",
+   "Agatha Jassem",
+   "Jason Nguyen",
+   "Natalie Prystajecky"
+  ],
+  "link": "https://doi.org/10.1016/j.ijid.2021.10.050",
+  "title": "Mutations in emerging variant of concern lineages disrupt genomic sequencing of SARS-CoV-2 clinical specimens",
+  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "year": 2022,
+  "doi": "10.1016/j.ijid.2021.10.050",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 3.3
+ },
+ {
   "key": "pmid:34757008",
   "posted": 1636588800,
   "authors": [
@@ -23148,42 +23177,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.3
- },
- {
-  "key": "pmid:34757201",
-  "posted": 1636588800,
-  "authors": [
-   "Linda Hoang",
-   "Agatha Jassem",
-   "Jason Nguyen",
-   "Natalie Prystajecky"
-  ],
-  "link": "https://doi.org/10.1016/j.ijid.2021.10.050",
-  "title": "Mutations in emerging variant of concern lineages disrupt genomic sequencing of SARS-CoV-2 clinical specimens",
-  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
-  "year": 2022,
-  "doi": "10.1016/j.ijid.2021.10.050",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.3
- },
- {
-  "key": "pmid:34754454",
-  "posted": 1636588800,
-  "authors": [
-   "Rolando Barrios",
-   "Chanson Brumme",
-   "Jeffrey Joy",
-   "Julio Montaner"
-  ],
-  "link": "https://doi.org/10.1093/emph/eoab028",
-  "title": "Concordance of HIV transmission risk factors elucidated using viral diversification rate and phylogenetic clustering",
-  "journal": "Evolution, medicine, and public health",
-  "year": 2021,
-  "doi": "10.1093/emph/eoab028",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.6
  },
  {
   "key": "pmid:34740976",
@@ -23251,7 +23244,7 @@
   "posted": 1636070400,
   "authors": [
    "Kevin Afra",
-   "Christine Lee"
+   "Colin Lee"
   ],
   "link": "https://doi.org/10.1177/0018578720936585",
   "title": "Developing a Tool for Prospective Assessment of Treatment Appropriateness in Urinary Tract Infections",
@@ -23261,6 +23254,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.3
+ },
+ {
+  "key": "pmid:34731488",
+  "posted": 1635984000,
+  "authors": [
+   "Troy Grennan"
+  ],
+  "link": "https://doi.org/10.17269/s41997-021-00566-9",
+  "title": "Partner number and use of COVID-19 risk reduction strategies during initial phases of the pandemic in British Columbia, Canada: a survey of sexual health service clients",
+  "journal": "Canadian journal of public health = Revue canadienne de sante publique",
+  "year": 2021,
+  "doi": "10.17269/s41997-021-00566-9",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.3
  },
  {
   "key": "pmid:34731234",
@@ -23291,21 +23299,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.1
- },
- {
-  "key": "pmid:34731488",
-  "posted": 1635984000,
-  "authors": [
-   "Troy Grennan"
-  ],
-  "link": "https://doi.org/10.17269/s41997-021-00566-9",
-  "title": "Partner number and use of COVID-19 risk reduction strategies during initial phases of the pandemic in British Columbia, Canada: a survey of sexual health service clients",
-  "journal": "Canadian journal of public health = Revue canadienne de sante publique",
-  "year": 2021,
-  "doi": "10.17269/s41997-021-00566-9",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.3
  },
  {
   "key": "pmid:34728476",
@@ -23339,21 +23332,6 @@
   "impact": 4.0
  },
  {
-  "key": "pmid:34711783",
-  "posted": 1635552000,
-  "authors": [
-   "Laura Sauvé"
-  ],
-  "link": "https://doi.org/10.1097/INF.0000000000003365",
-  "title": "Higher Hospitalization Rates in Children Born HIV-exposed Uninfected in British Columbia, Canada, Between 1990 and 2012",
-  "journal": "The Pediatric infectious disease journal",
-  "year": 2022,
-  "doi": "10.1097/INF.0000000000003365",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.1
- },
- {
   "key": "pmid:34713035",
   "posted": 1635552000,
   "authors": [
@@ -23369,19 +23347,19 @@
   "impact": 8.9
  },
  {
-  "key": "pmid:34705154",
-  "posted": 1635379200,
+  "key": "pmid:34711783",
+  "posted": 1635552000,
   "authors": [
-   "Silvia Guillemi"
+   "Laura Sauvé"
   ],
-  "link": "https://doi.org/10.1007/s10461-021-03513-4",
-  "title": "Improving Post-Release Care Engagement for People Living with HIV Involved in the Criminal Justice System: A Systematic Review",
-  "journal": "AIDS and behavior",
+  "link": "https://doi.org/10.1097/INF.0000000000003365",
+  "title": "Higher Hospitalization Rates in Children Born HIV-exposed Uninfected in British Columbia, Canada, Between 1990 and 2012",
+  "journal": "The Pediatric infectious disease journal",
   "year": 2022,
-  "doi": "10.1007/s10461-021-03513-4",
+  "doi": "10.1097/INF.0000000000003365",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 2.1
  },
  {
   "key": "pmid:34702229",
@@ -23400,6 +23378,21 @@
   "impact": 9.9
  },
  {
+  "key": "pmid:34705154",
+  "posted": 1635379200,
+  "authors": [
+   "Silvia Guillemi"
+  ],
+  "link": "https://doi.org/10.1007/s10461-021-03513-4",
+  "title": "Improving Post-Release Care Engagement for People Living with HIV Involved in the Criminal Justice System: A Systematic Review",
+  "journal": "AIDS and behavior",
+  "year": 2022,
+  "doi": "10.1007/s10461-021-03513-4",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 3.1
+ },
+ {
   "key": "pmid:34688500",
   "posted": 1635120000,
   "authors": [
@@ -23413,23 +23406,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
- },
- {
-  "key": "pmid:34687784",
-  "posted": 1635033600,
-  "authors": [
-   "Agatha Jassem",
-   "Jason Nguyen",
-   "Natalie Prystajecky"
-  ],
-  "link": "https://doi.org/10.1016/j.jviromet.2021.114339",
-  "title": "Optimization of magnetic bead-based nucleic acid extraction for SARS-CoV-2 testing using readily available reagents",
-  "journal": "Journal of virological methods",
-  "year": 2022,
-  "doi": "10.1016/j.jviromet.2021.114339",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.9
  },
  {
   "key": "pmid:34683437",
@@ -23447,21 +23423,21 @@
   "impact": 6.3
  },
  {
-  "key": "pmid:34672403",
-  "posted": 1634860800,
+  "key": "pmid:34687784",
+  "posted": 1635033600,
   "authors": [
-   "Dave Goldfarb",
-   "Alastair McAlpine",
-   "Jennifer Tam"
+   "Agatha Jassem",
+   "Jason Nguyen",
+   "Natalie Prystajecky"
   ],
-  "link": "https://doi.org/10.1111/jpc.15769",
-  "title": "Cephalohaematoma: Not always a benign bump",
-  "journal": "Journal of paediatrics and child health",
+  "link": "https://doi.org/10.1016/j.jviromet.2021.114339",
+  "title": "Optimization of magnetic bead-based nucleic acid extraction for SARS-CoV-2 testing using readily available reagents",
+  "journal": "Journal of virological methods",
   "year": 2022,
-  "doi": "10.1111/jpc.15769",
+  "doi": "10.1016/j.jviromet.2021.114339",
   "source": "pubmed",
-  "oa": false,
-  "impact": 1.2
+  "oa": true,
+  "impact": 1.9
  },
  {
   "key": "pmid:34671779",
@@ -23483,6 +23459,23 @@
   "doi": "10.1101/2021.10.03.21264320",
   "source": "pubmed",
   "oa": true
+ },
+ {
+  "key": "pmid:34672403",
+  "posted": 1634860800,
+  "authors": [
+   "Dave Goldfarb",
+   "Alastair McAlpine",
+   "Jennifer Tam"
+  ],
+  "link": "https://doi.org/10.1111/jpc.15769",
+  "title": "Cephalohaematoma: Not always a benign bump",
+  "journal": "Journal of paediatrics and child health",
+  "year": 2022,
+  "doi": "10.1111/jpc.15769",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.2
  },
  {
   "key": "pmid:34670453",
@@ -23593,21 +23586,6 @@
   "impact": 1.6
  },
  {
-  "key": "pmid:34627998",
-  "posted": 1633910400,
-  "authors": [
-   "Viviane Lima"
-  ],
-  "link": "https://doi.org/10.1016/j.annepidem.2021.08.021",
-  "title": "Projecting the age-distribution of men who have sex with men receiving HIV treatment in the United States",
-  "journal": "Annals of epidemiology",
-  "year": 2022,
-  "doi": "10.1016/j.annepidem.2021.08.021",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.2
- },
- {
   "key": "pmid:34628158",
   "posted": 1633910400,
   "authors": [
@@ -23624,6 +23602,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:34627998",
+  "posted": 1633910400,
+  "authors": [
+   "Viviane Lima"
+  ],
+  "link": "https://doi.org/10.1016/j.annepidem.2021.08.021",
+  "title": "Projecting the age-distribution of men who have sex with men receiving HIV treatment in the United States",
+  "journal": "Annals of epidemiology",
+  "year": 2022,
+  "doi": "10.1016/j.annepidem.2021.08.021",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.2
  },
  {
   "key": "pmid:34615492",
@@ -23823,6 +23816,21 @@
   "impact": 3.4
  },
  {
+  "key": "pmid:34561794",
+  "posted": 1632614400,
+  "authors": [
+   "David Moore"
+  ],
+  "link": "https://doi.org/10.1007/s10508-021-02068-8",
+  "title": "Variations in Sexual Behaviors by Use of Specific Substances Among Vancouver Gay, Bisexual, and Other Men Who Have Sex with Men: An Event-Level Analysis",
+  "journal": "Archives of sexual behavior",
+  "year": 2021,
+  "doi": "10.1007/s10508-021-02068-8",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 3.4
+ },
+ {
   "key": "pmid:34561370",
   "posted": 1632614400,
   "authors": [
@@ -23837,21 +23845,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.8
- },
- {
-  "key": "pmid:34561794",
-  "posted": 1632614400,
-  "authors": [
-   "David Moore"
-  ],
-  "link": "https://doi.org/10.1007/s10508-021-02068-8",
-  "title": "Variations in Sexual Behaviors by Use of Specific Substances Among Vancouver Gay, Bisexual, and Other Men Who Have Sex with Men: An Event-Level Analysis",
-  "journal": "Archives of sexual behavior",
-  "year": 2021,
-  "doi": "10.1007/s10508-021-02068-8",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.4
  },
  {
   "key": "pmid:34548379",
@@ -23885,21 +23878,6 @@
   "impact": 10.2
  },
  {
-  "key": "pmid:34530949",
-  "posted": 1631923200,
-  "authors": [
-   "Ashley Roberts"
-  ],
-  "link": "https://doi.org/10.1017/ice.2021.380",
-  "title": "Variability in antimicrobial use among infants born at <33 weeks gestational age",
-  "journal": "Infection control and hospital epidemiology",
-  "year": 2023,
-  "doi": "10.1017/ice.2021.380",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.7
- },
- {
   "key": "pmid:34534564",
   "posted": 1631923200,
   "authors": [
@@ -23913,6 +23891,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.7
+ },
+ {
+  "key": "pmid:34530949",
+  "posted": 1631923200,
+  "authors": [
+   "Ashley Roberts"
+  ],
+  "link": "https://doi.org/10.1017/ice.2021.380",
+  "title": "Variability in antimicrobial use among infants born at <33 weeks gestational age",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2023,
+  "doi": "10.1017/ice.2021.380",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 2.7
  },
  {
   "key": "pmid:34520745",
@@ -24022,21 +24015,6 @@
   "impact": 1.0
  },
  {
-  "key": "pmid:34491883",
-  "posted": 1631059200,
-  "authors": [
-   "Steven Reynolds"
-  ],
-  "link": "https://doi.org/10.1164/rccm.202101-0076OC",
-  "title": "Transvenous Diaphragm Neurostimulation Mitigates Ventilation-associated Brain Injury",
-  "journal": "American journal of respiratory and critical care medicine",
-  "year": 2021,
-  "doi": "10.1164/rccm.202101-0076OC",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 0.7
- },
- {
   "key": "pmid:34489909",
   "posted": 1631059200,
   "authors": [
@@ -24051,6 +24029,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.9
+ },
+ {
+  "key": "pmid:34491883",
+  "posted": 1631059200,
+  "authors": [
+   "Steven Reynolds"
+  ],
+  "link": "https://doi.org/10.1164/rccm.202101-0076OC",
+  "title": "Transvenous Diaphragm Neurostimulation Mitigates Ventilation-associated Brain Injury",
+  "journal": "American journal of respiratory and critical care medicine",
+  "year": 2021,
+  "doi": "10.1164/rccm.202101-0076OC",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 0.7
  },
  {
   "key": "pmid:34492699",
@@ -24251,22 +24244,6 @@
   "impact": 7.0
  },
  {
-  "key": "pmid:34400578",
-  "posted": 1629244800,
-  "authors": [
-   "Troy Grennan",
-   "David Moore"
-  ],
-  "link": "https://doi.org/10.1136/sextrans-2020-054871",
-  "title": "Longitudinal uptake of the human papillomavirus vaccine among gay, bisexual and other men who have sex with men in British Columbia, Canada 2012-2019",
-  "journal": "Sexually transmitted infections",
-  "year": 2022,
-  "doi": "10.1136/sextrans-2020-054871",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 0.8
- },
- {
   "key": "pmid:34401741",
   "posted": 1629244800,
   "authors": [
@@ -24282,6 +24259,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.4
+ },
+ {
+  "key": "pmid:34400578",
+  "posted": 1629244800,
+  "authors": [
+   "Troy Grennan",
+   "David Moore"
+  ],
+  "link": "https://doi.org/10.1136/sextrans-2020-054871",
+  "title": "Longitudinal uptake of the human papillomavirus vaccine among gay, bisexual and other men who have sex with men in British Columbia, Canada 2012-2019",
+  "journal": "Sexually transmitted infections",
+  "year": 2022,
+  "doi": "10.1136/sextrans-2020-054871",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 0.8
  },
  {
   "key": "pmid:34396123",
@@ -24439,22 +24432,6 @@
   "impact": 5.5
  },
  {
-  "key": "pmid:34309646",
-  "posted": 1627344000,
-  "authors": [
-   "Sangita Malhotra",
-   "Davie Wong"
-  ],
-  "link": "https://doi.org/10.1093/ajhp/zxab294",
-  "title": "Intravenous fosfomycin as salvage therapy for osteomyelitis caused by multidrug-resistant Pseudomonas aeruginosa",
-  "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
-  "year": 2021,
-  "doi": "10.1093/ajhp/zxab294",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.4
- },
- {
   "key": "pmid:34305922",
   "posted": 1627344000,
   "authors": [
@@ -24483,6 +24460,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
+ },
+ {
+  "key": "pmid:34309646",
+  "posted": 1627344000,
+  "authors": [
+   "Sangita Malhotra",
+   "Davie Wong"
+  ],
+  "link": "https://doi.org/10.1093/ajhp/zxab294",
+  "title": "Intravenous fosfomycin as salvage therapy for osteomyelitis caused by multidrug-resistant Pseudomonas aeruginosa",
+  "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+  "year": 2021,
+  "doi": "10.1093/ajhp/zxab294",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.4
  },
  {
   "key": "pmid:34304088",
@@ -24646,21 +24639,6 @@
   "impact": 4.4
  },
  {
-  "key": "pmid:34260735",
-  "posted": 1626307200,
-  "authors": [
-   "Marie Yan"
-  ],
-  "link": "https://doi.org/10.1093/ndt/gfab222",
-  "title": "Risk of tuberculosis associated with chronic kidney disease: a population-based analysis",
-  "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
-  "year": 2021,
-  "doi": "10.1093/ndt/gfab222",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.1
- },
- {
   "key": "pmid:34256707",
   "posted": 1626307200,
   "authors": [
@@ -24675,6 +24653,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.1
+ },
+ {
+  "key": "pmid:34260735",
+  "posted": 1626307200,
+  "authors": [
+   "Marie Yan"
+  ],
+  "link": "https://doi.org/10.1093/ndt/gfab222",
+  "title": "Risk of tuberculosis associated with chronic kidney disease: a population-based analysis",
+  "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+  "year": 2021,
+  "doi": "10.1093/ndt/gfab222",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.1
  },
  {
   "key": "pmid:34247650",
@@ -24914,21 +24907,6 @@
   "impact": 8.8
  },
  {
-  "key": "pmid:34165577",
-  "posted": 1624579200,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.1093/sysbio/syab049",
-  "title": "Unifying Phylogenetic Birth-Death Models in Epidemiology and Macroevolution",
-  "journal": "Systematic biology",
-  "year": 2021,
-  "doi": "10.1093/sysbio/syab049",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.6
- },
- {
   "key": "pmid:34165395",
   "posted": 1624579200,
   "authors": [
@@ -24942,6 +24920,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.1
+ },
+ {
+  "key": "pmid:34165577",
+  "posted": 1624579200,
+  "authors": [
+   "Jeffrey Joy"
+  ],
+  "link": "https://doi.org/10.1093/sysbio/syab049",
+  "title": "Unifying Phylogenetic Birth-Death Models in Epidemiology and Macroevolution",
+  "journal": "Systematic biology",
+  "year": 2021,
+  "doi": "10.1093/sysbio/syab049",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 7.6
  },
  {
   "key": "pmid:34164674",
@@ -25097,22 +25090,6 @@
   "impact": 3.7
  },
  {
-  "key": "pmid:34074181",
-  "posted": 1622678400,
-  "authors": [
-   "Mark Hull",
-   "Kate Salters"
-  ],
-  "link": "https://doi.org/10.1080/09540121.2021.1929813",
-  "title": "Tobacco smoking and HIV-related immunologic and virologic response among individuals of the Canadian HIV Observational Cohort (CANOC)",
-  "journal": "AIDS care",
-  "year": 2022,
-  "doi": "10.1080/09540121.2021.1929813",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.9
- },
- {
   "key": "pmid:34075683",
   "posted": 1622678400,
   "authors": [
@@ -25127,6 +25104,22 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.6
+ },
+ {
+  "key": "pmid:34074181",
+  "posted": 1622678400,
+  "authors": [
+   "Mark Hull",
+   "Kate Salters"
+  ],
+  "link": "https://doi.org/10.1080/09540121.2021.1929813",
+  "title": "Tobacco smoking and HIV-related immunologic and virologic response among individuals of the Canadian HIV Observational Cohort (CANOC)",
+  "journal": "AIDS care",
+  "year": 2022,
+  "doi": "10.1080/09540121.2021.1929813",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.9
  },
  {
   "key": "pmid:34074547",
@@ -25242,21 +25235,6 @@
   "impact": 4.3
  },
  {
-  "key": "pmid:34040795",
-  "posted": 1622160000,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.1093/ve/veaa089",
-  "title": "Simulating within host human immunodeficiency virus 1 genome evolution in the persistent reservoir",
-  "journal": "Virus evolution",
-  "year": 2020,
-  "doi": "10.1093/ve/veaa089",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.8
- },
- {
   "key": "pmid:34039598",
   "posted": 1622160000,
   "authors": [
@@ -25270,6 +25248,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 16.6
+ },
+ {
+  "key": "pmid:34040795",
+  "posted": 1622160000,
+  "authors": [
+   "Jeffrey Joy"
+  ],
+  "link": "https://doi.org/10.1093/ve/veaa089",
+  "title": "Simulating within host human immunodeficiency virus 1 genome evolution in the persistent reservoir",
+  "journal": "Virus evolution",
+  "year": 2020,
+  "doi": "10.1093/ve/veaa089",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.8
  },
  {
   "key": "pmid:34035663",
@@ -25883,21 +25876,6 @@
   "impact": 5.6
  },
  {
-  "key": "pmid:33818323",
-  "posted": 1617667200,
-  "authors": [
-   "David Patrick"
-  ],
-  "link": "https://doi.org/10.1017/ice.2021.87",
-  "title": "Patterns of dental antibiotic prescribing in 2017: Australia, England, United States, and British Columbia (Canada)",
-  "journal": "Infection control and hospital epidemiology",
-  "year": 2022,
-  "doi": "10.1017/ice.2021.87",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.7
- },
- {
   "key": "pmid:33819740",
   "posted": 1617667200,
   "authors": [
@@ -25917,6 +25895,21 @@
   "impact": 12.2
  },
  {
+  "key": "pmid:33818323",
+  "posted": 1617667200,
+  "authors": [
+   "David Patrick"
+  ],
+  "link": "https://doi.org/10.1017/ice.2021.87",
+  "title": "Patterns of dental antibiotic prescribing in 2017: Australia, England, United States, and British Columbia (Canada)",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2022,
+  "doi": "10.1017/ice.2021.87",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.7
+ },
+ {
   "key": "pmid:33813121",
   "posted": 1617580800,
   "authors": [
@@ -25930,22 +25923,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.0
- },
- {
-  "key": "pmid:35655610",
-  "posted": 1617494400,
-  "authors": [
-   "Rolando Barrios",
-   "Mark Hull"
-  ],
-  "link": "https://doi.org/10.1080/20476965.2021.1906762",
-  "title": "A qualitative model of the HIV care continuum in Vancouver, Canada",
-  "journal": "Health systems (Basingstoke, England)",
-  "year": 2022,
-  "doi": "10.1080/20476965.2021.1906762",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.5
  },
  {
   "key": "pmid:33807653",
@@ -25977,6 +25954,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.6
+ },
+ {
+  "key": "pmid:35655610",
+  "posted": 1617494400,
+  "authors": [
+   "Rolando Barrios",
+   "Mark Hull"
+  ],
+  "link": "https://doi.org/10.1080/20476965.2021.1906762",
+  "title": "A qualitative model of the HIV care continuum in Vancouver, Canada",
+  "journal": "Health systems (Basingstoke, England)",
+  "year": 2022,
+  "doi": "10.1080/20476965.2021.1906762",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 3.5
  },
  {
   "key": "pmid:33808782",
@@ -26011,6 +26004,21 @@
   "impact": 1.1
  },
  {
+  "key": "pmid:33792714",
+  "posted": 1617321600,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1093/jac/dkab078",
+  "title": "2021 update to HIV-TRePS: a highly flexible and accurate system for the prediction of treatment response from incomplete baseline information in different healthcare settings",
+  "journal": "The Journal of antimicrobial chemotherapy",
+  "year": 2021,
+  "doi": "10.1093/jac/dkab078",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.3
+ },
+ {
   "key": "pmid:33791737",
   "posted": 1617321600,
   "authors": [
@@ -26027,21 +26035,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.0
- },
- {
-  "key": "pmid:33792714",
-  "posted": 1617321600,
-  "authors": [
-   "Julio Montaner"
-  ],
-  "link": "https://doi.org/10.1093/jac/dkab078",
-  "title": "2021 update to HIV-TRePS: a highly flexible and accurate system for the prediction of treatment response from incomplete baseline information in different healthcare settings",
-  "journal": "The Journal of antimicrobial chemotherapy",
-  "year": 2021,
-  "doi": "10.1093/jac/dkab078",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.3
  },
  {
   "key": "pmid:33780007",
@@ -26244,22 +26237,6 @@
   "impact": 1.6
  },
  {
-  "key": "pmid:33715655",
-  "posted": 1615852800,
-  "authors": [
-   "Jocelyn Srigley",
-   "Titus Wong"
-  ],
-  "link": "https://doi.org/10.1017/ice.2021.52",
-  "title": "Antimicrobial efficacy and durability of copper formulations over one year of hospital use",
-  "journal": "Infection control and hospital epidemiology",
-  "year": 2022,
-  "doi": "10.1017/ice.2021.52",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.7
- },
- {
   "key": "pmid:33720905",
   "posted": 1615852800,
   "authors": [
@@ -26290,6 +26267,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 15.5
+ },
+ {
+  "key": "pmid:33715655",
+  "posted": 1615852800,
+  "authors": [
+   "Jocelyn Srigley",
+   "Titus Wong"
+  ],
+  "link": "https://doi.org/10.1017/ice.2021.52",
+  "title": "Antimicrobial efficacy and durability of copper formulations over one year of hospital use",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2022,
+  "doi": "10.1017/ice.2021.52",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.7
  },
  {
   "key": "pmid:33705690",
@@ -27853,7 +27846,7 @@
   "posted": 1603411200,
   "authors": [
    "Kevin Afra",
-   "Christine Lee",
+   "Colin Lee",
    "Stephan Saad"
   ],
   "link": "https://doi.org/10.1186/s12879-020-05498-2",
@@ -29193,21 +29186,6 @@
   "impact": 2.8
  },
  {
-  "key": "pmid:32476442",
-  "posted": 1591056000,
-  "authors": [
-   "Rolando Barrios"
-  ],
-  "link": "https://doi.org/10.1080/09540121.2020.1772955",
-  "title": "Behavioural, social and structural-level risk factors for developing AIDS among HIV-positive people who use injection drugs in a Canadian setting, 1996-2017",
-  "journal": "AIDS care",
-  "year": 2020,
-  "doi": "10.1080/09540121.2020.1772955",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.9
- },
- {
   "key": "pmid:32476454",
   "posted": 1591056000,
   "authors": [
@@ -29221,6 +29199,21 @@
   "doi": "10.1080/09540121.2020.1770673",
   "source": "pubmed",
   "oa": false,
+  "impact": 1.9
+ },
+ {
+  "key": "pmid:32476442",
+  "posted": 1591056000,
+  "authors": [
+   "Rolando Barrios"
+  ],
+  "link": "https://doi.org/10.1080/09540121.2020.1772955",
+  "title": "Behavioural, social and structural-level risk factors for developing AIDS among HIV-positive people who use injection drugs in a Canadian setting, 1996-2017",
+  "journal": "AIDS care",
+  "year": 2020,
+  "doi": "10.1080/09540121.2020.1772955",
+  "source": "pubmed",
+  "oa": true,
   "impact": 1.9
  },
  {
@@ -29482,21 +29475,6 @@
   "impact": 5.6
  },
  {
-  "key": "pmid:32414480",
-  "posted": 1589760000,
-  "authors": [
-   "William Bowie"
-  ],
-  "link": "https://doi.org/10.1016/j.jogc.2020.02.110",
-  "title": "[Opinion du comité No 399 : Prise en charge des morsures de tiques et de la maladie de Lyme pendant la grossesse]",
-  "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
-  "year": 2020,
-  "doi": "10.1016/j.jogc.2020.02.110",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.2
- },
- {
   "key": "pmid:32414479",
   "posted": 1589760000,
   "authors": [
@@ -29507,6 +29485,21 @@
   "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
   "year": 2020,
   "doi": "10.1016/j.jogc.2020.01.001",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.2
+ },
+ {
+  "key": "pmid:32414480",
+  "posted": 1589760000,
+  "authors": [
+   "William Bowie"
+  ],
+  "link": "https://doi.org/10.1016/j.jogc.2020.02.110",
+  "title": "[Opinion du comité No 399 : Prise en charge des morsures de tiques et de la maladie de Lyme pendant la grossesse]",
+  "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+  "year": 2020,
+  "doi": "10.1016/j.jogc.2020.02.110",
   "source": "pubmed",
   "oa": false,
   "impact": 1.2
@@ -29573,21 +29566,6 @@
   "impact": 3.7
  },
  {
-  "key": "pmid:32375531",
-  "posted": 1588896000,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1080/14786419.2020.1762184",
-  "title": "A new diterpene and bioactivities of labdanes isolated from Buddleja marrubiifolia",
-  "journal": "Natural product research",
-  "year": 2022,
-  "doi": "10.1080/14786419.2020.1762184",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.9
- },
- {
   "key": "pmid:32380382",
   "posted": 1588896000,
   "authors": [
@@ -29606,6 +29584,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:32375531",
+  "posted": 1588896000,
+  "authors": [
+   "Horacio Bach"
+  ],
+  "link": "https://doi.org/10.1080/14786419.2020.1762184",
+  "title": "A new diterpene and bioactivities of labdanes isolated from Buddleja marrubiifolia",
+  "journal": "Natural product research",
+  "year": 2022,
+  "doi": "10.1080/14786419.2020.1762184",
+  "source": "pubmed",
+  "oa": false,
+  "impact": 1.9
  },
  {
   "key": "pmid:32376625",
@@ -30148,21 +30141,6 @@
   "impact": 4.0
  },
  {
-  "key": "pmid:32147711",
-  "posted": 1583798400,
-  "authors": [
-   "William Bowie"
-  ],
-  "link": "https://doi.org/10.1093/infdis/jiaa092",
-  "title": "Frailty Hinders Recovery From Influenza and Acute Respiratory Illness in Older Adults",
-  "journal": "The Journal of infectious diseases",
-  "year": 2020,
-  "doi": "10.1093/infdis/jiaa092",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6
- },
- {
   "key": "pmid:32146920",
   "posted": 1583798400,
   "authors": [
@@ -30176,6 +30154,21 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.7
+ },
+ {
+  "key": "pmid:32147711",
+  "posted": 1583798400,
+  "authors": [
+   "William Bowie"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaa092",
+  "title": "Frailty Hinders Recovery From Influenza and Acute Respiratory Illness in Older Adults",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiaa092",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 4.6
  },
  {
   "key": "pmid:32143186",
