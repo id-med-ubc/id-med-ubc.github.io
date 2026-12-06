@@ -21,6 +21,10 @@ input[type=search]{flex:1 1 100%;min-width:0;padding:10px 12px;border:1px solid 
 .pickers{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 select{flex:1 1 200px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem}
 .authors{font-size:.88rem;margin-top:2px}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;margin:-6px 0 16px;color:var(--muted);font-size:.92rem}
+.filters label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.filters input{width:18px;height:18px;accent-color:var(--link)}
+.badge{display:inline-block;margin-left:6px;padding:0 6px;border-radius:4px;background:var(--chip);color:var(--muted);font-size:.75rem;font-weight:normal;vertical-align:1px}
 button.more{margin-top:8px;background:var(--chip);color:var(--link);border:0;border-radius:8px;padding:8px 12px;font-size:.9rem;cursor:pointer}
 section.author{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px;scroll-margin-top:12px}
 section.author h2{margin:0 0 8px;font-size:1.15rem}
@@ -55,7 +59,13 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
       <option value="count">Sort: most papers</option>
       <option value="date">Sort: newest papers</option>
       <option value="journal">Sort: journal A–Z</option>
+      <option value="journalcount">Sort: most-published journals</option>
+      <option value="year">Sort: by year</option>
     </select>
+  </div>
+  <div class="filters">
+    <label><input type="checkbox" id="collab"> Collaborations only (2+ UBC authors)</label>
+    <label><input type="checkbox" id="oa"> Open access only</label>
   </div>
   <div id="list"></div>
 </main>
@@ -86,6 +96,7 @@ function item(p, skip) {
   const meta = [p.journal ? `<em>${esc(p.journal)}</em>` : "", p.year || "",
                 skip !== undefined && others.length ? "with " + others.map(esc).join(", ") : ""].filter(Boolean).join(" · ");
   return `<li><a class="t" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title || p.link)}</a>` +
+         (p.oa ? `<span class="badge">Open access</span>` : "") +
          (meta ? `<div class="meta">${meta}</div>` : "") +
          (skip === undefined ? `<div class="meta authors">${others.map(esc).join(", ")}</div>` : "") + `</li>`;
 }
@@ -99,7 +110,9 @@ function section(key, title, list, sub, skip, forceOpen) {
 }
 function render() {
   const q = $("q").value.trim().toLowerCase(), who = $("who").value, sort = $("sort").value;
+  const collab = $("collab").checked, oaOnly = $("oa").checked;
   const hits = pubs.filter(p => (!who || p.authors.includes(who)) &&
+    (!collab || p.authors.length >= 2) && (!oaOnly || p.oa) &&
     (!q || (p.title + " " + (p.journal || "") + " " + p.authors.join(" ")).toLowerCase().includes(q)));
   const authors = new Set(hits.flatMap(p => who ? [who] : p.authors));
   $("count").textContent = `${plural(hits.length, "paper")} · ${plural(authors.size, "author")}`;
@@ -108,7 +121,12 @@ function render() {
     const all = hits.slice().sort((a, b) => b.posted - a.posted);
     html = `<section class="author"><ul>${all.slice(0, dateShown).map(p => item(p)).join("")}</ul>` +
            (all.length > dateShown ? `<button class="more" data-k="__date">Show ${Math.min(PAGE, all.length - dateShown)} more</button>` : "") + `</section>`;
-  } else if (sort === "journal") {
+  } else if (sort === "year") {
+    const by = {};
+    for (const p of hits) (by[p.year || "Undated"] ||= []).push(p);
+    html = Object.keys(by).sort((a, b) => String(b).localeCompare(String(a)))
+      .map(y => section("y:" + y, String(y), by[y], plural(by[y].length, "paper"), undefined, false)).join("");
+  } else if (sort === "journal" || sort === "journalcount") {
     // PubMed and Crossref spell journals differently ("Open forum infectious diseases" vs
     // "Open Forum Infectious Diseases"; "... : ASHE"), so group on a folded name
     const by = {}, label = {};
@@ -119,7 +137,9 @@ function render() {
       (by[k] ||= []).push(p);
       if (!label[k] || caps(name) > caps(label[k])) label[k] = name;
     }
-    html = Object.keys(by).sort()
+    const keys = Object.keys(by).sort();
+    if (sort === "journalcount") keys.sort((a, b) => by[b].length - by[a].length);
+    html = keys
       .map(k => section("j:" + k, label[k], by[k], plural(by[k].length, "paper"), undefined, false)).join("");
   } else {
     const by = {};
@@ -144,6 +164,7 @@ fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
 }).catch(() => { $("list").innerHTML = '<p class="empty">Could not load the list.</p>'; });
 $("q").addEventListener("input", () => { dateShown = PAGE; render(); });
 $("who").addEventListener("change", () => { dateShown = PAGE; render(); window.scrollTo(0, 0); });
+for (const id of ["collab", "oa"]) $(id).addEventListener("change", () => { dateShown = PAGE; render(); });
 $("sort").addEventListener("change", () => {
   try { localStorage.setItem("sort", $("sort").value); } catch (e) {}
   dateShown = PAGE; render();
