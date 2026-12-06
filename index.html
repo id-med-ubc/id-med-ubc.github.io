@@ -21,6 +21,7 @@ input[type=search]{flex:1 1 100%;min-width:0;padding:10px 12px;border:1px solid 
 .pickers{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 select{flex:1 1 200px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:1rem}
 .authors{font-size:.88rem;margin-top:2px}
+li.year{font-weight:700;color:var(--muted);padding-top:14px;border-top:0}
 .filters{display:flex;flex-wrap:wrap;gap:8px 18px;margin:-6px 0 16px;color:var(--muted);font-size:.92rem}
 .filters label{display:flex;align-items:center;gap:6px;cursor:pointer}
 .filters input{width:18px;height:18px;accent-color:var(--link)}
@@ -53,15 +54,13 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
     <span class="count" id="count"></span>
   </div>
   <div class="pickers">
-    <select id="who" aria-label="Author"><option value="">All authors</option></select>
-    <select id="sort" aria-label="Sort">
-      <option value="author">Sort: author A–Z</option>
-      <option value="count">Sort: most papers</option>
-      <option value="date">Sort: newest papers</option>
-      <option value="journal">Sort: journal A–Z</option>
-      <option value="journalcount">Sort: most-published journals</option>
-      <option value="year">Sort: by year</option>
+    <select id="sort" aria-label="Sort by">
+      <option value="author">Sort by author</option>
+      <option value="count">Sort by number of papers</option>
+      <option value="date">Sort by date of publication</option>
+      <option value="journal">Sort by journal name</option>
     </select>
+    <select id="dir" aria-label="Order"></select>
   </div>
   <div class="filters">
     <label><input type="checkbox" id="collab"> Collaborations only (2+ UBC authors)</label>
@@ -83,13 +82,23 @@ const KEEP_OLDER = ["David Harris"];  // shows his earlier papers too (David, De
 const expanded = new Set();
 let dateShown = PAGE;
 const $ = id => document.getElementById(id);
-try { const s = localStorage.getItem("sort"); if (s) $("sort").value = s; } catch (e) {}
+let savedDir = null;
+try {
+  const s = localStorage.getItem("sort");
+  if (s && [...$("sort").options].some(o => o.value === s)) $("sort").value = s;
+  savedDir = localStorage.getItem("dir");
+} catch (e) {}
 
-function fillAuthors() {
-  const by = {};
-  for (const p of pubs) for (const a of p.authors) by[a] = (by[a] || 0) + 1;
-  $("who").innerHTML = '<option value="">All authors</option>' + Object.keys(by).sort(byName)
-    .map(n => `<option value="${esc(n)}">${esc(n)} (${by[n]})</option>`).join("");
+const DIRS = {
+  author: [["asc", "A to Z"], ["desc", "Z to A"]],
+  count: [["desc", "Most to least"], ["asc", "Least to most"]],
+  date: [["desc", "Newest to oldest"], ["asc", "Oldest to newest"]],
+  journal: [["asc", "A to Z"], ["desc", "Z to A"]],
+};
+function fillDirs(keep) {
+  const opts = DIRS[$("sort").value] || DIRS.author;
+  $("dir").innerHTML = opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
+  if (keep && opts.some(([v]) => v === keep)) $("dir").value = keep;
 }
 function item(p, skip) {
   const others = p.authors.filter(x => x !== skip);
@@ -109,24 +118,26 @@ function section(key, title, list, sub, skip, forceOpen) {
   return `<section class="author" id="${slug(key)}"><h2>${esc(title)}<small>${sub}</small></h2><ul>${shown.map(p => item(p, skip)).join("")}</ul>${btn}</section>`;
 }
 function render() {
-  const q = $("q").value.trim().toLowerCase(), who = $("who").value, sort = $("sort").value;
+  const q = $("q").value.trim().toLowerCase(), sort = $("sort").value, desc = $("dir").value === "desc";
   const collab = $("collab").checked, oaOnly = $("oa").checked;
-  const hits = pubs.filter(p => (!who || p.authors.includes(who)) &&
-    (!collab || p.authors.length >= 2) && (!oaOnly || p.oa) &&
+  const hits = pubs.filter(p => (!collab || p.authors.length >= 2) && (!oaOnly || p.oa) &&
     (!q || (p.title + " " + (p.journal || "") + " " + p.authors.join(" ")).toLowerCase().includes(q)));
-  const authors = new Set(hits.flatMap(p => who ? [who] : p.authors));
+  // searching for a person's name shows just that person's section, not all their co-authors
+  const nameHits = q ? new Set(hits.flatMap(p => p.authors).filter(a => a.toLowerCase().includes(q))) : null;
+  const authorOk = a => !nameHits || !nameHits.size || nameHits.has(a);
+  const authors = new Set(hits.flatMap(p => p.authors).filter(authorOk));
   $("count").textContent = `${plural(hits.length, "paper")} · ${plural(authors.size, "author")}`;
   let html = "";
   if (sort === "date") {
-    const all = hits.slice().sort((a, b) => b.posted - a.posted);
-    html = `<section class="author"><ul>${all.slice(0, dateShown).map(p => item(p)).join("")}</ul>` +
+    const all = hits.slice().sort((a, b) => desc ? b.posted - a.posted : a.posted - b.posted);
+    let lastYear = null, rows = "";
+    for (const p of all.slice(0, dateShown)) {
+      if (p.year !== lastYear) { rows += `<li class="year">${esc(p.year || "Undated")}</li>`; lastYear = p.year; }
+      rows += item(p);
+    }
+    html = `<section class="author"><ul>${rows}</ul>` +
            (all.length > dateShown ? `<button class="more" data-k="__date">Show ${Math.min(PAGE, all.length - dateShown)} more</button>` : "") + `</section>`;
-  } else if (sort === "year") {
-    const by = {};
-    for (const p of hits) (by[p.year || "Undated"] ||= []).push(p);
-    html = Object.keys(by).sort((a, b) => String(b).localeCompare(String(a)))
-      .map(y => section("y:" + y, String(y), by[y], plural(by[y].length, "paper"), undefined, false)).join("");
-  } else if (sort === "journal" || sort === "journalcount") {
+  } else if (sort === "journal") {
     // PubMed and Crossref spell journals differently ("Open forum infectious diseases" vs
     // "Open Forum Infectious Diseases"; "... : ASHE"), so group on a folded name
     const by = {}, label = {};
@@ -138,24 +149,25 @@ function render() {
       if (!label[k] || caps(name) > caps(label[k])) label[k] = name;
     }
     const keys = Object.keys(by).sort();
-    if (sort === "journalcount") keys.sort((a, b) => by[b].length - by[a].length);
-    html = keys
-      .map(k => section("j:" + k, label[k], by[k], plural(by[k].length, "paper"), undefined, false)).join("");
+    if (desc) keys.reverse();
+    html = keys.map(k => section("j:" + k, label[k], by[k], plural(by[k].length, "paper"), undefined, false)).join("");
   } else {
     const by = {};
-    for (const p of hits) for (const a of p.authors) if (!who || a === who) (by[a] ||= []).push(p);
-    const names = Object.keys(by).sort(sort === "count" ? (a, b) => by[b].length - by[a].length || byName(a, b) : byName);
+    for (const p of hits) for (const a of p.authors) if (authorOk(a)) (by[a] ||= []).push(p);
+    const names = Object.keys(by).sort(byName);
+    if (sort === "count") names.sort((a, b) => desc ? by[b].length - by[a].length : by[a].length - by[b].length);
+    else if (desc) names.reverse();
     html = names.map(n => {
       const since = by[n].filter(p => !p.year || p.year >= SINCE).length;
       const sub = `${plural(since, "paper")} since Jan ${SINCE}${since < by[n].length ? ` · ${by[n].length} in total` : ""}`;
-      return section(n, n, by[n], sub, n, who === n);
+      return section(n, n, by[n], sub, n, names.length === 1);
     }).join("");
   }
   $("list").innerHTML = html || `<p class="empty">No matching papers.</p>`;
 }
 fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   pubs = d.filter(p => !p.year || p.year >= SINCE || p.authors.some(a => KEEP_OLDER.includes(a)));
-  fillAuthors();
+  fillDirs(savedDir);
   const last = Math.max(...pubs.map(p => p.posted));
   if (isFinite(last)) $("foot").insertAdjacentText("beforeend",
     " Last updated " + new Date(last * 1000).toLocaleDateString("en-CA", {year: "numeric", month: "long", day: "numeric"}) + ".");
@@ -163,10 +175,14 @@ fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 }).catch(() => { $("list").innerHTML = '<p class="empty">Could not load the list.</p>'; });
 $("q").addEventListener("input", () => { dateShown = PAGE; render(); });
-$("who").addEventListener("change", () => { dateShown = PAGE; render(); window.scrollTo(0, 0); });
 for (const id of ["collab", "oa"]) $(id).addEventListener("change", () => { dateShown = PAGE; render(); });
 $("sort").addEventListener("change", () => {
-  try { localStorage.setItem("sort", $("sort").value); } catch (e) {}
+  fillDirs();
+  try { localStorage.setItem("sort", $("sort").value); localStorage.setItem("dir", $("dir").value); } catch (e) {}
+  dateShown = PAGE; render();
+});
+$("dir").addEventListener("change", () => {
+  try { localStorage.setItem("dir", $("dir").value); } catch (e) {}
   dateShown = PAGE; render();
 });
 $("list").addEventListener("click", e => {
