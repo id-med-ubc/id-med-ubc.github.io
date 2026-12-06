@@ -54,7 +54,8 @@
   "doi": "10.1080/17435889.2026.2768987",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:43135153",
@@ -117,7 +118,8 @@
   "year": 2026,
   "doi": "10.1111/tid.70355",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Hana Mitchell"
  },
  {
   "key": "adc.bmj.com/content/early/2026/11/23/archdischild-2026-331299.abstract",
@@ -162,7 +164,8 @@
   "doi": "10.2196/98305",
   "source": "pubmed",
   "oa": true,
-  "impact": 12.9
+  "impact": 12.9,
+  "last": "Melanie Murray"
  },
  {
   "key": "ovid.com/jnls/journaladdictionmedicine/abstract/10.1097/adm.0000000000001801~behavioral-and-structural-factors-linking-psychological",
@@ -220,7 +223,8 @@
   "doi": "10.1177/15598276261506481",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "first": "Jocelyn Srigley"
  },
  {
   "key": "academic.oup.com/cid/advance-article/doi/10.1093/cid/ciag748/9108555",
@@ -234,7 +238,8 @@
   "year": 2026,
   "doi": "10.1093/cid/ciag748",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Michael Hawkes"
  },
  {
   "key": "onlinelibrary.wiley.com/doi/pdf/10.1111/liv.70916",
@@ -266,7 +271,9 @@
   "year": 2027,
   "doi": "10.1016/j.vaccine.2026.129365",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Jeffrey Wong",
+  "last": "Deb Money"
  },
  {
   "key": "journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004975",
@@ -310,7 +317,8 @@
   "year": 2026,
   "doi": "10.1093/cid/ciag431",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:43077637",
@@ -325,7 +333,8 @@
   "doi": "10.1093/ije/dyag259",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Daniel Leung"
  },
  {
   "key": "sciencedirect.com/science/article/pii/s0735675726006066",
@@ -354,7 +363,8 @@
   "doi": "10.1093/cid/ciag433",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:43062039",
@@ -369,7 +379,8 @@
   "doi": "10.1093/cid/ciag432",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:43062047",
@@ -384,7 +395,8 @@
   "doi": "10.1093/cid/ciag430",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "science.org/doi/full/10.1126/science.aej1376",
@@ -472,7 +484,8 @@
   "year": 2026,
   "doi": "10.3389/fpubh.2026.1933658",
   "oa": true,
-  "impact": 6.2
+  "impact": 6.2,
+  "last": "Julio Montaner"
  },
  {
   "key": "sciencedirect.com/science/article/pii/s1755436526000757",
@@ -515,7 +528,8 @@
   "doi": "10.3138/jammi-2026-0010",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:43017695",
@@ -533,7 +547,8 @@
   "doi": "10.3138/jammi-2026-0011",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Shaqil Peermohamed"
  },
  {
   "key": "pmid:43017667",
@@ -548,7 +563,8 @@
   "doi": "10.3138/jammi-2026-0009",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Charlotte Rosen"
  },
  {
   "key": "pmid:43004345",
@@ -583,7 +599,8 @@
   "year": 2026,
   "doi": "10.1111/petr.70508",
   "oa": true,
-  "impact": 1.5
+  "impact": 1.5,
+  "last": "Hana Mitchell"
  },
  {
   "key": "pmid:42979070",
@@ -601,7 +618,8 @@
   "doi": "10.1128/asmcr.00116-26",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.2
+  "impact": 0.2,
+  "last": "Suefay Liu"
  },
  {
   "key": "onlinelibrary.wiley.com/doi/10.1111/tid.70341",
@@ -630,7 +648,8 @@
   "doi": "10.4212/cjhp.3898",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "James Douglas"
  },
  {
   "key": "pmid:42950326",
@@ -661,7 +680,8 @@
   "doi": "10.3138/cpj-25-0091",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.8
+  "impact": 1.8,
+  "last": "Katherine Plewes"
  },
  {
   "key": "pmid:42945547",
@@ -721,7 +741,8 @@
   "doi": "10.17269/s41997-026-01268-w",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "David Moore"
  },
  {
   "key": "pmid:42891984",
@@ -736,7 +757,8 @@
   "doi": "10.1080/17435889.2026.2749655",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:42892792",
@@ -755,7 +777,8 @@
   "doi": "10.1093/ofid/ofag627",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Sara Belga"
  },
  {
   "key": "pmid:42888371",
@@ -790,7 +813,9 @@
   "doi": "10.1017/ice.2026.10566",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Michael Payne",
+  "last": "Victor Leung"
  },
  {
   "key": "pmid:42881239",
@@ -805,7 +830,8 @@
   "doi": "10.1038/s41581-026-01138-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 23.0
+  "impact": 23.0,
+  "first": "Michael Hawkes"
  },
  {
   "key": "pmid:42877250",
@@ -835,7 +861,8 @@
   "doi": "10.1093/ofid/ofag649",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:42872194",
@@ -858,7 +885,8 @@
   "doi": "10.1093/ofid/ofag654",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Patrick Tang"
  },
  {
   "key": "pmid:42873548",
@@ -873,7 +901,8 @@
   "doi": "10.1093/cid/ciag553",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:42866990",
@@ -903,7 +932,8 @@
   "doi": "10.1099/acmi.0.001248.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Jennifer Losie"
  },
  {
   "key": "pmid:42852434",
@@ -964,7 +994,9 @@
   "doi": "10.1093/jcag/gwag021",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.6
+  "impact": 0.6,
+  "first": "Theodore Steiner",
+  "last": "Christine Lee"
  },
  {
   "key": "pmid:42833230",
@@ -1054,7 +1086,8 @@
   "doi": "10.1080/17435889.2026.2738705",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:42788376",
@@ -1191,7 +1224,8 @@
   "doi": "10.1093/ofid/ofag535",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Christine Lukac"
  },
  {
   "key": "pmid:42744154",
@@ -1208,7 +1242,8 @@
   "doi": "10.1016/j.cct.2026.108475",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:42734914",
@@ -1238,7 +1273,8 @@
   "doi": "10.1021/acsinfecdis.6c00420",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:42724645",
@@ -1346,7 +1382,8 @@
   "doi": "10.1097/INF.0000000000005394",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.1
+  "impact": 2.1,
+  "last": "Shazia Masud"
  },
  {
   "key": "pmid:42691825",
@@ -1378,7 +1415,8 @@
   "doi": "10.1016/j.drugpo.2026.105477",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:42643652",
@@ -1426,7 +1464,8 @@
   "doi": "10.1002/jmv.71117",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Sara Belga"
  },
  {
   "key": "pmid:42637249",
@@ -1441,7 +1480,8 @@
   "doi": "10.1503/cmaj.260060",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Kevin Meesters"
  },
  {
   "key": "pmid:42633853",
@@ -1458,7 +1498,9 @@
   "doi": "10.1016/j.trim.2026.102441",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.8
+  "impact": 1.8,
+  "first": "Sara Belga",
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:42616861",
@@ -1505,7 +1547,8 @@
   "doi": "10.1177/17455057261465472",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.6
+  "impact": 5.6,
+  "last": "Elizabeth King"
  },
  {
   "key": "pmid:42586106",
@@ -1552,7 +1595,8 @@
   "doi": "10.1093/jtm/taag074",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.3
+  "impact": 4.3,
+  "last": "William Connors"
  },
  {
   "key": "pmid:42527336",
@@ -1569,7 +1613,8 @@
   "doi": "10.46747/cfp.720708451",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:42518640",
@@ -1615,7 +1660,8 @@
   "doi": "10.1099/acmi.0.001163.v4",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Richard Lester"
  },
  {
   "key": "pmid:42486365",
@@ -1693,7 +1739,8 @@
   "doi": "10.1136/sextrans-2025-056882",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.8
+  "impact": 0.8,
+  "first": "Troy Grennan"
  },
  {
   "key": "pmid:42462164",
@@ -1708,7 +1755,8 @@
   "doi": "10.1093/infdis/jiag362",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:42453778",
@@ -1771,7 +1819,9 @@
   "doi": "10.1038/s44528-026-00004-7",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.0
+  "impact": 0.0,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:42429629",
@@ -1832,7 +1882,8 @@
   "doi": "10.1017/ice.2026.10476",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:42403496",
@@ -1862,7 +1913,8 @@
   "doi": "10.34133/csbj.0148",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.5
+  "impact": 6.5,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:42390683",
@@ -1893,7 +1945,8 @@
   "doi": "10.1016/S0140-6736(26)00512-X",
   "source": "pubmed",
   "oa": false,
-  "impact": 20.0
+  "impact": 20.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:42384363",
@@ -1908,7 +1961,8 @@
   "doi": "10.1021/acsinfecdis.6c00093",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:42375661",
@@ -1929,7 +1983,8 @@
   "doi": "10.1017/ash.2026.10753",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Nancy Matic"
  },
  {
   "key": "pmid:42368399",
@@ -1974,7 +2029,8 @@
   "doi": "10.3390/neurosci7030073",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Eugene Yeung"
  },
  {
   "key": "pmid:42328163",
@@ -2053,7 +2109,8 @@
   "doi": "10.1080/17435889.2026.2689414",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:42291841",
@@ -2115,7 +2172,8 @@
   "doi": "10.1080/10826084.2026.2682299",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.4
+  "impact": 2.4,
+  "last": "David Moore"
  },
  {
   "key": "pmid:42284362",
@@ -2161,7 +2219,8 @@
   "doi": "10.1186/s12985-026-03206-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:42242343",
@@ -2179,7 +2238,9 @@
   "doi": "10.1016/j.ijpara.2026.104897",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.2
+  "impact": 3.2,
+  "first": "Adriana Cabrera",
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:42238429",
@@ -2194,7 +2255,8 @@
   "doi": "10.64898/2026.05.14.26353143",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:42235916",
@@ -2276,7 +2338,8 @@
   "doi": "10.1093/ofid/ofag269",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Mark Hull"
  },
  {
   "key": "pmid:42182844",
@@ -2321,7 +2384,8 @@
   "doi": "10.1016/j.mmcr.2026.100791",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.5
+  "impact": 1.5,
+  "last": "Anthony Lieu"
  },
  {
   "key": "pmid:42149931",
@@ -2414,7 +2478,9 @@
   "doi": "10.3138/jammi-2024-0036",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Adrianna Gunton",
+  "last": "William Connors"
  },
  {
   "key": "pmid:42130502",
@@ -2430,7 +2496,8 @@
   "doi": "10.1017/ash.2026.10376",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Colin Lee"
  },
  {
   "key": "pmid:42132636",
@@ -2461,7 +2528,8 @@
   "doi": "10.3138/jammi-2025-0029",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Shaqil Peermohamed"
  },
  {
   "key": "pmid:42118743",
@@ -2476,7 +2544,8 @@
   "doi": "10.1371/journal.pone.0348277",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:42111963",
@@ -2508,7 +2577,8 @@
   "doi": "10.1016/j.dadr.2026.100440",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:42110881",
@@ -2523,7 +2593,8 @@
   "doi": "10.1093/ve/veag025",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:42092317",
@@ -2553,7 +2624,8 @@
   "year": 2026,
   "doi": "10.64898/2026.04.29.26352095",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:42091091",
@@ -2570,7 +2642,8 @@
   "doi": "10.1097/QAI.0000000000003898",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:42094854",
@@ -2586,7 +2659,8 @@
   "doi": "10.1099/acmi.0.001160.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Natasha Press"
  },
  {
   "key": "pmid:42070371",
@@ -2632,7 +2706,8 @@
   "doi": "10.1097/QCO.0000000000001197",
   "source": "pubmed",
   "oa": false,
-  "impact": 5.3
+  "impact": 5.3,
+  "last": "Sara Belga"
  },
  {
   "key": "pmid:42055616",
@@ -2648,7 +2723,9 @@
   "doi": "10.1136/bmjopen-2025-110123",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:42053091",
@@ -2695,7 +2772,8 @@
   "doi": "10.1080/21645515.2026.2664323",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:42048598",
@@ -2711,7 +2789,8 @@
   "doi": "10.1080/21645515.2026.2658377",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:42038634",
@@ -2756,7 +2835,8 @@
   "doi": "10.3390/tropicalmed11040102",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "first": "Yazdan Mirzanejad"
  },
  {
   "key": "pmid:42034835",
@@ -2836,7 +2916,9 @@
   "doi": "10.1128/jcm.01438-25",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Catherine Hogan",
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:42013488",
@@ -2860,7 +2942,9 @@
   "doi": "10.1016/j.diagmicrobio.2026.117419",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Jasmine Ahmed-Bentley",
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:42007693",
@@ -2896,7 +2980,9 @@
   "doi": "10.1099/acmi.0.001122.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Calvin Lo",
+  "last": "Victor Yuen"
  },
  {
   "key": "pmid:41994040",
@@ -2926,7 +3012,8 @@
   "doi": "10.1016/j.drugalcdep.2026.113159",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "David Moore"
  },
  {
   "key": "pmid:41980780",
@@ -3142,7 +3229,8 @@
   "doi": "10.1097/QAD.0000000000004424",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:41882623",
@@ -3189,7 +3277,8 @@
   "doi": "10.1080/17435889.2026.2648661",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:41863181",
@@ -3297,7 +3386,8 @@
   "doi": "10.1371/journal.pone.0344862",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:41847149",
@@ -3327,7 +3417,8 @@
   "doi": "10.1093/cid/ciag192",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:41836062",
@@ -3343,7 +3434,8 @@
   "doi": "10.1186/s44330-026-00064-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 9.0
+  "impact": 9.0,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:41833900",
@@ -3359,7 +3451,8 @@
   "doi": "10.1016/j.jogc.2026.103262",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:41827034",
@@ -3454,7 +3547,9 @@
   "doi": "10.1093/infdis/jiag118",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:41801208",
@@ -3516,7 +3611,8 @@
   "doi": "10.1002/hsr2.71801",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:41756203",
@@ -3536,7 +3632,8 @@
   "doi": "10.1093/ofid/ofag056",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Sara Belga"
  },
  {
   "key": "pmid:41756205",
@@ -3555,7 +3652,8 @@
   "doi": "10.1093/ofid/ofag046",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "William Connors"
  },
  {
   "key": "pmid:41756204",
@@ -3602,7 +3700,8 @@
   "doi": "10.1080/09540121.2026.2633288",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "David Moore"
  },
  {
   "key": "pmid:41731436",
@@ -3649,7 +3748,8 @@
   "doi": "10.1016/j.jcv.2026.105926",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:41702622",
@@ -3714,7 +3814,8 @@
   "doi": "10.7554/eLife.95666",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:41690240",
@@ -3760,7 +3861,8 @@
   "doi": "10.1017/ash.2025.10279",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Kevin Afra"
  },
  {
   "key": "pmid:41678826",
@@ -3791,7 +3893,8 @@
   "doi": "10.1111/hiv.70206",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:41659077",
@@ -3805,7 +3908,8 @@
   "year": 2026,
   "doi": "10.64898/2025.11.27.25341157",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:41659429",
@@ -3820,7 +3924,8 @@
   "doi": "10.64898/2026.01.27.701854",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:41652581",
@@ -3837,7 +3942,8 @@
   "doi": "10.1186/s12954-026-01410-4",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.2
+  "impact": 5.2,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:41645799",
@@ -3914,7 +4020,8 @@
   "doi": "10.1080/17435889.2026.2624741",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:41606790",
@@ -3929,7 +4036,8 @@
   "doi": "10.1093/jleuko/qiag014",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:41609690",
@@ -3962,7 +4070,8 @@
   "doi": "10.1136/sextrans-2025-056807",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.8
+  "impact": 0.8,
+  "first": "Julio Montaner"
  },
  {
   "key": "pmid:41599038",
@@ -3978,7 +4087,8 @@
   "doi": "10.3390/pathogens15010054",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Colin Lee"
  },
  {
   "key": "pmid:41591385",
@@ -4026,7 +4136,9 @@
   "doi": "10.1016/S1473-3099(25)00773-X",
   "source": "pubmed",
   "oa": false,
-  "impact": 9.5
+  "impact": 9.5,
+  "first": "Elspeth MacBain",
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:41575736",
@@ -4042,7 +4154,8 @@
   "doi": "10.1158/1055-9965.EPI-25-0890",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.8
+  "impact": 0.8,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:41559518",
@@ -4057,7 +4170,8 @@
   "doi": "10.1111/hiv.70190",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Elizabeth King"
  },
  {
   "key": "pmid:41544957",
@@ -4072,7 +4186,8 @@
   "doi": "10.1016/j.chest.2025.12.041",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.6
+  "impact": 0.6,
+  "first": "Anthony Lieu"
  },
  {
   "key": "pmid:41546006",
@@ -4117,7 +4232,8 @@
   "doi": "10.1111/vox.70177",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.4
+  "impact": 1.4,
+  "last": "Marie Yan"
  },
  {
   "key": "pmid:41532772",
@@ -4164,7 +4280,8 @@
   "doi": "10.1080/17435889.2026.2614545",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:41514528",
@@ -4194,7 +4311,8 @@
   "doi": "10.1038/s41598-025-33619-x",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:41506677",
@@ -4209,7 +4327,8 @@
   "doi": "10.1183/13993003.02333-2025",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.8
+  "impact": 0.8,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:41494683",
@@ -4227,7 +4346,8 @@
   "doi": "10.1111/hiv.70188",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "David Moore"
  },
  {
   "key": "pmid:41486460",
@@ -4272,7 +4392,8 @@
   "doi": "10.1093/cid/ciaf459",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:41457990",
@@ -4288,7 +4409,9 @@
   "doi": "10.1097/QAD.0000000000004389",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Elspeth MacBain",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:41451988",
@@ -4310,7 +4433,8 @@
   "doi": "10.1128/spectrum.02511-25",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:41439370",
@@ -4345,7 +4469,8 @@
   "doi": "10.3390/tropicalmed10120328",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "last": "Shannon Turvey"
  },
  {
   "key": "pmid:41433303",
@@ -4375,7 +4500,8 @@
   "doi": "10.1111/imm.70086",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:41422328",
@@ -4392,7 +4518,8 @@
   "doi": "10.1038/s41598-025-32629-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:41419448",
@@ -4407,7 +4534,8 @@
   "doi": "10.1093/cid/ciaf462",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:41419214",
@@ -4422,7 +4550,8 @@
   "doi": "10.1093/cid/ciaf463",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:41419213",
@@ -4437,7 +4566,8 @@
   "doi": "10.1093/cid/ciaf460",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:41414903",
@@ -4452,7 +4582,8 @@
   "doi": "10.1093/cid/ciaf461",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:41411318",
@@ -4482,7 +4613,8 @@
   "doi": "10.4102/phcfm.v17i1.5282",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Davie Wong"
  },
  {
   "key": "pmid:41397709",
@@ -4497,7 +4629,8 @@
   "doi": "10.1503/cmaj.251245",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Julio Montaner"
  },
  {
   "key": "pmid:41396589",
@@ -4550,7 +4683,9 @@
   "doi": "10.1016/j.diagmicrobio.2025.117216",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Hasan Hamze",
+  "last": "Michael Payne"
  },
  {
   "key": "pmid:41364728",
@@ -4570,7 +4705,8 @@
   "doi": "10.1371/journal.pmed.1004827",
   "source": "pubmed",
   "oa": true,
-  "impact": 11.8
+  "impact": 11.8,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:41356366",
@@ -4599,7 +4735,8 @@
   "year": 2025,
   "doi": "10.1503/cmaj.250714",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "David Harris"
  },
  {
   "key": "pmid:41351541",
@@ -4614,7 +4751,8 @@
   "doi": "10.1093/jleuko/qiaf177",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:41343987",
@@ -4647,7 +4785,8 @@
   "doi": "10.1128/spectrum.02167-25",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:41338059",
@@ -4670,7 +4809,8 @@
   "doi": "10.1016/j.diagmicrobio.2025.117207",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:41332872",
@@ -4794,7 +4934,8 @@
   "doi": "10.1080/09540121.2025.2588379",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Elizabeth King"
  },
  {
   "key": "pmid:41297718",
@@ -4842,7 +4983,8 @@
   "doi": "10.1017/ash.2025.10229",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Davie Wong"
  },
  {
   "key": "pmid:41290311",
@@ -4873,7 +5015,8 @@
   "doi": "10.17269/s41997-025-01136-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "David Moore"
  },
  {
   "key": "pmid:41294328",
@@ -4995,7 +5138,8 @@
   "doi": "10.1177/17562848251395566",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.0
+  "impact": 5.0,
+  "first": "Christine Lee"
  },
  {
   "key": "pmid:41232072",
@@ -5055,7 +5199,8 @@
   "doi": "10.1080/17435889.2025.2587714",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:41206550",
@@ -5100,7 +5245,8 @@
   "doi": "10.1016/j.jviromet.2025.115297",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:41187340",
@@ -5131,7 +5277,8 @@
   "doi": "10.1080/23744235.2025.2576688",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.0
+  "impact": 3.0,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:41170946",
@@ -5146,7 +5293,8 @@
   "doi": "10.1128/aac.00478-25",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:41165332",
@@ -5195,7 +5343,8 @@
   "doi": "10.1097/OLQ.0000000000002269",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.8
+  "impact": 1.8,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:41165434",
@@ -5246,7 +5395,9 @@
   "doi": "10.1017/ice.2025.10313",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Nancy Matic",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:41150668",
@@ -5307,7 +5458,8 @@
   "doi": "10.1016/j.jiph.2025.102991",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:41104050",
@@ -5322,7 +5474,8 @@
   "doi": "10.1093/ve/veaf077",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:41088802",
@@ -5337,7 +5490,8 @@
   "doi": "10.1080/21645515.2025.2571277",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:41086543",
@@ -5356,7 +5510,8 @@
   "doi": "10.1016/j.jcv.2025.105879",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Alissa Wright"
  },
  {
   "key": "pmid:41088348",
@@ -5405,7 +5560,8 @@
   "doi": "10.1186/s44263-025-00209-y",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.6
+  "impact": 5.6,
+  "last": "David Moore"
  },
  {
   "key": "pmid:41065362",
@@ -5420,7 +5576,8 @@
   "doi": "10.1128/jcm.02042-24",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:41062635",
@@ -5466,7 +5623,8 @@
   "doi": "10.1503/cmaj.152855-l",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Dave Goldfarb"
  },
  {
   "key": "pmid:41047233",
@@ -5496,7 +5654,8 @@
   "doi": "10.1016/j.exppara.2025.109033",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:41049475",
@@ -5558,7 +5717,8 @@
   "doi": "10.1136/bmjopen-2025-100560",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:41031486",
@@ -5573,7 +5733,8 @@
   "doi": "10.1093/etojnl/vgaf245",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.8
+  "impact": 3.8,
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:41022543",
@@ -5724,7 +5885,8 @@
   "doi": "10.1136/archdischild-2025-329055",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.6
+  "impact": 0.6,
+  "last": "Kevin Meesters"
  },
  {
   "key": "pmid:40960696",
@@ -5759,7 +5921,8 @@
   "doi": "10.1128/spectrum.02181-25",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:40934254",
@@ -5776,7 +5939,8 @@
   "doi": "10.1371/journal.pone.0330853",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:40928131",
@@ -5852,7 +6016,8 @@
   "doi": "10.1016/j.jviromet.2025.115260",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:40916486",
@@ -5972,7 +6137,8 @@
   "doi": "10.1016/j.cmi.2025.08.026",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "last": "Patrick Tang"
  },
  {
   "key": "pmid:40873027",
@@ -6019,7 +6185,8 @@
   "doi": "10.1371/journal.pone.0328764",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "first": "Muhammad Rehan"
  },
  {
   "key": "pmid:40839532",
@@ -6040,7 +6207,9 @@
   "doi": "10.1093/clinchem/hvaf093",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "first": "Gordon Ritchie",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:40833801",
@@ -6073,7 +6242,9 @@
   "doi": "10.14745/ccdr.v51i05a05",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "first": "Elspeth MacBain",
+  "last": "Jan Hajek"
  },
  {
   "key": "pmid:40831490",
@@ -6167,7 +6338,8 @@
   "doi": "10.1016/j.mimet.2025.107230",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.8
+  "impact": 2.8,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:40817225",
@@ -6217,7 +6389,8 @@
   "doi": "10.1016/j.vaccine.2025.127594",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:40760081",
@@ -6232,7 +6405,8 @@
   "doi": "10.1038/s44259-025-00143-x",
   "source": "pubmed",
   "oa": true,
-  "impact": 18.8
+  "impact": 18.8,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:40760828",
@@ -6247,7 +6421,8 @@
   "doi": "10.1111/hiv.70093",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "first": "Charlotte Rosen"
  },
  {
   "key": "pmid:40753700",
@@ -6270,7 +6445,8 @@
   "doi": "10.1016/j.diagmicrobio.2025.117034",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Aleksandra Stefanovic"
  },
  {
   "key": "pmid:40749993",
@@ -6333,7 +6509,8 @@
   "doi": "10.1186/s13722-025-00586-7",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.3
+  "impact": 3.3,
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:40730406",
@@ -6378,7 +6555,8 @@
   "doi": "10.1080/14760584.2025.2539884",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "first": "Wayne Ghesquiere"
  },
  {
   "key": "pmid:40706255",
@@ -6429,7 +6607,9 @@
   "doi": "10.3390/tropicalmed10070194",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "first": "Adriana Cabrera",
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:40711078",
@@ -6446,7 +6626,8 @@
   "doi": "10.3390/tropicalmed10070202",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "last": "Yazdan Mirzanejad"
  },
  {
   "key": "pmid:40695040",
@@ -6476,7 +6657,8 @@
   "doi": "10.1111/tid.70054",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Sara Belga"
  },
  {
   "key": "pmid:40697976",
@@ -6521,7 +6703,8 @@
   "doi": "10.1093/infdis/jiaf382",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:40688764",
@@ -6551,7 +6734,8 @@
   "doi": "10.1016/j.infpip.2025.100473",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:40669894",
@@ -6568,7 +6752,8 @@
   "doi": "10.1136/bmjopen-2025-099263",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:40672708",
@@ -6585,7 +6770,9 @@
   "doi": "10.3138/jammi-2024-0013",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Torrance Oravec",
+  "last": "Alissa Wright"
  },
  {
   "key": "pmid:40671853",
@@ -6602,7 +6789,9 @@
   "doi": "10.3138/jammi-2024-0018",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Agatha Jassem",
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:40673052",
@@ -6618,7 +6807,8 @@
   "doi": "10.3138/jammi-2024-0034",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "William Connors"
  },
  {
   "key": "pmid:40672717",
@@ -6648,7 +6838,8 @@
   "doi": "10.3138/jammi-2024-0027",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Muhammad Morshed"
  },
  {
   "key": "pmid:40673047",
@@ -6664,7 +6855,9 @@
   "doi": "10.3138/jammi-2024-0025",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Jollee Fung",
+  "last": "William Connors"
  },
  {
   "key": "pmid:40651577",
@@ -6680,7 +6873,8 @@
   "doi": "10.1016/j.jogc.2025.103032",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:40652275",
@@ -6776,7 +6970,8 @@
   "doi": "10.1017/ash.2025.10061",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Victor Leung"
  },
  {
   "key": "pmid:40599222",
@@ -6794,7 +6989,9 @@
   "doi": "10.23889/ijpds.v10i2.2926",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.6
+  "impact": 0.6,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:40596393",
@@ -6809,7 +7006,8 @@
   "doi": "10.1038/s41598-025-06940-8",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:40596857",
@@ -6856,7 +7054,8 @@
   "doi": "10.1055/a-2644-7250",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Kevin Afra"
  },
  {
   "key": "pmid:40568840",
@@ -6871,7 +7070,8 @@
   "doi": "10.1080/17435889.2025.2518912",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:40565114",
@@ -6886,7 +7086,8 @@
   "doi": "10.3390/ijms26125650",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:40570199",
@@ -6916,7 +7117,8 @@
   "doi": "10.1007/s12630-025-02983-7",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "first": "Tyson Miao"
  },
  {
   "key": "pmid:40539673",
@@ -6991,7 +7193,8 @@
   "doi": "10.3389/falgy.2025.1621332",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "David Patrick"
  },
  {
   "key": "pmid:40472672",
@@ -7044,7 +7247,8 @@
   "doi": "10.1099/jmm.0.002022",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.0
+  "impact": 3.0,
+  "last": "Aleksandra Stefanovic"
  },
  {
   "key": "pmid:40474813",
@@ -7110,7 +7314,8 @@
   "doi": "10.1016/j.jcv.2025.105807",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Chanson Brumme"
  },
  {
   "key": "pmid:40462501",
@@ -7158,7 +7363,8 @@
   "doi": "10.1371/journal.pntd.0013084",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:40454224",
@@ -7173,7 +7379,8 @@
   "doi": "10.1002/ece3.71475",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:40453520",
@@ -7205,7 +7412,8 @@
   "doi": "10.1177/09564624251347458",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:40443788",
@@ -7288,7 +7496,9 @@
   "doi": "10.3390/tropicalmed10050120",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "first": "Victor Leung",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:40410006",
@@ -7320,7 +7530,8 @@
   "doi": "10.1007/s10461-025-04769-w",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:40398329",
@@ -7352,7 +7563,8 @@
   "doi": "10.1128/spectrum.02023-24",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:40393712",
@@ -7370,7 +7582,9 @@
   "doi": "10.1503/cmaj.250128",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Victor Leung",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:40383198",
@@ -7448,7 +7662,8 @@
   "doi": "10.1371/journal.pone.0321690",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:40358920",
@@ -7463,7 +7678,8 @@
   "doi": "10.1097/QAI.0000000000003694",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Chanson Brumme"
  },
  {
   "key": "pmid:40350127",
@@ -7555,7 +7771,9 @@
   "doi": "10.1093/cid/ciaf232",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Jollee Fung",
+  "last": "Sara Belga"
  },
  {
   "key": "pmid:40325922",
@@ -7586,7 +7804,9 @@
   "doi": "10.1093/cid/ciaf220",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Troy Grennan",
+  "last": "Mark Hull"
  },
  {
   "key": "pmid:40295787",
@@ -7602,7 +7822,9 @@
   "doi": "10.1038/s44259-025-00100-8",
   "source": "pubmed",
   "oa": true,
-  "impact": 18.8
+  "impact": 18.8,
+  "first": "Adriana Cabrera",
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:40299540",
@@ -7679,7 +7901,9 @@
   "doi": "10.3390/tropicalmed10040108",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "first": "Calvin Lo",
+  "last": "Shazia Masud"
  },
  {
   "key": "pmid:40252962",
@@ -7696,7 +7920,8 @@
   "doi": "10.1016/j.jpeds.2025.114594",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.9
+  "impact": 2.9,
+  "first": "Jennifer Tam"
  },
  {
   "key": "pmid:40241714",
@@ -7726,7 +7951,8 @@
   "doi": "10.1093/oxfimm/iqaf002",
   "source": "pubmed",
   "oa": true,
-  "impact": 8.6
+  "impact": 8.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:40216789",
@@ -7792,7 +8018,9 @@
   "doi": "10.1093/jac/dkaf114",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.3
+  "impact": 4.3,
+  "first": "Hasan Hamze",
+  "last": "Nancy Matic"
  },
  {
   "key": "pmid:40177026",
@@ -7838,7 +8066,8 @@
   "doi": "10.1016/j.lana.2025.101021",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:40170323",
@@ -7856,7 +8085,8 @@
   "doi": "10.1177/10497323251318218",
   "source": "pubmed",
   "oa": false,
-  "impact": 5.2
+  "impact": 5.2,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:40163976",
@@ -7873,7 +8103,8 @@
   "doi": "10.1016/j.vaccine.2025.127030",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Kevin Meesters"
  },
  {
   "key": "pmid:40164804",
@@ -7923,7 +8154,9 @@
   "doi": "10.1128/jcm.01987-24",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Heather Glassman",
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:40147464",
@@ -7938,7 +8171,8 @@
   "doi": "10.1016/S1473-3099(25)00146-X",
   "source": "pubmed",
   "oa": false,
-  "impact": 9.5
+  "impact": 9.5,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:40149123",
@@ -7975,7 +8209,9 @@
   "doi": "10.3390/tropicalmed10030075",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "first": "Julio Montaner",
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:40132940",
@@ -7990,7 +8226,8 @@
   "doi": "10.1136/bcr-2024-263948",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.7
+  "impact": 0.7,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:40135079",
@@ -8006,7 +8243,8 @@
   "doi": "10.1099/acmi.0.000901.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Calvin Lo"
  },
  {
   "key": "pmid:40123051",
@@ -8036,7 +8274,8 @@
   "doi": "10.1016/S1473-3099(24)00740-0",
   "source": "pubmed",
   "oa": true,
-  "impact": 9.5
+  "impact": 9.5,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:40110112",
@@ -8100,7 +8339,8 @@
   "doi": "10.1093/biomtc/ujaf018",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:40083965",
@@ -8130,7 +8370,8 @@
   "doi": "10.1016/j.cyto.2025.156911",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:40070814",
@@ -8189,7 +8430,8 @@
   "year": 2025,
   "doi": "10.1101/2025.02.26.25322966",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:40061248",
@@ -8204,7 +8446,8 @@
   "doi": "10.1093/pch/pxae082",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.4
+  "impact": 1.4,
+  "first": "Basil Kadoura"
  },
  {
   "key": "pmid:40044190",
@@ -8220,7 +8463,8 @@
   "doi": "10.1136/bmjopen-2024-088818",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:40037609",
@@ -8283,7 +8527,8 @@
   "doi": "10.1136/bmjph-2023-000627",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.8
+  "impact": 2.8,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:40010888",
@@ -8298,7 +8543,8 @@
   "doi": "10.1016/j.jogc.2025.102780",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:40010889",
@@ -8313,7 +8559,8 @@
   "doi": "10.1016/j.jogc.2025.102781",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:40011075",
@@ -8345,7 +8592,8 @@
   "doi": "10.3390/v17020161",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:40003295",
@@ -8378,7 +8626,8 @@
   "doi": "10.1097/QAD.0000000000004158",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:39986133",
@@ -8393,7 +8642,8 @@
   "doi": "10.1016/j.diagmicrobio.2025.116749",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:39974885",
@@ -8454,7 +8704,8 @@
   "doi": "10.1111/ajad.70011",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.3
+  "impact": 1.3,
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:39968306",
@@ -8534,7 +8785,8 @@
   "doi": "10.1186/s12913-025-12374-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:39950010",
@@ -8549,7 +8801,8 @@
   "doi": "10.1017/ash.2025.19",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Davie Wong"
  },
  {
   "key": "pmid:39941133",
@@ -8564,7 +8817,8 @@
   "doi": "10.3390/ijms26031366",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:39940077",
@@ -8579,7 +8833,8 @@
   "doi": "10.1097/QAI.0000000000003649",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:39937043",
@@ -8594,7 +8849,8 @@
   "doi": "10.1080/17435889.2025.2463864",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:39935733",
@@ -8672,7 +8928,8 @@
   "doi": "10.1017/S0950268825000159",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:39918320",
@@ -8694,7 +8951,9 @@
   "doi": "10.1128/spectrum.01006-24",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Aleksandra Stefanovic",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:39906736",
@@ -8724,7 +8983,8 @@
   "doi": "10.1016/j.diagmicrobio.2025.116697",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:39898697",
@@ -8757,7 +9017,8 @@
   "doi": "10.1097/INF.0000000000004733",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.1
+  "impact": 2.1,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:39890757",
@@ -8824,7 +9085,9 @@
   "doi": "10.1093/cid/ciaf043",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Troy Grennan",
+  "last": "Mark Hull"
  },
  {
   "key": "pmid:39878676",
@@ -8884,7 +9147,8 @@
   "doi": "10.1093/cid/ciae626",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:39856228",
@@ -8936,7 +9200,9 @@
   "doi": "10.1016/j.jcv.2025.105762",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Michael Payne",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:39818145",
@@ -8966,7 +9232,8 @@
   "doi": "10.1093/cid/ciaf021",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Anthony Lieu"
  },
  {
   "key": "pmid:39813181",
@@ -8981,7 +9248,8 @@
   "doi": "10.1371/journal.pdig.0000625",
   "source": "pubmed",
   "oa": true,
-  "impact": 13.1
+  "impact": 13.1,
+  "first": "Richard Lester"
  },
  {
   "key": "pmid:39807477",
@@ -9028,7 +9296,8 @@
   "doi": "10.14218/JCTH.2024.00248",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.5
+  "impact": 6.5,
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:39802584",
@@ -9044,7 +9313,8 @@
   "doi": "10.1016/j.ijppaw.2024.101031",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.9
+  "impact": 2.9,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:39802824",
@@ -9074,7 +9344,8 @@
   "doi": "10.3390/diagnostics15010103",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.1
+  "impact": 6.1,
+  "last": "Katherine Plewes"
  },
  {
   "key": "pmid:39789804",
@@ -9135,7 +9406,8 @@
   "doi": "10.1093/cid/ciae640",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Peter Phillips"
  },
  {
   "key": "pmid:39763533",
@@ -9217,7 +9489,9 @@
   "doi": "10.1056/NEJMc2415890",
   "source": "pubmed",
   "oa": false,
-  "impact": 31.3
+  "impact": 31.3,
+  "first": "Agatha Jassem",
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:39739247",
@@ -9342,7 +9616,9 @@
   "doi": "10.1099/acmi.0.000881.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Calvin Lo",
+  "last": "Michael Chapman"
  },
  {
   "key": "pmid:39670826",
@@ -9357,7 +9633,8 @@
   "doi": "10.1080/17435889.2024.2439778",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:39659558",
@@ -9373,7 +9650,8 @@
   "doi": "10.1016/j.lana.2024.100949",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:39661327",
@@ -9388,7 +9666,8 @@
   "doi": "10.1080/17435889.2024.2439776",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:39640906",
@@ -9451,7 +9730,8 @@
   "doi": "10.23889/ijpds.v9i1.2407",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.6
+  "impact": 0.6,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:39609880",
@@ -9470,7 +9750,8 @@
   "doi": "10.1186/s12939-024-02332-y",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.5
+  "impact": 7.5,
+  "last": "David Moore"
  },
  {
   "key": "pmid:39607893",
@@ -9500,7 +9781,8 @@
   "doi": "10.3390/pathogens13111010",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:39582027",
@@ -9554,7 +9836,9 @@
   "doi": "10.1093/cid/ciae575",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Aleksandra Stefanovic",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:39567876",
@@ -9569,7 +9853,8 @@
   "doi": "10.1177/00034894241301289",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.7
+  "impact": 1.7,
+  "last": "Alastair McAlpine"
  },
  {
   "key": "pmid:39565030",
@@ -9615,7 +9900,8 @@
   "doi": "10.14440/bladder.2024.0016",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Eugene Yeung"
  },
  {
   "key": "pmid:39531372",
@@ -9705,7 +9991,8 @@
   "doi": "10.1093/ofid/ofae619",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:39484255",
@@ -9735,7 +10022,8 @@
   "doi": "10.1016/j.ajic.2024.10.026",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.7
+  "impact": 1.7,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:39474442",
@@ -9780,7 +10068,8 @@
   "doi": "10.1503/cmaj.240348",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Troy Grennan"
  },
  {
   "key": "pmid:39450098",
@@ -9827,7 +10116,9 @@
   "doi": "10.1099/jmm.0.001918",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.0
+  "impact": 3.0,
+  "first": "Calvin Lo",
+  "last": "Shazia Masud"
  },
  {
   "key": "pmid:39431506",
@@ -9919,7 +10210,8 @@
   "doi": "10.1016/j.vaccine.2024.126425",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:39413493",
@@ -10026,7 +10318,8 @@
   "doi": "10.1017/S0950268824001183",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:39369816",
@@ -10074,7 +10367,8 @@
   "doi": "10.1371/journal.pone.0308911",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:39341602",
@@ -10120,7 +10414,9 @@
   "doi": "10.1128/spectrum.01084-24",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Miguel Imperial",
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:39332021",
@@ -10227,7 +10523,8 @@
   "doi": "10.1093/ofid/ofae493",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:39287138",
@@ -10257,7 +10554,8 @@
   "doi": "10.3389/falgy.2024.1456077",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "David Patrick"
  },
  {
   "key": "pmid:39284644",
@@ -10398,7 +10696,9 @@
   "doi": "10.1099/jmm.0.001881",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.0
+  "impact": 3.0,
+  "first": "Calvin Lo",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:39215587",
@@ -10417,7 +10717,8 @@
   "doi": "10.1093/infdis/jiae411",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:39209263",
@@ -10447,7 +10748,8 @@
   "doi": "10.1186/s12859-024-05913-4",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Samuel Chorlton"
  },
  {
   "key": "pmid:39188790",
@@ -10525,7 +10827,8 @@
   "doi": "10.1016/j.isci.2024.110555",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.6
+  "impact": 5.6,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:39156596",
@@ -10555,7 +10858,8 @@
   "doi": "10.1099/jmm.0.001869",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.0
+  "impact": 3.0,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:39151967",
@@ -10570,7 +10874,8 @@
   "doi": "10.1016/S2214-109X(24)00314-0",
   "source": "pubmed",
   "oa": true,
-  "impact": 12.0
+  "impact": 12.0,
+  "first": "Michael Hawkes"
  },
  {
   "key": "pmid:39143912",
@@ -10587,7 +10892,8 @@
   "doi": "10.1080/22221751.2024.2392667",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.7
+  "impact": 7.7,
+  "first": "Shannon Russell"
  },
  {
   "key": "pmid:39137755",
@@ -10602,7 +10908,8 @@
   "doi": "10.4269/ajtmh.24-0115",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:39131185",
@@ -10617,7 +10924,8 @@
   "doi": "10.1037/cbs0000363",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:39116997",
@@ -10636,7 +10944,8 @@
   "doi": "10.1016/j.jogc.2024.102631",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:39117572",
@@ -10773,7 +11082,8 @@
   "doi": "10.3390/antibiotics13070657",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "last": "David Patrick"
  },
  {
   "key": "pmid:39052715",
@@ -10850,7 +11160,8 @@
   "doi": "10.1089/vbz.2024.0042",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:39022391",
@@ -10865,7 +11176,8 @@
   "doi": "10.1093/ofid/ofae386",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:39002651",
@@ -10945,7 +11257,8 @@
   "doi": "10.1016/j.vaccine.2024.07.024",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:38981961",
@@ -11005,7 +11318,8 @@
   "doi": "10.1016/j.ebiom.2024.105241",
   "source": "pubmed",
   "oa": true,
-  "impact": 12.2
+  "impact": 12.2,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:38976264",
@@ -11050,7 +11364,8 @@
   "doi": "10.1097/QAD.0000000000003973",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Elizabeth King"
  },
  {
   "key": "pmid:38950280",
@@ -11185,7 +11500,8 @@
   "doi": "10.1111/medu.15457",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Jennifer Tam"
  },
  {
   "key": "pmid:38892433",
@@ -11230,7 +11546,8 @@
   "doi": "10.1002/vetr.4420",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.3
+  "impact": 0.3,
+  "first": "Michael Payne"
  },
  {
   "key": "pmid:38869761",
@@ -11309,7 +11626,9 @@
   "doi": "10.1016/S2352-3018(24)00094-8",
   "source": "pubmed",
   "oa": false,
-  "impact": 6.7
+  "impact": 6.7,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:38849769",
@@ -11404,7 +11723,9 @@
   "doi": "10.1016/j.jcv.2024.105697",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Nancy Matic",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:38797627",
@@ -11434,7 +11755,8 @@
   "doi": "10.1016/S1473-3099(24)00288-3",
   "source": "pubmed",
   "oa": false,
-  "impact": 9.5
+  "impact": 9.5,
+  "first": "Troy Grennan"
  },
  {
   "key": "pmid:38793543",
@@ -11497,7 +11819,8 @@
   "doi": "10.1111/sji.13391",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.1
+  "impact": 2.1,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:38773687",
@@ -11528,7 +11851,8 @@
   "doi": "10.1183/23120541.00007-2024",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.5
+  "impact": 3.5,
+  "first": "Marthe Charles"
  },
  {
   "key": "pmid:38764594",
@@ -11573,7 +11897,8 @@
   "doi": "10.1007/s40272-024-00633-x",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.0
+  "impact": 5.0,
+  "first": "Kevin Meesters"
  },
  {
   "key": "pmid:38754002",
@@ -11633,7 +11958,8 @@
   "doi": "10.1016/j.jogc.2024.102551",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:38720646",
@@ -11651,7 +11977,8 @@
   "doi": "10.1111/hiv.13654",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "David Moore"
  },
  {
   "key": "pmid:38714447",
@@ -11682,7 +12009,8 @@
   "doi": "10.1093/jacamr/dlae069",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.3
+  "impact": 3.3,
+  "first": "Calvin Lo"
  },
  {
   "key": "pmid:38703468",
@@ -11700,7 +12028,8 @@
   "doi": "10.1016/j.socscimed.2024.116920",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.6
+  "impact": 5.6,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:38699156",
@@ -11716,7 +12045,8 @@
   "doi": "10.1016/j.jvacx.2024.100490",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.4
+  "impact": 3.4,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:38694563",
@@ -11763,7 +12093,8 @@
   "doi": "10.1093/infdis/jiae224",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:38690177",
@@ -11812,7 +12143,8 @@
   "doi": "10.1038/s41598-024-59535-0",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:38619286",
@@ -11861,7 +12193,8 @@
   "doi": "10.1016/j.lana.2024.100725",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:38586490",
@@ -11892,7 +12225,8 @@
   "doi": "10.1186/s12954-024-00991-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.2
+  "impact": 5.2,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:38573955",
@@ -11922,7 +12256,8 @@
   "doi": "10.1371/journal.pone.0299520",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:38558389",
@@ -11952,7 +12287,8 @@
   "doi": "10.3389/fbinf.2024.1278228",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Samuel Chorlton"
  },
  {
   "key": "pmid:38552719",
@@ -11982,7 +12318,8 @@
   "doi": "10.3390/children11030276",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Kevin Meesters"
  },
  {
   "key": "pmid:38522725",
@@ -12013,7 +12350,8 @@
   "doi": "10.1080/21645515.2024.2326779",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:38514805",
@@ -12028,7 +12366,8 @@
   "doi": "10.1038/s41598-024-56225-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:38503661",
@@ -12104,7 +12443,8 @@
   "doi": "10.1016/j.ijantimicag.2024.107138",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:38489490",
@@ -12122,7 +12462,8 @@
   "doi": "10.1097/QAI.0000000000003384",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:38487736",
@@ -12365,7 +12706,8 @@
   "doi": "10.1017/ash.2024.18",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Kevin Afra"
  },
  {
   "key": "pmid:38408924",
@@ -12383,7 +12725,8 @@
   "doi": "10.1186/s12879-024-09067-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:38390288",
@@ -12429,7 +12772,8 @@
   "doi": "10.3390/antibiotics13020172",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "first": "Kevin Meesters"
  },
  {
   "key": "pmid:38386593",
@@ -12444,7 +12788,8 @@
   "doi": "10.4049/immunohorizons.2400010",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:38378221",
@@ -12459,7 +12804,8 @@
   "doi": "10.1503/cmaj.230001",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Basil Kadoura"
  },
  {
   "key": "pmid:38375582",
@@ -12476,7 +12822,8 @@
   "doi": "10.1177/13596535241233128",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:38374618",
@@ -12536,7 +12883,8 @@
   "doi": "10.1126/sciadv.adj9786",
   "source": "pubmed",
   "oa": true,
-  "impact": 16.6
+  "impact": 16.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:38362622",
@@ -12613,7 +12961,8 @@
   "doi": "10.1128/jcm.00103-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:38307149",
@@ -12628,7 +12977,8 @@
   "doi": "10.1016/j.jinf.2024.01.010",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.7
+  "impact": 5.7,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:38299874",
@@ -12645,7 +12995,8 @@
   "doi": "10.1097/OLQ.0000000000001944",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.8
+  "impact": 1.8,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:38299829",
@@ -12663,7 +13014,9 @@
   "doi": "10.1128/jcm.01069-23",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Claudine Desruisseaux",
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:38293128",
@@ -12677,7 +13030,8 @@
   "year": 2024,
   "doi": "10.1101/2024.01.16.575894",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:38292817",
@@ -12722,7 +13076,8 @@
   "doi": "10.2217/nnm-2023-0267",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:38267930",
@@ -12737,7 +13092,8 @@
   "doi": "10.1186/s12889-024-17743-3",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "David Moore"
  },
  {
   "key": "pmid:38267971",
@@ -12772,7 +13128,8 @@
   "doi": "10.1016/j.ijid.2024.01.012",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.3
+  "impact": 3.3,
+  "last": "Sara Belga"
  },
  {
   "key": "pmid:38262763",
@@ -12805,7 +13162,9 @@
   "doi": "10.1099/jmm.0.001789",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.0
+  "impact": 3.0,
+  "first": "Chris Lowe",
+  "last": "Nancy Matic"
  },
  {
   "key": "pmid:38260915",
@@ -12835,7 +13194,8 @@
   "doi": "10.1128/aem.00842-23",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:38246191",
@@ -12867,7 +13227,8 @@
   "doi": "10.3138/jammi-2023-0002",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:38250621",
@@ -12885,7 +13246,9 @@
   "doi": "10.3138/jammi-2022-0039",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Nancy Matic",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:38250287",
@@ -12901,7 +13264,8 @@
   "doi": "10.3138/jammi-2022-0032",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:38250615",
@@ -12916,7 +13280,8 @@
   "doi": "10.3138/jammi-2023-12-07",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Jennifer Grant"
  },
  {
   "key": "pmid:38250285",
@@ -12931,7 +13296,8 @@
   "doi": "10.3138/jammi-2022-0031",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Jennifer Grant"
  },
  {
   "key": "pmid:38245913",
@@ -12983,7 +13349,8 @@
   "doi": "10.1186/s12879-023-08950-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:38224350",
@@ -13063,7 +13430,8 @@
   "doi": "10.4212/cjhp.3391",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "Colin Lee"
  },
  {
   "key": "pmid:38204505",
@@ -13079,7 +13447,8 @@
   "doi": "10.4212/cjhp.3398",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "James Douglas"
  },
  {
   "key": "pmid:38190645",
@@ -13124,7 +13493,8 @@
   "doi": "10.1111/tid.14227",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Sara Belga"
  },
  {
   "key": "pmid:38170702",
@@ -13155,7 +13525,9 @@
   "doi": "10.1017/ice.2023.59",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Jocelyn Srigley",
+  "last": "Jennifer Grant"
  },
  {
   "key": "pmid:38172881",
@@ -13247,7 +13619,8 @@
   "doi": "10.1007/s10534-023-00572-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Marthe Charles"
  },
  {
   "key": "pmid:38131186",
@@ -13295,7 +13668,8 @@
   "doi": "10.1186/s12889-023-17416-7",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:38097379",
@@ -13310,7 +13684,8 @@
   "doi": "10.1093/cid/ciad710",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:38081051",
@@ -13325,7 +13700,8 @@
   "doi": "10.4269/ajtmh.23-0444",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:38074102",
@@ -13356,7 +13732,8 @@
   "doi": "10.1099/acmi.0.000678.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:42548395",
@@ -13371,7 +13748,8 @@
   "doi": "10.1016/j.chpulm.2023.100032",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.9
+  "impact": 1.9,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:38061469",
@@ -13386,7 +13764,8 @@
   "doi": "10.1016/j.healun.2023.11.017",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.9
+  "impact": 0.9,
+  "first": "Sara Belga"
  },
  {
   "key": "pmid:38054579",
@@ -13547,7 +13926,9 @@
   "doi": "10.1093/jac/dkad346",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.3
+  "impact": 4.3,
+  "first": "Gordon Ritchie",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:37966209",
@@ -13577,7 +13958,8 @@
   "doi": "10.1093/infdis/jiad500",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37963415",
@@ -13594,7 +13976,8 @@
   "doi": "10.1080/09540121.2023.2277150",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:37963371",
@@ -13640,7 +14023,8 @@
   "doi": "10.1155/2023/2085140",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:37941386",
@@ -13655,7 +14039,8 @@
   "doi": "10.1017/ice.2023.242",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:37941444",
@@ -13670,7 +14055,8 @@
   "doi": "10.1093/jpids/piad089",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:37926426",
@@ -13685,7 +14071,8 @@
   "doi": "10.1016/j.jmb.2023.168344",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:37930625",
@@ -13716,7 +14103,8 @@
   "doi": "10.1093/infdis/jiad475",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:37907198",
@@ -13731,7 +14119,8 @@
   "doi": "10.1016/j.nano.2023.102715",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:37904163",
@@ -13779,7 +14168,8 @@
   "doi": "10.1503/cmaj.230794",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Laurenna Peters"
  },
  {
   "key": "pmid:37898747",
@@ -13809,7 +14199,8 @@
   "doi": "10.1016/j.ccm.2023.06.011",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.9
+  "impact": 2.9,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:37885156",
@@ -13884,7 +14275,8 @@
   "year": 2023,
   "doi": "10.1101/2023.10.12.23296959",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37873490",
@@ -13917,7 +14309,8 @@
   "doi": "10.1093/ibd/izad238",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.4
+  "impact": 3.4,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:37867395",
@@ -13995,7 +14388,8 @@
   "doi": "10.1371/journal.pone.0291505",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:37857338",
@@ -14102,7 +14496,8 @@
   "doi": "10.1128/spectrum.02441-23",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:37844114",
@@ -14122,7 +14517,8 @@
   "doi": "10.1371/journal.pntd.0011669",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Victor Leung"
  },
  {
   "key": "pmid:37841094",
@@ -14182,7 +14578,8 @@
   "doi": "10.20411/pai.v8i1.606",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.9
+  "impact": 2.9,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37831711",
@@ -14212,7 +14609,8 @@
   "doi": "10.1016/j.chest.2023.10.006",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.6
+  "impact": 0.6,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:37816653",
@@ -14286,7 +14684,8 @@
   "doi": "10.1186/s12913-023-10062-0",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:37798119",
@@ -14316,7 +14715,9 @@
   "year": 2023,
   "doi": "10.1186/s40794-023-00201-0",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Hasan Hamze",
+  "last": "David Harris"
  },
  {
   "key": "pmid:37797027",
@@ -14362,7 +14763,8 @@
   "doi": "10.1177/20552076231203924",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:37779267",
@@ -14439,7 +14841,8 @@
   "doi": "10.1177/17571774231191337",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.4
+  "impact": 1.4,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:37732492",
@@ -14579,7 +14982,8 @@
   "doi": "10.1002/ijgo.15048",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:37656704",
@@ -14629,7 +15033,8 @@
   "doi": "10.1371/journal.pone.0290777",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:37649046",
@@ -14644,7 +15049,8 @@
   "doi": "10.1186/s13756-023-01292-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.3
+  "impact": 7.3,
+  "first": "Jocelyn Srigley"
  },
  {
   "key": "pmid:37645749",
@@ -14690,7 +15096,8 @@
   "doi": "10.1007/s10461-023-04156-3",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:37629182",
@@ -14705,7 +15112,8 @@
   "doi": "10.3390/ijms241613002",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:37614300",
@@ -14734,7 +15142,8 @@
   "year": 2023,
   "doi": "10.1101/2023.08.08.23293840",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37607785",
@@ -14795,7 +15204,8 @@
   "doi": "10.1007/s43678-023-00556-5",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "first": "Victoria Weaver"
  },
  {
   "key": "pmid:37577483",
@@ -14809,7 +15219,8 @@
   "year": 2023,
   "doi": "10.1101/2023.07.27.23293208",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37574645",
@@ -14885,7 +15296,8 @@
   "doi": "10.1093/cid/ciad448",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Christine Lee"
  },
  {
   "key": "pmid:37534695",
@@ -14963,7 +15375,8 @@
   "doi": "10.1016/j.pmedr.2023.102305",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:37523381",
@@ -15026,7 +15439,8 @@
   "doi": "10.1016/j.jcv.2023.105549",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Nancy Matic"
  },
  {
   "key": "pmid:37469716",
@@ -15118,7 +15532,8 @@
   "doi": "10.1371/journal.pone.0288107",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:37431553",
@@ -15133,7 +15548,8 @@
   "doi": "10.1097/QCO.0000000000000936",
   "source": "pubmed",
   "oa": false,
-  "impact": 5.3
+  "impact": 5.3,
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:37424562",
@@ -15152,7 +15568,9 @@
   "doi": "10.1099/acmi.0.000560.v3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Calvin Lo",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:37419410",
@@ -15182,7 +15600,8 @@
   "doi": "10.1093/molbev/msad156",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.9
+  "impact": 7.9,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:37417315",
@@ -15213,7 +15632,8 @@
   "doi": "10.1016/j.anaerobe.2023.102755",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.5
+  "impact": 3.5,
+  "last": "Aleksandra Stefanovic"
  },
  {
   "key": "pmid:37404954",
@@ -15228,7 +15648,8 @@
   "doi": "10.1093/ofid/ofad295",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37400283",
@@ -15259,7 +15680,8 @@
   "doi": "10.3138/jammi-2022-0017",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Marthe Charles"
  },
  {
   "key": "pmid:37397823",
@@ -15319,7 +15741,8 @@
   "doi": "10.3390/antibiotics12061022",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "last": "David Patrick"
  },
  {
   "key": "pmid:37368867",
@@ -15334,7 +15757,8 @@
   "doi": "10.1371/journal.pgph.0001937",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37368820",
@@ -15365,7 +15789,8 @@
   "doi": "10.1177/10406387231183685",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.8
+  "impact": 1.8,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:37365446",
@@ -15425,7 +15850,8 @@
   "doi": "10.1503/cmaj.221849",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:37332982",
@@ -15471,7 +15897,8 @@
   "doi": "10.1177/17562848231174277",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.0
+  "impact": 5.0,
+  "first": "Christine Lee"
  },
  {
   "key": "pmid:37330139",
@@ -15505,7 +15932,9 @@
   "doi": "10.1016/j.cmi.2023.06.014",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "first": "Gordon Ritchie",
+  "last": "Nancy Matic"
  },
  {
   "key": "pmid:37321615",
@@ -15521,7 +15950,9 @@
   "doi": "10.1183/13993003.00455-2023",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.8
+  "impact": 0.8,
+  "first": "Victor Leung",
+  "last": "Colin Lee"
  },
  {
   "key": "pmid:37319164",
@@ -15536,7 +15967,8 @@
   "doi": "10.1371/journal.ppat.1011379",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.9
+  "impact": 5.9,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:37317505",
@@ -15641,7 +16073,8 @@
   "doi": "10.1186/s12874-023-01886-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.3
+  "impact": 5.3,
+  "last": "David Moore"
  },
  {
   "key": "pmid:37295185",
@@ -15734,7 +16167,9 @@
   "doi": "10.1503/cmaj.220838",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Adrianna Gunton",
+  "last": "William Connors"
  },
  {
   "key": "pmid:37277131",
@@ -15749,7 +16184,8 @@
   "doi": "10.1503/cmaj.221564",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Victoria Weaver"
  },
  {
   "key": "pmid:37271416",
@@ -15810,7 +16246,8 @@
   "doi": "10.1128/spectrum.01021-23",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:37255425",
@@ -15831,7 +16268,9 @@
   "doi": "10.1128/spectrum.04777-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Gordon Ritchie",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:37249711",
@@ -15861,7 +16300,8 @@
   "doi": "10.1016/j.cmi.2023.05.024",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:37243146",
@@ -15878,7 +16318,8 @@
   "doi": "10.3390/v15051058",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:37225177",
@@ -16062,7 +16503,8 @@
   "doi": "10.3390/ijms24097946",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:37166680",
@@ -16077,7 +16519,8 @@
   "doi": "10.1007/s43678-023-00523-0",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Jan Hajek"
  },
  {
   "key": "pmid:37156559",
@@ -16092,7 +16535,8 @@
   "doi": "10.1503/cmaj.221570",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:37155240",
@@ -16153,7 +16597,8 @@
   "doi": "10.17269/s41997-023-00776-3",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "David Moore"
  },
  {
   "key": "pmid:37094365",
@@ -16171,7 +16616,8 @@
   "doi": "10.1080/09540121.2023.2195605",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:37090500",
@@ -16202,7 +16648,8 @@
   "doi": "10.1136/bmjopen-2022-070680",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:37078718",
@@ -16219,7 +16666,8 @@
   "doi": "10.1128/jcm.00620-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:37079304",
@@ -16283,7 +16731,8 @@
   "doi": "10.3389/fcimb.2023.1144254",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.5
+  "impact": 6.5,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:37063449",
@@ -16298,7 +16747,8 @@
   "doi": "10.3389/fmicb.2022.1059289",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.9
+  "impact": 6.9,
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:37054913",
@@ -16329,7 +16779,8 @@
   "doi": "10.1002/wnan.1891",
   "source": "pubmed",
   "oa": true,
-  "impact": 8.3
+  "impact": 8.3,
+  "first": "Horacio Bach"
  },
  {
   "key": "pmid:37030573",
@@ -16361,7 +16812,8 @@
   "doi": "10.1097/QAI.0000000000003204",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Elizabeth King"
  },
  {
   "key": "pmid:37015743",
@@ -16392,7 +16844,8 @@
   "doi": "10.1136/bmjopen-2022-067271",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "David Patrick"
  },
  {
   "key": "pmid:37008587",
@@ -16423,7 +16876,8 @@
   "doi": "10.3138/jammi-2022-0021",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Suefay Liu"
  },
  {
   "key": "pmid:36998629",
@@ -16438,7 +16892,8 @@
   "doi": "10.1093/ofid/ofad119",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37000715",
@@ -16468,7 +16923,8 @@
   "doi": "10.3390/pharmaceutics15031010",
   "source": "pubmed",
   "oa": true,
-  "impact": 9.0
+  "impact": 9.0,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:36975097",
@@ -16498,7 +16954,8 @@
   "doi": "10.1503/cmaj.220973",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:36962693",
@@ -16514,7 +16971,8 @@
   "doi": "10.1371/journal.pgph.0001138",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:36962673",
@@ -16545,7 +17003,9 @@
   "doi": "10.1371/journal.pgph.0001109",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "first": "Hana Mitchell",
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:36963068",
@@ -16655,7 +17115,8 @@
   "doi": "10.1371/journal.pone.0283025",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:36918604",
@@ -16673,7 +17134,8 @@
   "doi": "10.1038/s41598-023-30993-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Peter Tilley"
  },
  {
   "key": "pmid:36910697",
@@ -16784,7 +17246,8 @@
   "doi": "10.1093/jtm/taad028",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.3
+  "impact": 4.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36863978",
@@ -16833,7 +17296,8 @@
   "doi": "10.3390/v15020385",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:36851789",
@@ -16893,7 +17357,8 @@
   "doi": "10.3390/pathogens12020229",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:36825901",
@@ -16923,7 +17388,8 @@
   "doi": "10.1016/j.jad.2023.02.048",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "David Moore"
  },
  {
   "key": "pmid:36807125",
@@ -16938,7 +17404,8 @@
   "doi": "10.1002/ijgo.14713",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:36798289",
@@ -16966,7 +17433,8 @@
   "year": 2023,
   "doi": "10.1101/2023.02.08.23285625",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36795054",
@@ -16996,7 +17464,8 @@
   "doi": "10.7554/eLife.82626",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36789806",
@@ -17111,7 +17580,8 @@
   "doi": "10.1016/j.diagmicrobio.2022.115832",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:36729117",
@@ -17204,7 +17674,9 @@
   "doi": "10.1017/ash.2022.350",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "first": "Chris Lowe",
+  "last": "Victor Leung"
  },
  {
   "key": "pmid:36714610",
@@ -17219,7 +17691,8 @@
   "doi": "10.3389/fdgth.2022.1071790",
   "source": "pubmed",
   "oa": true,
-  "impact": 8.9
+  "impact": 8.9,
+  "last": "Richard Lester"
  },
  {
   "key": "pmid:36714122",
@@ -17265,7 +17738,8 @@
   "doi": "10.1177/09564624231154298",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:36674005",
@@ -17341,7 +17815,8 @@
   "doi": "10.3390/antibiotics12010017",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "first": "Kevin Meesters"
  },
  {
   "key": "pmid:36661271",
@@ -17387,7 +17862,8 @@
   "doi": "10.4049/immunohorizons.2200082",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36649247",
@@ -17479,7 +17955,8 @@
   "doi": "10.7554/eLife.78491",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36606704",
@@ -17509,7 +17986,8 @@
   "doi": "10.1126/sciimmunol.adf0244",
   "source": "pubmed",
   "oa": false,
-  "impact": 15.3
+  "impact": 15.3,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:36605902",
@@ -17571,7 +18049,8 @@
   "doi": "10.14745/ccdr.v49i01a04",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "first": "William Connors"
  },
  {
   "key": "pmid:36597960",
@@ -17587,7 +18066,8 @@
   "doi": "10.1111/hiv.13454",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "first": "Elizabeth King"
  },
  {
   "key": "pmid:36595356",
@@ -17602,7 +18082,8 @@
   "doi": "10.1089/bfm.2022.0151",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.4
+  "impact": 2.4,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:36577960",
@@ -17632,7 +18113,8 @@
   "doi": "10.1016/j.jogc.2022.10.007",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "first": "Deb Money"
  },
  {
   "key": "pmid:36567090",
@@ -17647,7 +18129,8 @@
   "doi": "10.1016/j.jogc.2022.10.008",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "first": "Deb Money"
  },
  {
   "key": "pmid:36551368",
@@ -17692,7 +18175,8 @@
   "doi": "10.3390/nano12244470",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:36545783",
@@ -17733,7 +18217,8 @@
   "doi": "10.1002/jmv.28423",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.6
+  "impact": 3.6,
+  "first": "Shannon Russell"
  },
  {
   "key": "pmid:36541638",
@@ -17763,7 +18248,8 @@
   "doi": "10.1093/trstmh/trac115",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Katherine Plewes"
  },
  {
   "key": "pmid:36524023",
@@ -17778,7 +18264,8 @@
   "doi": "10.1093/pch/pxac053",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.4
+  "impact": 1.4,
+  "first": "Estelle Morin"
  },
  {
   "key": "pmid:36521510",
@@ -17793,7 +18280,8 @@
   "doi": "10.1016/S2213-2600(22)00452-0",
   "source": "pubmed",
   "oa": false,
-  "impact": 11.4
+  "impact": 11.4,
+  "last": "Kevin Afra"
  },
  {
   "key": "pmid:36516548",
@@ -17839,7 +18327,8 @@
   "doi": "10.1503/cmaj.221335",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:36508083",
@@ -17855,7 +18344,8 @@
   "doi": "10.1186/s43556-022-00111-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 13.3
+  "impact": 13.3,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:36476452",
@@ -17976,7 +18466,8 @@
   "doi": "10.3389/fdgth.2022.928602",
   "source": "pubmed",
   "oa": true,
-  "impact": 8.9
+  "impact": 8.9,
+  "last": "Richard Lester"
  },
  {
   "key": "pmid:36430385",
@@ -17991,7 +18482,8 @@
   "doi": "10.3390/ijms232213910",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:36424629",
@@ -18007,7 +18499,8 @@
   "doi": "10.1186/s12954-022-00707-4",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.2
+  "impact": 5.2,
+  "last": "William Connors"
  },
  {
   "key": "pmid:36396301",
@@ -18040,7 +18533,8 @@
   "doi": "10.1093/ehjcr/ytac403",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.8
+  "impact": 0.8,
+  "last": "Yazdan Mirzanejad"
  },
  {
   "key": "pmid:36366515",
@@ -18061,7 +18555,8 @@
   "doi": "10.3390/v14112416",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:36367543",
@@ -18091,7 +18586,8 @@
   "doi": "10.3390/plants11212856",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.5
+  "impact": 6.5,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:36345611",
@@ -18107,7 +18603,8 @@
   "doi": "10.1080/09540121.2022.2142927",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "David Moore"
  },
  {
   "key": "pmid:36346652",
@@ -18168,7 +18665,8 @@
   "doi": "10.3138/jammi-2021-0029",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Hana Mitchell"
  },
  {
   "key": "pmid:36338461",
@@ -18215,7 +18713,8 @@
   "doi": "10.3138/jammi-2022-08-08",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Jennifer Grant"
  },
  {
   "key": "pmid:36337608",
@@ -18245,7 +18744,8 @@
   "doi": "10.3138/jammi-2021-0023",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Patrick Wong"
  },
  {
   "key": "pmid:36336339",
@@ -18276,7 +18776,8 @@
   "doi": "10.17269/s41997-022-00699-5",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:36331974",
@@ -18323,7 +18824,8 @@
   "year": 2022,
   "doi": "10.1016/j.cjco.2022.07.010",
   "oa": true,
-  "impact": 1.9
+  "impact": 1.9,
+  "first": "Peter Phillips"
  },
  {
   "key": "pmid:36310514",
@@ -18339,7 +18841,8 @@
   "doi": "10.1093/cid/ciac852",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Julie Bettinger"
  },
  {
   "key": "pmid:36306245",
@@ -18433,7 +18936,8 @@
   "doi": "10.1371/journal.pone.0276596",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "David Moore"
  },
  {
   "key": "pmid:36258173",
@@ -18495,7 +18999,8 @@
   "doi": "10.2144/fsoa-2022-0025",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:36240246",
@@ -18546,7 +19051,8 @@
   "doi": "10.1128/spectrum.03376-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:36206660",
@@ -18669,7 +19175,8 @@
   "doi": "10.1016/j.puhe.2022.08.008",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.7
+  "impact": 4.7,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:36174743",
@@ -18684,7 +19191,8 @@
   "doi": "10.1016/j.chest.2022.09.025",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.6
+  "impact": 0.6,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:36168656",
@@ -18702,7 +19210,8 @@
   "doi": "10.1016/j.lana.2022.100369",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.6
+  "impact": 7.6,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:36159791",
@@ -18718,7 +19227,8 @@
   "doi": "10.3389/fimmu.2022.954093",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.9
+  "impact": 7.9,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:36156198",
@@ -18735,7 +19245,8 @@
   "doi": "10.17269/s41997-022-00690-0",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "David Moore"
  },
  {
   "key": "pmid:36159017",
@@ -18801,7 +19312,8 @@
   "doi": "10.1097/QAI.0000000000003103",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "David Moore"
  },
  {
   "key": "pmid:36148674",
@@ -18847,7 +19359,8 @@
   "doi": "10.1128/spectrum.01315-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:36104675",
@@ -18907,7 +19420,8 @@
   "doi": "10.20411/pai.v7i1.525",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.9
+  "impact": 2.9,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36053578",
@@ -18981,7 +19495,8 @@
   "doi": "10.5863/1551-6776-27.6.551",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.1
+  "impact": 2.1,
+  "first": "Jennifer Tam"
  },
  {
   "key": "pmid:36041009",
@@ -19045,7 +19560,8 @@
   "doi": "10.1001/jamapediatrics.2022.2535",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36027953",
@@ -19108,7 +19624,8 @@
   "doi": "10.1016/j.vaccine.2022.07.055",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:35978535",
@@ -19138,7 +19655,8 @@
   "doi": "10.1097/PEC.0000000000002826",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.4
+  "impact": 1.4,
+  "first": "Jollee Fung"
  },
  {
   "key": "pmid:35970286",
@@ -19153,7 +19671,8 @@
   "doi": "10.4269/ajtmh.21-1005",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:35969353",
@@ -19168,7 +19687,8 @@
   "doi": "10.17269/s41997-022-00686-w",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "David Moore"
  },
  {
   "key": "pmid:35964614",
@@ -19184,7 +19704,8 @@
   "doi": "10.1016/S1473-3099(22)00426-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 9.5
+  "impact": 9.5,
+  "first": "Manish Sadarangani"
  },
  {
   "key": "pmid:35962372",
@@ -19214,7 +19735,8 @@
   "doi": "10.3390/ijms23158579",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:35953803",
@@ -19229,7 +19751,8 @@
   "doi": "10.1186/s12864-022-08790-4",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:35948192",
@@ -19306,7 +19829,8 @@
   "doi": "10.1093/ofid/ofac349",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:35940124",
@@ -19321,7 +19845,8 @@
   "doi": "10.1016/j.bbrc.2022.07.096",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.8
+  "impact": 2.8,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:35932490",
@@ -19352,7 +19877,9 @@
   "doi": "10.1111/hiv.13364",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "first": "Elizabeth King",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:35916373",
@@ -19367,7 +19894,8 @@
   "doi": "10.7554/eLife.73896",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:35914727",
@@ -19397,7 +19925,8 @@
   "doi": "10.1111/birt.12669",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:35899097",
@@ -19414,7 +19943,8 @@
   "doi": "10.1093/emph/eoac026",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:35901042",
@@ -19489,7 +20019,8 @@
   "doi": "10.3390/molecules27144446",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:35887575",
@@ -19552,7 +20083,8 @@
   "doi": "10.1097/QAD.0000000000003341",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:35874568",
@@ -19613,7 +20145,8 @@
   "doi": "10.1128/spectrum.00622-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:35859775",
@@ -19829,7 +20362,8 @@
   "doi": "10.17269/s41997-022-00658-0",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:35761203",
@@ -19954,7 +20488,9 @@
   "doi": "10.1016/j.jim.2022.113306",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.7
+  "impact": 1.7,
+  "first": "Adriana Cabrera",
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:35701145",
@@ -20071,7 +20607,8 @@
   "doi": "10.1128/spectrum.00686-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Muhammad Morshed"
  },
  {
   "key": "pmid:35663287",
@@ -20086,7 +20623,8 @@
   "doi": "10.1093/ofid/ofac145",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Victoria Weaver"
  },
  {
   "key": "pmid:35649416",
@@ -20194,7 +20732,8 @@
   "doi": "10.1007/978-1-0716-1971-1_7",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.3
+  "impact": 1.3,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:35607951",
@@ -20225,7 +20764,8 @@
   "doi": "10.1128/jcm.00152-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Peter Tilley"
  },
  {
   "key": "pmid:35597938",
@@ -20243,7 +20783,8 @@
   "doi": "10.1186/s12889-022-13415-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:35570951",
@@ -20293,7 +20834,9 @@
   "doi": "10.1016/j.cmi.2022.04.022",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "first": "Nancy Matic",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:35551522",
@@ -20308,7 +20851,8 @@
   "doi": "10.1371/journal.pntd.0010411",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:35553028",
@@ -20388,7 +20932,8 @@
   "doi": "10.1016/j.vaccine.2022.02.082",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:35499852",
@@ -20512,7 +21057,8 @@
   "doi": "10.1016/j.annemergmed.2022.03.009",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:35440485",
@@ -20607,7 +21153,8 @@
   "doi": "10.1136/bmjgh-2021-007826",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.2
+  "impact": 5.2,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:35410860",
@@ -20641,7 +21188,8 @@
   "doi": "10.3389/fimmu.2022.836449",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.9
+  "impact": 7.9,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:35404089",
@@ -20657,7 +21205,8 @@
   "doi": "10.1128/spectrum.00408-22",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:35397595",
@@ -20687,7 +21236,8 @@
   "doi": "10.1016/j.jaip.2022.03.025",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:35395052",
@@ -20733,7 +21283,8 @@
   "doi": "10.1097/INF.0000000000003513",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.1
+  "impact": 2.1,
+  "first": "Alastair McAlpine"
  },
  {
   "key": "pmid:35383082",
@@ -20749,7 +21300,8 @@
   "doi": "10.1136/bmjopen-2021-057846",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "first": "Dave Goldfarb"
  },
  {
   "key": "pmid:35380371",
@@ -20780,7 +21332,8 @@
   "doi": "10.1186/s12887-022-03175-8",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.8
+  "impact": 3.8,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:35357366",
@@ -20796,7 +21349,9 @@
   "doi": "10.1097/GME.0000000000001926",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Elizabeth King",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:35351324",
@@ -20896,7 +21451,8 @@
   "doi": "10.1111/hiv.13272",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:35344983",
@@ -20926,7 +21482,8 @@
   "doi": "10.3390/v14030516",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Shannon Turvey"
  },
  {
   "key": "pmid:35320316",
@@ -20943,7 +21500,8 @@
   "doi": "10.1371/journal.pone.0265811",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:35315326",
@@ -21022,7 +21580,8 @@
   "doi": "10.1097/QAD.0000000000003226",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:35279084",
@@ -21057,7 +21616,8 @@
   "doi": "10.1111/liv.15237",
   "source": "pubmed",
   "oa": false,
-  "impact": 5.3
+  "impact": 5.3,
+  "last": "Mark Hull"
  },
  {
   "key": "pmid:35273469",
@@ -21072,7 +21632,8 @@
   "doi": "10.14745/ccdr.v48i01a07",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:35273466",
@@ -21088,7 +21649,8 @@
   "doi": "10.14745/ccdr.v48i01a04",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:35266818",
@@ -21108,7 +21670,8 @@
   "doi": "10.1128/spectrum.01405-21",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:35254166",
@@ -21124,7 +21687,8 @@
   "doi": "10.1128/spectrum.02702-21",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:35247208",
@@ -21269,7 +21833,8 @@
   "doi": "10.1038/s42003-022-03114-4",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.2
+  "impact": 7.2,
+  "last": "Samuel Chorlton"
  },
  {
   "key": "pmid:35180298",
@@ -21404,7 +21969,8 @@
   "doi": "10.7554/eLife.72294",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:35136050",
@@ -21434,7 +22000,8 @@
   "doi": "10.1093/jtm/taac012",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.3
+  "impact": 4.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:35123432",
@@ -21449,7 +22016,8 @@
   "doi": "10.1186/s12889-022-12658-3",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:35123691",
@@ -21464,7 +22032,8 @@
   "doi": "10.1016/S0140-6736(21)02794-X",
   "source": "pubmed",
   "oa": true,
-  "impact": 20.0
+  "impact": 20.0,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:35124412",
@@ -21479,7 +22048,8 @@
   "doi": "10.1016/j.drugpo.2022.103602",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "first": "Christine Lukac"
  },
  {
   "key": "pmid:37969240",
@@ -21494,7 +22064,8 @@
   "doi": "10.1016/j.cjcpc.2021.12.003",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.1
+  "impact": 2.1,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:35093996",
@@ -21526,7 +22097,8 @@
   "doi": "10.1038/s41429-022-00507-9",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.0
+  "impact": 3.0,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:35088623",
@@ -21653,7 +22225,8 @@
   "doi": "10.1017/S0950268821002764",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:35064852",
@@ -21684,7 +22257,8 @@
   "doi": "10.1136/bmjopen-2021-051254",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "first": "Julie Bettinger"
  },
  {
   "key": "pmid:35061879",
@@ -21700,7 +22274,8 @@
   "doi": "10.1093/jac/dkab498",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.3
+  "impact": 4.3,
+  "last": "Chanson Brumme"
  },
  {
   "key": "pmid:35060132",
@@ -21730,7 +22305,8 @@
   "doi": "10.1080/14760584.2022.2031987",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:35046939",
@@ -21747,7 +22323,8 @@
   "doi": "10.3389/fimmu.2021.775420",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.9
+  "impact": 7.9,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:35050643",
@@ -21794,7 +22371,8 @@
   "doi": "10.9778/cmajo.20210093",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:35045294",
@@ -21809,7 +22387,8 @@
   "doi": "10.1016/j.celrep.2021.110283",
   "source": "pubmed",
   "oa": true,
-  "impact": 9.0
+  "impact": 9.0,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:35033333",
@@ -21824,7 +22403,8 @@
   "doi": "10.1016/j.jogc.2021.06.013",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:35030034",
@@ -21839,7 +22419,8 @@
   "doi": "10.1126/sciimmunol.abe8931",
   "source": "pubmed",
   "oa": true,
-  "impact": 15.3
+  "impact": 15.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:35027333",
@@ -21922,7 +22503,9 @@
   "doi": "10.1097/QAI.0000000000002914",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "David Moore",
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:35012778",
@@ -21984,7 +22567,8 @@
   "doi": "10.1186/s12874-021-01448-x",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.3
+  "impact": 5.3,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:34986848",
@@ -22015,7 +22599,8 @@
   "doi": "10.1186/s12879-021-06997-6",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "first": "Torrance Oravec"
  },
  {
   "key": "pmid:34978884",
@@ -22046,7 +22631,9 @@
   "doi": "10.1097/QAI.0000000000002897",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Elizabeth King",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:34947276",
@@ -22061,7 +22648,8 @@
   "doi": "10.3390/ma14247681",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:34943696",
@@ -22140,7 +22728,8 @@
   "doi": "10.2196/26041",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Richard Lester"
  },
  {
   "key": "pmid:34928633",
@@ -22246,7 +22835,9 @@
   "doi": "10.1503/cmaj.210853",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Eric Eckbo",
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:34888688",
@@ -22280,7 +22871,9 @@
   "doi": "10.1099/acmi.0.000257",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.0
+  "impact": 2.0,
+  "first": "Inna Sekirov",
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:34880959",
@@ -22313,7 +22906,8 @@
   "doi": "10.1016/j.jcv.2021.105050",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:34876083",
@@ -22419,7 +23013,8 @@
   "doi": "10.1097/GME.0000000000001871",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:34849655",
@@ -22435,7 +23030,8 @@
   "doi": "10.1093/cid/ciab938",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:34850051",
@@ -22465,7 +23061,8 @@
   "doi": "10.9778/cmajo.20210054",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "last": "Shannon Russell"
  },
  {
   "key": "pmid:34844666",
@@ -22637,7 +23234,8 @@
   "doi": "10.1093/ofid/ofab492",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Mark Hull"
  },
  {
   "key": "pmid:34793614",
@@ -22749,7 +23347,8 @@
   "doi": "10.1016/j.diagmicrobio.2021.115566",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:34780357",
@@ -22764,7 +23363,8 @@
   "doi": "10.3855/jidc.13217",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.2
+  "impact": 2.2,
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:34758903",
@@ -22783,7 +23383,8 @@
   "doi": "10.1016/j.jogc.2021.06.001",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:34754454",
@@ -22801,7 +23402,8 @@
   "doi": "10.1093/emph/eoab028",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:34757201",
@@ -22842,7 +23444,8 @@
   "doi": "10.1016/j.ijid.2021.10.045",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.3
+  "impact": 3.3,
+  "last": "Patrick Wong"
  },
  {
   "key": "pmid:34740976",
@@ -22857,7 +23460,8 @@
   "doi": "10.1136/sextrans-2021-055013",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.8
+  "impact": 0.8,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:34735722",
@@ -22873,7 +23477,8 @@
   "doi": "10.1002/ijgo.14008",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:34733538",
@@ -22934,7 +23539,8 @@
   "doi": "10.17269/s41997-021-00566-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:34731234",
@@ -23025,7 +23631,8 @@
   "doi": "10.1097/INF.0000000000003365",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.1
+  "impact": 2.1,
+  "last": "Laura Sauvé"
  },
  {
   "key": "pmid:34702229",
@@ -23041,7 +23648,8 @@
   "doi": "10.1186/s12911-021-01644-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 9.9
+  "impact": 9.9,
+  "last": "Richard Lester"
  },
  {
   "key": "pmid:34705154",
@@ -23156,7 +23764,8 @@
   "doi": "10.1080/00952990.2021.1979991",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Eugenia Socías"
  },
  {
   "key": "pmid:34668010",
@@ -23217,7 +23826,9 @@
   "doi": "10.46747/cfp.6710747",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "first": "Hana Mitchell",
+  "last": "Jan Hajek"
  },
  {
   "key": "pmid:34630432",
@@ -23343,7 +23954,8 @@
   "doi": "10.1155/2021/9988396",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.2
+  "impact": 1.2,
+  "last": "Gregory Deans"
  },
  {
   "key": "pmid:34598822",
@@ -23358,7 +23970,8 @@
   "doi": "10.1016/j.vaccine.2021.09.022",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:34585952",
@@ -23389,7 +24002,8 @@
   "doi": "10.3138/jammi-2021-04-29",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Jennifer Grant"
  },
  {
   "key": "pmid:34580141",
@@ -23419,7 +24033,8 @@
   "doi": "10.4269/ajtmh.21-0486",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:34578305",
@@ -23434,7 +24049,8 @@
   "doi": "10.3390/v13091721",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Chanson Brumme"
  },
  {
   "key": "pmid:34565391",
@@ -23494,7 +24110,8 @@
   "doi": "10.1007/s10508-021-02068-8",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.4
+  "impact": 3.4,
+  "last": "David Moore"
  },
  {
   "key": "pmid:34561370",
@@ -23604,7 +24221,8 @@
   "doi": "10.1097/TXD.0000000000001199",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.8
+  "impact": 2.8,
+  "last": "Allison Mah"
  },
  {
   "key": "pmid:34507537",
@@ -23619,7 +24237,8 @@
   "doi": "10.1186/s12879-021-06649-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "first": "Jennifer Losie"
  },
  {
   "key": "pmid:34506815",
@@ -23741,7 +24360,8 @@
   "doi": "10.17269/s41997-021-00525-4",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:34446534",
@@ -23771,7 +24391,8 @@
   "doi": "10.3390/nano11081984",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:34445366",
@@ -23786,7 +24407,8 @@
   "doi": "10.3390/ijms22168661",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:34426028",
@@ -23816,7 +24438,8 @@
   "doi": "10.1503/cmaj.79560",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Diana Whellams"
  },
  {
   "key": "pmid:34421389",
@@ -23910,7 +24533,8 @@
   "doi": "10.1136/sextrans-2020-054871",
   "source": "pubmed",
   "oa": false,
-  "impact": 0.8
+  "impact": 0.8,
+  "last": "David Moore"
  },
  {
   "key": "pmid:34396123",
@@ -23943,7 +24567,9 @@
   "doi": "10.1016/S2352-3018(21)00148-X",
   "source": "pubmed",
   "oa": false,
-  "impact": 6.7
+  "impact": 6.7,
+  "first": "Elizabeth King",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:34380724",
@@ -23958,7 +24584,8 @@
   "doi": "10.1136/bmjopen-2020-047271",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:34378487",
@@ -24035,7 +24662,8 @@
   "doi": "10.1093/jpids/piab027",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.0
+  "impact": 2.0,
+  "last": "Valéry Lavergne"
  },
  {
   "key": "pmid:34339629",
@@ -24050,7 +24678,8 @@
   "doi": "10.1016/S2352-3018(21)00149-1",
   "source": "pubmed",
   "oa": false,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:34321038",
@@ -24080,7 +24709,8 @@
   "doi": "10.3389/fimmu.2021.689394",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.9
+  "impact": 7.9,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:34307728",
@@ -24111,7 +24741,8 @@
   "doi": "10.1093/ajhp/zxab294",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.4
+  "impact": 1.4,
+  "last": "Sangita Malhotra"
  },
  {
   "key": "pmid:34304088",
@@ -24130,7 +24761,9 @@
   "doi": "10.1016/j.jcv.2021.104914",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Inna Sekirov",
+  "last": "Muhammad Morshed"
  },
  {
   "key": "pmid:34302458",
@@ -24211,7 +24844,8 @@
   "doi": "10.1002/jmv.27227",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Aleksandra Stefanovic"
  },
  {
   "key": "pmid:34283213",
@@ -24241,7 +24875,8 @@
   "doi": "10.1007/s00127-021-02141-6",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:36341031",
@@ -24256,7 +24891,8 @@
   "doi": "10.3138/jammi-2020-0050",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Jennifer Grant"
  },
  {
   "key": "pmid:34270608",
@@ -24288,7 +24924,8 @@
   "doi": "10.1186/s12889-021-11267-w",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Agatha Jassem"
  },
  {
   "key": "pmid:34260735",
@@ -24303,7 +24940,8 @@
   "doi": "10.1093/ndt/gfab222",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.1
+  "impact": 1.1,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:34247650",
@@ -24334,7 +24972,8 @@
   "doi": "10.1093/ofid/ofab253",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Mary Kestler"
  },
  {
   "key": "pmid:34244723",
@@ -24368,7 +25007,8 @@
   "doi": "10.4269/ajtmh.21-0136",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:34229756",
@@ -24430,7 +25070,8 @@
   "doi": "10.1016/j.jvacx.2021.100106",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.4
+  "impact": 3.4,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:34224262",
@@ -24460,7 +25101,8 @@
   "doi": "10.1038/s41577-021-00578-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 25.2
+  "impact": 25.2,
+  "first": "Manish Sadarangani"
  },
  {
   "key": "pmid:34187301",
@@ -24475,7 +25117,8 @@
   "doi": "10.1080/21645515.2021.1926182",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:34189172",
@@ -24490,7 +25133,8 @@
   "doi": "10.1093/ofid/ofab237",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:34183981",
@@ -24506,7 +25150,8 @@
   "doi": "10.1093/ofid/ofab185",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "David Patrick"
  },
  {
   "key": "pmid:34174249",
@@ -24525,7 +25170,9 @@
   "doi": "10.1016/j.antiviral.2021.105123",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.5
+  "impact": 4.5,
+  "first": "Samuel Chorlton",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:34172505",
@@ -24645,7 +25292,8 @@
   "doi": "10.1111/jam.15182",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.4
+  "impact": 3.4,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:34114488",
@@ -24660,7 +25308,8 @@
   "doi": "10.2144/btn-2020-0164",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:34110756",
@@ -24708,7 +25357,8 @@
   "doi": "10.1016/j.mcp.2021.101744",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Peter Tilley"
  },
  {
   "key": "pmid:34075683",
@@ -24770,7 +25420,8 @@
   "doi": "10.9778/cmajo.20200263",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "first": "Jollee Fung"
  },
  {
   "key": "pmid:34062285",
@@ -24808,7 +25459,8 @@
   "doi": "10.1186/s12889-021-11098-9",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:34045357",
@@ -24823,7 +25475,8 @@
   "doi": "10.4049/immunohorizons.2100026",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:34046206",
@@ -24838,7 +25491,8 @@
   "doi": "10.2144/fsoa-2020-0194",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.6
+  "impact": 3.6,
+  "first": "Horacio Bach"
  },
  {
   "key": "pmid:34046663",
@@ -24868,7 +25522,8 @@
   "doi": "10.1126/sciadv.abe2592",
   "source": "pubmed",
   "oa": true,
-  "impact": 16.6
+  "impact": 16.6,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:34040795",
@@ -24883,7 +25538,8 @@
   "doi": "10.1093/ve/veaa089",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:34035663",
@@ -24930,7 +25586,8 @@
   "doi": "10.1097/OLQ.0000000000001477",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.8
+  "impact": 1.8,
+  "first": "Christine Lukac"
  },
  {
   "key": "pmid:34021477",
@@ -24945,7 +25602,8 @@
   "doi": "10.1007/s12630-021-02035-w",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:34021757",
@@ -24975,7 +25633,8 @@
   "doi": "10.9778/cmajo.20200157",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "first": "Marie Yan"
  },
  {
   "key": "pmid:34011680",
@@ -25051,7 +25710,9 @@
   "doi": "10.1016/j.epidem.2021.100461",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.4
+  "impact": 3.4,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:33980535",
@@ -25083,7 +25744,8 @@
   "doi": "10.1097/ACM.0000000000004156",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.9
+  "impact": 2.9,
+  "last": "Mary Kestler"
  },
  {
   "key": "pmid:33976241",
@@ -25099,7 +25761,8 @@
   "doi": "10.1038/s41598-021-88132-8",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:33972950",
@@ -25143,7 +25806,8 @@
   "doi": "10.1111/birt.12552",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "first": "Julie Bettinger"
  },
  {
   "key": "pmid:33945683",
@@ -25158,7 +25822,8 @@
   "doi": "10.1021/acsami.0c16921",
   "source": "pubmed",
   "oa": true,
-  "impact": 8.3
+  "impact": 8.3,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:33936024",
@@ -25173,7 +25838,8 @@
   "doi": "10.3389/fmicb.2021.681420",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.9
+  "impact": 6.9,
+  "first": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:36340213",
@@ -25189,7 +25855,9 @@
   "doi": "10.3138/jammi-2020-0022",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Eric Eckbo",
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:36340210",
@@ -25219,7 +25887,8 @@
   "doi": "10.1002/jia2.25699",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.1
+  "impact": 4.1,
+  "first": "David Moore"
  },
  {
   "key": "pmid:33896948",
@@ -25249,7 +25918,9 @@
   "doi": "10.1016/j.surg.2021.03.022",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.4
+  "impact": 2.4,
+  "first": "Jennifer Grant",
+  "last": "Tim Lau"
  },
  {
   "key": "pmid:33895425",
@@ -25309,7 +25980,8 @@
   "doi": "10.1503/cmaj.210604",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Troy Grennan"
  },
  {
   "key": "pmid:33870759",
@@ -25325,7 +25997,8 @@
   "doi": "10.1177/10901981211001863",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.2
+  "impact": 3.2,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:33849984",
@@ -25417,7 +26090,8 @@
   "doi": "10.1186/s12889-021-10714-y",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.1
+  "impact": 7.1,
+  "first": "Kate Salters"
  },
  {
   "key": "pmid:33826423",
@@ -25432,7 +26106,8 @@
   "doi": "10.1089/vbz.2020.2743",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Muhammad Morshed"
  },
  {
   "key": "pmid:33825561",
@@ -25463,7 +26138,8 @@
   "doi": "10.1128/JCM.00840-20",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Laura Sauvé"
  },
  {
   "key": "pmid:33826520",
@@ -25479,7 +26155,8 @@
   "doi": "10.1128/JCM.00839-20",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Laura Sauvé"
  },
  {
   "key": "pmid:33826491",
@@ -25494,7 +26171,8 @@
   "doi": "10.1099/mic.0.001041",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.6
+  "impact": 5.6,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:33819740",
@@ -25513,7 +26191,8 @@
   "doi": "10.1016/j.ebiom.2021.103316",
   "source": "pubmed",
   "oa": true,
-  "impact": 12.2
+  "impact": 12.2,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:33818323",
@@ -25559,7 +26238,8 @@
   "doi": "10.3390/microorganisms9030535",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.3
+  "impact": 6.3,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:33808675",
@@ -25590,7 +26270,8 @@
   "doi": "10.1080/20476965.2021.1906762",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.5
+  "impact": 3.5,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:33808782",
@@ -25622,7 +26303,8 @@
   "doi": "10.1177/2050313X21991059",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "first": "Eric Eckbo"
  },
  {
   "key": "pmid:33792714",
@@ -25704,7 +26386,8 @@
   "doi": "10.1016/j.drugpo.2021.103195",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:33772538",
@@ -25734,7 +26417,8 @@
   "doi": "10.1186/s12859-021-04089-5",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Samuel Chorlton"
  },
  {
   "key": "pmid:33755579",
@@ -25809,7 +26493,8 @@
   "doi": "10.1111/jeb.13771",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:33736921",
@@ -25824,7 +26509,8 @@
   "doi": "10.1016/j.vaccine.2021.03.020",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Manish Sadarangani"
  },
  {
   "key": "pmid:33732979",
@@ -25855,7 +26541,8 @@
   "doi": "10.1093/ofid/ofab043",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Muhammad Morshed"
  },
  {
   "key": "pmid:33720905",
@@ -25950,7 +26637,8 @@
   "doi": "10.1503/cmaj.210066",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Kevin Afra"
  },
  {
   "key": "pmid:33663415",
@@ -25980,7 +26668,8 @@
   "doi": "10.1016/j.ajic.2021.02.015",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.7
+  "impact": 1.7,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:33660659",
@@ -25995,7 +26684,8 @@
   "doi": "10.1097/TP.0000000000003709",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.1
+  "impact": 1.1,
+  "first": "Sara Belga"
  },
  {
   "key": "pmid:33655231",
@@ -26011,7 +26701,8 @@
   "doi": "10.1016/S2666-5247(21)00002-1",
   "source": "pubmed",
   "oa": true,
-  "impact": 12.5
+  "impact": 12.5,
+  "last": "Inna Sekirov"
  },
  {
   "key": "pmid:33651972",
@@ -26026,7 +26717,8 @@
   "doi": "10.1080/21645515.2021.1879580",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.8
+  "impact": 4.8,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:33647514",
@@ -26056,7 +26748,8 @@
   "doi": "10.1038/s41598-021-84079-y",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:33635994",
@@ -26117,7 +26810,8 @@
   "doi": "10.1099/mic.0.001042",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.6
+  "impact": 5.6,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:33625796",
@@ -26147,7 +26841,8 @@
   "doi": "10.1093/cid/ciab177",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:33619068",
@@ -26163,7 +26858,8 @@
   "doi": "10.1503/cmaj.201644",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Eric Eckbo"
  },
  {
   "key": "pmid:33619139",
@@ -26258,7 +26954,9 @@
   "doi": "10.1371/journal.pone.0246135",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "first": "Viviane Lima",
+  "last": "Julio Montaner"
  },
  {
   "key": "pmid:33560098",
@@ -26275,7 +26973,8 @@
   "doi": "10.1097/FTD.0000000000000876",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.4
+  "impact": 2.4,
+  "last": "Chanson Brumme"
  },
  {
   "key": "pmid:33541222",
@@ -26305,7 +27004,8 @@
   "doi": "10.1016/j.jaip.2021.01.023",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Chelsea Elwood"
  },
  {
   "key": "pmid:33534205",
@@ -26335,7 +27035,8 @@
   "doi": "10.7554/eLife.63009",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:33529938",
@@ -26355,7 +27056,9 @@
   "doi": "10.1016/j.diagmicrobio.2021.115324",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Nancy Matic",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:33528378",
@@ -26434,7 +27137,9 @@
   "doi": "10.1128/JCM.02427-20",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Dave Goldfarb",
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:33504658",
@@ -26449,7 +27154,8 @@
   "doi": "10.1128/mSphere.00862-20",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.6
+  "impact": 4.6,
+  "first": "Manish Sadarangani"
  },
  {
   "key": "pmid:33499996",
@@ -26464,7 +27170,8 @@
   "doi": "10.1186/s42523-020-00056-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.7
+  "impact": 5.7,
+  "first": "Shay-Anne Daniels"
  },
  {
   "key": "pmid:33494180",
@@ -26497,7 +27204,9 @@
   "doi": "10.1016/j.ajic.2021.01.013",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.7
+  "impact": 1.7,
+  "first": "Eric Eckbo",
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:33483734",
@@ -26557,7 +27266,8 @@
   "doi": "10.3390/microorganisms9010165",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.3
+  "impact": 6.3,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:33444574",
@@ -26572,7 +27282,8 @@
   "doi": "10.1053/j.gastro.2021.01.009",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:33419911",
@@ -26588,7 +27299,8 @@
   "doi": "10.1136/bmjopen-2020-041734",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Viviane Lima"
  },
  {
   "key": "pmid:33420062",
@@ -26618,7 +27330,8 @@
   "doi": "10.1016/j.imbio.2020.152052",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.4
+  "impact": 1.4,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:33417672",
@@ -26648,7 +27361,8 @@
   "doi": "10.1186/s12877-020-01984-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.3
+  "impact": 6.3,
+  "last": "Elizabeth Parfitt"
  },
  {
   "key": "pmid:33409326",
@@ -26738,7 +27452,8 @@
   "doi": "10.3138/jammi-2020-10-07",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Jennifer Grant"
  },
  {
   "key": "pmid:36340060",
@@ -26753,7 +27468,8 @@
   "doi": "10.3138/jammi-2020-0013",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Shannon Turvey"
  },
  {
   "key": "pmid:33371478",
@@ -26798,7 +27514,8 @@
   "doi": "10.1016/j.ijid.2020.12.064",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.3
+  "impact": 3.3,
+  "last": "Elizabeth Parfitt"
  },
  {
   "key": "pmid:33349756",
@@ -26846,7 +27563,9 @@
   "doi": "10.1016/j.diagmicrobio.2020.115260",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "first": "Eric Eckbo",
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:33329547",
@@ -27012,7 +27731,8 @@
   "doi": "10.3389/fcell.2020.583919",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:33272875",
@@ -27027,7 +27747,8 @@
   "doi": "10.1016/j.jogc.2020.09.022",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.2
+  "impact": 1.2,
+  "first": "Chelsea Elwood"
  },
  {
   "key": "pmid:33261568",
@@ -27073,7 +27794,8 @@
   "doi": "10.3389/fimmu.2020.580373",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.9
+  "impact": 7.9,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:33253683",
@@ -27088,7 +27810,8 @@
   "doi": "10.1053/j.gastro.2020.11.043",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.0
+  "impact": 1.0,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:33251716",
@@ -27133,7 +27856,8 @@
   "doi": "10.1053/j.semdp.2020.09.004",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.3
+  "impact": 3.3,
+  "last": "Linda Hoang"
  },
  {
   "key": "pmid:33239227",
@@ -27170,7 +27894,8 @@
   "doi": "10.1093/ofid/ofaa488",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Victor Leung"
  },
  {
   "key": "pmid:33236269",
@@ -27190,7 +27915,9 @@
   "doi": "10.1007/s10096-020-04090-5",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.8
+  "impact": 3.8,
+  "first": "Nancy Matic",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:33227520",
@@ -27295,7 +28022,8 @@
   "doi": "10.1016/j.semperi.2020.151322",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.0
+  "impact": 3.0,
+  "last": "Ashley Roberts"
  },
  {
   "key": "pmid:33173878",
@@ -27324,7 +28052,8 @@
   "doi": "10.7554/eLife.55615",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.7
+  "impact": 6.7,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:33139423",
@@ -27340,7 +28069,8 @@
   "doi": "10.1128/JCM.01562-20",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "last": "Marthe Charles"
  },
  {
   "key": "pmid:33134854",
@@ -27370,7 +28100,8 @@
   "doi": "10.1097/TP.0000000000003520",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.1
+  "impact": 1.1,
+  "last": "Allison Mah"
  },
  {
   "key": "pmid:33133091",
@@ -27447,7 +28178,9 @@
   "doi": "10.1186/s12879-020-05498-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.5
+  "impact": 4.5,
+  "first": "Stephan Saad",
+  "last": "Kevin Afra"
  },
  {
   "key": "pmid:33086096",
@@ -27494,7 +28227,8 @@
   "doi": "10.1093/crocol/otaa085",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:33059493",
@@ -27525,7 +28259,8 @@
   "doi": "10.3389/fmicb.2020.553962",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.9
+  "impact": 6.9,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:36341314",
@@ -27542,7 +28277,9 @@
   "doi": "10.3138/jammi-2020-0007",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Shay-Anne Daniels",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:33035209",
@@ -27557,7 +28294,8 @@
   "doi": "10.1371/journal.pntd.0008677",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.9
+  "impact": 4.9,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:33023704",
@@ -27587,7 +28325,8 @@
   "doi": "10.1007/s40037-020-00624-x",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.2
+  "impact": 6.2,
+  "first": "Jennifer Tam"
  },
  {
   "key": "pmid:33022315",
@@ -27617,7 +28356,8 @@
   "doi": "10.1016/j.cmi.2020.09.039",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:33005699",
@@ -27714,7 +28454,8 @@
   "doi": "10.1002/jmv.26532",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Nancy Matic"
  },
  {
   "key": "pmid:32946281",
@@ -27729,7 +28470,8 @@
   "doi": "10.1513/AnnalsATS.201906-443OC",
   "source": "pubmed",
   "oa": false,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:32946836",
@@ -27894,7 +28636,8 @@
   "doi": "10.1016/j.jcv.2020.104581",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:32868357",
@@ -27984,7 +28727,8 @@
   "doi": "10.1017/ice.2020.432",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Andrew Hurlburt"
  },
  {
   "key": "pmid:32816733",
@@ -28107,7 +28851,8 @@
   "doi": "10.1016/j.cmi.2020.08.005",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.0
+  "impact": 6.0,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:32780095",
@@ -28138,7 +28883,8 @@
   "doi": "10.1017/ice.2020.339",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Caitlyn Marek"
  },
  {
   "key": "pmid:32737658",
@@ -28168,7 +28914,8 @@
   "doi": "10.3390/microorganisms8081097",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.3
+  "impact": 6.3,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:32716311",
@@ -28244,7 +28991,8 @@
   "doi": "10.1080/13691058.2020.1776397",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.6
+  "impact": 2.6,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:32687555",
@@ -28259,7 +29007,8 @@
   "doi": "10.1001/jamapediatrics.2020.2150",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:32676615",
@@ -28273,7 +29022,8 @@
   "year": 2020,
   "doi": "10.1101/2020.07.07.20148510",
   "source": "pubmed",
-  "oa": true
+  "oa": true,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:32675565",
@@ -28350,7 +29100,8 @@
   "doi": "10.1503/cmaj.201237",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:32648063",
@@ -28382,7 +29133,8 @@
   "doi": "10.1097/OLQ.0000000000001235",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.8
+  "impact": 1.8,
+  "first": "Christine Lukac"
  },
  {
   "key": "pmid:32645474",
@@ -28412,7 +29164,8 @@
   "doi": "10.1038/s41598-020-68159-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.6
+  "impact": 6.6,
+  "last": "Peter Tilley"
  },
  {
   "key": "pmid:32638023",
@@ -28443,7 +29196,8 @@
   "doi": "10.3390/microorganisms8070994",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.3
+  "impact": 6.3,
+  "last": "Horacio Bach"
  },
  {
   "key": "pmid:32628679",
@@ -28474,7 +29228,8 @@
   "doi": "10.1016/j.vaccine.2020.06.060",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:32613939",
@@ -28590,7 +29345,8 @@
   "doi": "10.1503/cmaj.191194",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Milena Semproni"
  },
  {
   "key": "pmid:32557285",
@@ -28636,7 +29392,8 @@
   "doi": "10.3389/fvets.2020.00301",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Natalie Prystajecky"
  },
  {
   "key": "pmid:32524947",
@@ -28651,7 +29408,8 @@
   "doi": "10.2807/1560-7917.ES.2020.25.22.1900470",
   "source": "pubmed",
   "oa": true,
-  "impact": 8.1
+  "impact": 8.1,
+  "first": "Julie Bettinger"
  },
  {
   "key": "pmid:32522296",
@@ -28669,7 +29427,9 @@
   "doi": "10.1017/ice.2020.291",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.7
+  "impact": 2.7,
+  "first": "Chris Lowe",
+  "last": "Victor Leung"
  },
  {
   "key": "pmid:32516011",
@@ -28775,7 +29535,8 @@
   "doi": "10.1080/09540121.2020.1770673",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.9
+  "impact": 1.9,
+  "last": "Kate Salters"
  },
  {
   "key": "pmid:32476442",
@@ -28805,7 +29566,8 @@
   "doi": "10.4269/ajtmh.20-0506",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Richard Lester"
  },
  {
   "key": "doi.org/10.1016/s0140-6736(20)31142-9",
@@ -28835,7 +29597,8 @@
   "doi": "10.1093/cid/ciaa671",
   "source": "pubmed",
   "oa": true,
-  "impact": 7.0
+  "impact": 7.0,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:32471096",
@@ -28865,7 +29628,8 @@
   "doi": "10.1093/ofid/ofaa136",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:32457116",
@@ -28880,7 +29644,8 @@
   "doi": "10.1136/sextrans-2019-054311",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.8
+  "impact": 0.8,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:32456669",
@@ -28941,7 +29706,8 @@
   "doi": "10.1007/s00192-020-04343-z",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.4
+  "impact": 2.4,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:32442261",
@@ -28986,7 +29752,8 @@
   "doi": "10.1126/sciimmunol.abc6347",
   "source": "pubmed",
   "oa": true,
-  "impact": 15.3
+  "impact": 15.3,
+  "last": "Daniel Leung"
  },
  {
   "key": "pmid:32418552",
@@ -29018,7 +29785,8 @@
   "doi": "10.1016/j.vaccine.2020.04.035",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Jennifer Tam"
  },
  {
   "key": "pmid:32414884",
@@ -29033,7 +29801,8 @@
   "doi": "10.9778/cmajo.20190215",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "last": "Julie Bettinger"
  },
  {
   "key": "pmid:32416336",
@@ -29093,7 +29862,8 @@
   "doi": "10.1080/10826084.2020.1756854",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.4
+  "impact": 2.4,
+  "last": "David Moore"
  },
  {
   "key": "pmid:32405254",
@@ -29124,7 +29894,8 @@
   "doi": "10.1136/bmjopen-2019-033649",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.7
+  "impact": 3.7,
+  "last": "Rolando Barrios"
  },
  {
   "key": "pmid:32380382",
@@ -29144,7 +29915,9 @@
   "doi": "10.1016/j.jcv.2020.104387",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Chris Lowe",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:32375531",
@@ -29219,7 +29992,8 @@
   "doi": "10.1002/ijgo.13185",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:32342701",
@@ -29265,7 +30039,8 @@
   "doi": "10.1142/S0219720020500122",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.1
+  "impact": 1.1,
+  "first": "Samuel Chorlton"
  },
  {
   "key": "pmid:32332041",
@@ -29356,7 +30131,8 @@
   "doi": "10.1093/pch/pxy175",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.4
+  "impact": 1.4,
+  "last": "Ashley Roberts"
  },
  {
   "key": "pmid:32294337",
@@ -29449,7 +30225,9 @@
   "doi": "10.1002/jmv.25836",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.6
+  "impact": 3.6,
+  "first": "Nancy Matic",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:32250183",
@@ -29494,7 +30272,8 @@
   "doi": "10.1111/ajt.15886",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.3
+  "impact": 5.3,
+  "first": "Sara Belga"
  },
  {
   "key": "pmid:32229052",
@@ -29539,7 +30318,8 @@
   "doi": "10.1016/S2213-2600(20)30052-7",
   "source": "pubmed",
   "oa": false,
-  "impact": 11.4
+  "impact": 11.4,
+  "first": "David Patrick"
  },
  {
   "key": "pmid:32215564",
@@ -29573,7 +30353,9 @@
   "doi": "10.1128/JCM.01126-19",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Chris Lowe",
+  "last": "Gordon Ritchie"
  },
  {
   "key": "pmid:32213572",
@@ -29592,7 +30374,9 @@
   "doi": "10.1128/JCM.01094-19",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Chris Lowe",
+  "last": "Gordon Ritchie"
  },
  {
   "key": "pmid:32206153",
@@ -29652,7 +30436,8 @@
   "doi": "10.1186/s12913-020-5065-2",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "last": "Dave Goldfarb"
  },
  {
   "key": "pmid:32173028",
@@ -29684,7 +30469,8 @@
   "doi": "10.1177/2054358120907816",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.1
+  "impact": 2.1,
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:32147300",
@@ -29764,7 +30550,8 @@
   "doi": "10.1007/s11904-020-00482-6",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.8
+  "impact": 5.8,
+  "first": "Viviane Lima"
  },
  {
   "key": "pmid:36339016",
@@ -29813,7 +30600,8 @@
   "doi": "10.3138/jammi.2019-0002",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.6
+  "impact": 1.6,
+  "first": "Jennifer Grant"
  },
  {
   "key": "pmid:32118181",
@@ -29828,7 +30616,8 @@
   "doi": "10.1021/acsomega.9b04173",
   "source": "pubmed",
   "oa": true,
-  "impact": 6.1
+  "impact": 6.1,
+  "last": "Yossaf Av-Gay"
  },
  {
   "key": "pmid:32111616",
@@ -29873,7 +30662,8 @@
   "doi": "10.1371/journal.pone.0228935",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.4
+  "impact": 4.4,
+  "first": "Calvin Lo"
  },
  {
   "key": "pmid:32097251",
@@ -29933,7 +30723,8 @@
   "doi": "10.1515/jpm-2019-0344",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.7
+  "impact": 1.7,
+  "first": "Charlotte Rosen"
  },
  {
   "key": "pmid:32070161",
@@ -30023,7 +30814,8 @@
   "doi": "10.1002/JLB.3MIR0120-567R",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.6
+  "impact": 3.6,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:32053649",
@@ -30083,7 +30875,8 @@
   "doi": "10.1093/cid/ciaa125",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Sara Belga"
  },
  {
   "key": "pmid:32019222",
@@ -30128,7 +30921,8 @@
   "doi": "10.2147/PPA.S229539",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:32005884",
@@ -30174,7 +30968,8 @@
   "doi": "10.1016/j.vaccine.2019.12.051",
   "source": "pubmed",
   "oa": true,
-  "impact": 4.0
+  "impact": 4.0,
+  "first": "Julie Bettinger"
  },
  {
   "key": "pmid:31977974",
@@ -30282,7 +31077,8 @@
   "doi": "10.1097/QAI.0000000000002282",
   "source": "pubmed",
   "oa": false,
-  "impact": 2.5
+  "impact": 2.5,
+  "first": "Elizabeth King"
  },
  {
   "key": "pmid:31895145",
@@ -30298,7 +31094,8 @@
   "doi": "10.1097/QAD.0000000000002464",
   "source": "pubmed",
   "oa": true,
-  "impact": 2.3
+  "impact": 2.3,
+  "last": "Deb Money"
  },
  {
   "key": "pmid:31889521",
@@ -30313,7 +31110,8 @@
   "doi": "10.1016/j.jcjo.2019.11.002",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.5
+  "impact": 1.5,
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:31883730",
@@ -30329,7 +31127,8 @@
   "doi": "10.1016/j.ajic.2019.11.020",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.7
+  "impact": 1.7,
+  "first": "Jocelyn Srigley"
  },
  {
   "key": "pmid:31870886",
@@ -30347,7 +31146,9 @@
   "doi": "10.1016/j.jhin.2019.12.012",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.8
+  "impact": 3.8,
+  "first": "Alastair McAlpine",
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:31871081",
@@ -30422,7 +31223,8 @@
   "doi": "10.1093/ecco-jcc/jjz194",
   "source": "pubmed",
   "oa": true,
-  "impact": 1.5
+  "impact": 1.5,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:31794519",
@@ -30452,7 +31254,8 @@
   "doi": "10.1016/j.jcmgh.2019.11.012",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.2
+  "impact": 5.2,
+  "last": "Theodore Steiner"
  },
  {
   "key": "pmid:31776273",
@@ -30501,7 +31304,9 @@
   "doi": "10.1128/JCM.01651-19",
   "source": "pubmed",
   "oa": true,
-  "impact": 5.1
+  "impact": 5.1,
+  "first": "Samuel Chorlton",
+  "last": "Chris Lowe"
  },
  {
   "key": "pmid:31711676",
@@ -30546,7 +31351,8 @@
   "doi": "10.1016/j.ajic.2019.09.026",
   "source": "pubmed",
   "oa": false,
-  "impact": 1.7
+  "impact": 1.7,
+  "last": "Jocelyn Srigley"
  },
  {
   "key": "pmid:31698281",
@@ -30713,7 +31519,8 @@
   "doi": "10.1016/j.ttbdis.2019.101277",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.9
+  "impact": 3.9,
+  "first": "Muhammad Morshed"
  },
  {
   "key": "pmid:31498547",
@@ -30729,7 +31536,8 @@
   "doi": "10.1111/1471-0528.15930",
   "source": "pubmed",
   "oa": true,
-  "impact": 3.8
+  "impact": 3.8,
+  "first": "Chelsea Elwood"
  },
  {
   "key": "pmid:31473138",
@@ -30761,7 +31569,9 @@
   "doi": "10.1093/cid/ciz794",
   "source": "pubmed",
   "oa": false,
-  "impact": 7.0
+  "impact": 7.0,
+  "first": "Hasan Hamze",
+  "last": "Troy Grennan"
  },
  {
   "key": "pmid:31321640",
@@ -30821,7 +31631,8 @@
   "doi": "10.1080/14767058.2019.1637410",
   "source": "pubmed",
   "oa": false,
-  "impact": 3.1
+  "impact": 3.1,
+  "first": "Charlotte Rosen"
  },
  {
   "key": "pmid:31122930",
@@ -30836,7 +31647,8 @@
   "doi": "10.1136/archdischild-2018-316715",
   "source": "pubmed",
   "oa": true,
-  "impact": 0.6
+  "impact": 0.6,
+  "last": "Manish Sadarangani"
  },
  {
   "key": "pmid:31092068",
@@ -30956,6 +31768,7 @@
   "year": 2016,
   "doi": "10.14745/ccdr.v42i01a02",
   "oa": true,
-  "impact": 3.1
+  "impact": 3.1,
+  "first": "David Harris"
  }
 ]

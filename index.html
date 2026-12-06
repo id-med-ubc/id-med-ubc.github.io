@@ -56,7 +56,6 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
   <div class="pickers">
     <select id="sort" aria-label="Sort by">
       <option value="author">Sort by author</option>
-      <option value="count">Sort by number of papers</option>
       <option value="date">Sort by date of publication</option>
       <option value="journal">Sort by journal name</option>
       <option value="journalcount">Sort by papers per journal</option>
@@ -84,13 +83,14 @@ const $ = id => document.getElementById(id);
 let savedDir = null;
 try {
   const s = localStorage.getItem("sort");
-  if (s && [...$("sort").options].some(o => o.value === s)) $("sort").value = s;
   savedDir = localStorage.getItem("dir");
+  if (s === "count") savedDir = savedDir === "asc" ? "least" : "most";
+  if (s && [...$("sort").options].some(o => o.value === s)) $("sort").value = s;
 } catch (e) {}
 
 const DIRS = {
-  author: [["asc", "A to Z"], ["desc", "Z to A"]],
-  count: [["desc", "Most to least"], ["asc", "Least to most"]],
+  author: [["asc", "A to Z"], ["desc", "Z to A"], ["most", "Most to least papers"], ["least", "Least to most papers"],
+           ["first", "Primary author only"], ["last", "Last author only"]],
   date: [["desc", "Newest to oldest"], ["asc", "Oldest to newest"]],
   journal: [["asc", "A to Z"], ["desc", "Z to A"], ["impdesc", "Highest to lowest impact"], ["impasc", "Lowest to highest impact"]],
   journalcount: [["desc", "Most to least"], ["asc", "Least to most"]],
@@ -170,14 +170,17 @@ function render() {
     html = keys.map(k => section("j:" + k, label[k], by[k], plural(by[k].length, "paper") +
       (imp[k] != null ? ` · impact ${imp[k].toFixed(1)}` : ""), undefined, false)).join("");
   } else {
+    const dir = $("dir").value, role = dir === "first" || dir === "last" ? dir : null;
     const by = {};
-    for (const p of hits) for (const a of p.authors) if (authorOk(a)) (by[a] ||= []).push(p);
+    for (const p of hits) for (const a of p.authors)
+      if (authorOk(a) && (!role || p[role] === a)) (by[a] ||= []).push(p);
     const names = Object.keys(by).sort(byName);
-    if (sort === "count") names.sort((a, b) => desc ? by[b].length - by[a].length : by[a].length - by[b].length);
+    if (dir === "most" || dir === "least") names.sort((a, b) => dir === "most" ? by[b].length - by[a].length : by[a].length - by[b].length);
     else if (desc) names.reverse();
     html = names.map(n => {
       const since = by[n].filter(p => !p.year || p.year >= SINCE).length;
-      const sub = `${plural(since, "paper")} since Jan ${SINCE}${since < by[n].length ? ` · ${by[n].length} in total` : ""}`;
+      const what = role === "first" ? " as primary author" : role === "last" ? " as last author" : "";
+      const sub = `${plural(since, "paper")}${what} since Jan ${SINCE}${since < by[n].length ? ` · ${by[n].length} in total` : ""}`;
       return section(n, n, by[n], sub, n, names.length === 1);
     }).join("");
   }
