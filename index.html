@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UBC Infectious Diseases (Adult &amp; Peds) &amp; Microbiology Publications</title>
+<title>UBC Infectious Diseases (Adult, Pediatric, &amp; Reproductive) &amp; Microbiology Publications</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="UBC ID/MM Pubs">
@@ -48,7 +48,7 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
 </head>
 <body>
 <header>
-  <h1>UBC Infectious Diseases (Adult &amp; Peds) &amp; Microbiology Publications</h1>
+  <h1>UBC Infectious Diseases (Adult, Pediatric, &amp; Reproductive) &amp; Microbiology Publications</h1>
   <p>Recent publications by UBC Infectious Diseases and Microbiology authors, organized by author. Unofficial list, not endorsed by UBC.</p>
 </header>
 <main>
@@ -191,7 +191,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "c05a62ecbc";
+const BUILD = "79b5e241fa";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
