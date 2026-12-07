@@ -7,7 +7,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="UBC ID/MM Pubs">
-<meta name="description" content="Recent publications by UBC Infectious Diseases and Microbiology authors, organized by author.">
+<meta name="description" content="Recent publications by UBC Infectious Diseases and Microbiology authors.">
 <style>
 :root{--bg:#f7f8fa;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e2e5ea;--accent:#002145;--link:#0b5cad;--chip:#eef2f7}
 @media (prefers-color-scheme:dark){:root{--bg:#11151c;--card:#1a1f29;--ink:#e6e9ef;--muted:#9aa3b2;--line:#2b3240;--accent:#9cc3ff;--link:#8ab8ff;--chip:#242b38}}
@@ -49,7 +49,7 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
 <body>
 <header>
   <h1>UBC Infectious Diseases (Adult, Pediatric, &amp; Reproductive) &amp; Microbiology Publications</h1>
-  <p>Recent publications by UBC Infectious Diseases and Microbiology authors, organized by author. Unofficial list, not endorsed by UBC.</p>
+  <p>Recent publications by UBC Infectious Diseases and Microbiology authors. Unofficial list, not endorsed by UBC.</p>
 </header>
 <main>
   <div class="tools">
@@ -191,7 +191,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "79b5e241fa";
+const BUILD = "66ab173bcc";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
