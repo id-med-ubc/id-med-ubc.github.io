@@ -1570,21 +1570,6 @@
   "last": "Muhammad Morshed"
  },
  {
-  "key": "pmid:42518664",
-  "posted": 1785196800,
-  "authors": [
-   "Ashley Roberts"
-  ],
-  "link": "https://doi.org/10.1016/j.lana.2026.101567",
-  "title": "Late childhood and adolescent health outcomes in preterm-born infants during 2004-2012: a population-based cohort study in British Columbia, Canada",
-  "journal": "Lancet regional health. Americas",
-  "year": 2026,
-  "doi": "10.1016/j.lana.2026.101567",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.6
- },
- {
   "key": "pmid:42494570",
   "posted": 1784851200,
   "authors": [
@@ -3329,21 +3314,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.2
- },
- {
-  "key": "pmid:41812745",
-  "posted": 1773273600,
-  "authors": [
-   "Ashley Roberts"
-  ],
-  "link": "https://doi.org/10.1016/j.jpeds.2026.115061",
-  "title": "Middle Childhood Morbidity in Children Born Preterm: A Canadian Cohort Study",
-  "journal": "The Journal of pediatrics",
-  "year": 2026,
-  "doi": "10.1016/j.jpeds.2026.115061",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.9
  },
  {
   "key": "pmid:41812057",
@@ -7293,21 +7263,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
- },
- {
-  "key": "pmid:40336800",
-  "posted": 1746662400,
-  "authors": [
-   "Ashley Roberts"
-  ],
-  "link": "https://doi.org/10.3389/fped.2025.1565897",
-  "title": "Long-term health outcomes of preterm birth: a narrative review",
-  "journal": "Frontiers in pediatrics",
-  "year": 2025,
-  "doi": "10.3389/fped.2025.1565897",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.1
  },
  {
   "key": "pmid:40326278",
@@ -11328,21 +11283,6 @@
   "oa": true,
   "impact": 3.4,
   "last": "Julie Bettinger"
- },
- {
-  "key": "pmid:38694563",
-  "posted": 1714608000,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1177/2333794X241248982",
-  "title": "Factors Influencing the Implementation of Infant Warming Devices Among Healthcare Workers in Malawian Hospitals",
-  "journal": "Global pediatric health",
-  "year": 2024,
-  "doi": "10.1177/2333794X241248982",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.0
  },
  {
   "key": "pmid:38696336",
@@ -19232,21 +19172,6 @@
   "last": "Viviane Lima"
  },
  {
-  "key": "pmid:35761203",
-  "posted": 1656374400,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s12887-022-03430-y",
-  "title": "Challenges and recommendations to improve implementation of phototherapy among neonates in Malawian hospitals",
-  "journal": "BMC pediatrics",
-  "year": 2022,
-  "doi": "10.1186/s12887-022-03430-y",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.8
- },
- {
   "key": "pmid:35759650",
   "posted": 1656374400,
   "authors": [
@@ -23365,21 +23290,6 @@
   "last": "Troy Grennan"
  },
  {
-  "key": "pmid:34321038",
-  "posted": 1627603200,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s12955-021-01823-8",
-  "title": "Mothers' quality of life delivering kangaroo mother care at Malawian hospitals: a qualitative study",
-  "journal": "Health and quality of life outcomes",
-  "year": 2021,
-  "doi": "10.1186/s12955-021-01823-8",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.5
- },
- {
   "key": "pmid:34305922",
   "posted": 1627344000,
   "authors": [
@@ -23594,21 +23504,6 @@
   "oa": true,
   "impact": 7.1,
   "last": "Agatha Jassem"
- },
- {
-  "key": "pmid:34247650",
-  "posted": 1626134400,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s13104-021-05679-5",
-  "title": "Facility assessment and qualitative analysis of health worker perspectives on neonatal health in Malawi",
-  "journal": "BMC research notes",
-  "year": 2021,
-  "doi": "10.1186/s13104-021-05679-5",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.6
  },
  {
   "key": "pmid:34250191",
@@ -25214,21 +25109,6 @@
   "first": "Kevin Afra"
  },
  {
-  "key": "pmid:33663415",
-  "posted": 1614988800,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s12884-021-03646-3",
-  "title": "Barriers and facilitators of facility-based kangaroo mother care in sub-Saharan Africa: a systematic review",
-  "journal": "BMC pregnancy and childbirth",
-  "year": 2021,
-  "doi": "10.1186/s12884-021-03646-3",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.7
- },
- {
   "key": "pmid:33662474",
   "posted": 1614902400,
   "authors": [
@@ -26141,21 +26021,6 @@
   "impact": 7.9
  },
  {
-  "key": "pmid:33332395",
-  "posted": 1608249600,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1371/journal.pone.0243770",
-  "title": "\"So sometimes, it looks like it's a neglected ward\": Health worker perspectives on implementing kangaroo mother care in southern Malawi",
-  "journal": "PloS one",
-  "year": 2020,
-  "doi": "10.1371/journal.pone.0243770",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.4
- },
- {
   "key": "pmid:33331942",
   "posted": 1608249600,
   "authors": [
@@ -26200,21 +26065,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
- },
- {
-  "key": "pmid:33292844",
-  "posted": 1607558400,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s43058-020-00092-8",
-  "title": "Scaling up newborn care technologies from tertiary- to secondary-level hospitals in Malawi: an implementation case study of health professional perspectives on bubble CPAP",
-  "journal": "Implementation science communications",
-  "year": 2020,
-  "doi": "10.1186/s43058-020-00092-8",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.5
  },
  {
   "key": "pmid:33293316",
@@ -26291,21 +26141,6 @@
   "oa": false,
   "impact": 1.2,
   "first": "Chelsea Elwood"
- },
- {
-  "key": "pmid:33261568",
-  "posted": 1606953600,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s12887-020-02443-9",
-  "title": "\"It brought hope and peace in my heart:\" Caregivers perceptions on kangaroo mother care services in Malawi",
-  "journal": "BMC pediatrics",
-  "year": 2020,
-  "doi": "10.1186/s12887-020-02443-9",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.8
  },
  {
   "key": "pmid:33257476",
@@ -28357,21 +28192,6 @@
   "impact": 4.5
  },
  {
-  "key": "pmid:32368359",
-  "posted": 1588723200,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s40985-020-00124-7",
-  "title": "Barriers and facilitators to implementing bubble CPAP to improve neonatal health in sub-Saharan Africa: a systematic review",
-  "journal": "Public health reviews",
-  "year": 2020,
-  "doi": "10.1186/s40985-020-00124-7",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.7
- },
- {
   "key": "pmid:32340868",
   "posted": 1588118400,
   "authors": [
@@ -28463,21 +28283,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.5
- },
- {
-  "key": "pmid:32326900",
-  "posted": 1587772800,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s12887-020-02088-8",
-  "title": "Health workers' views on factors affecting caregiver engagement with bubble CPAP",
-  "journal": "BMC pediatrics",
-  "year": 2020,
-  "doi": "10.1186/s12887-020-02088-8",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.8
  },
  {
   "key": "pmid:32329014",
@@ -28816,22 +28621,6 @@
   "impact": 4.4
  },
  {
-  "key": "pmid:32183795",
-  "posted": 1584576000,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1186/s12913-020-5065-2",
-  "title": "Assessing quality of newborn care at district facilities in Malawi",
-  "journal": "BMC health services research",
-  "year": 2020,
-  "doi": "10.1186/s12913-020-5065-2",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.8,
-  "last": "Dave Goldfarb"
- },
- {
   "key": "pmid:32173028",
   "posted": 1584403200,
   "authors": [
@@ -29162,21 +28951,6 @@
   "oa": false,
   "impact": 3.6,
   "last": "Theodore Steiner"
- },
- {
-  "key": "pmid:32053649",
-  "posted": 1581638400,
-  "authors": [
-   "Dave Goldfarb"
-  ],
-  "link": "https://doi.org/10.1371/journal.pone.0228915",
-  "title": "Barriers and enablers of implementing bubble Continuous Positive Airway Pressure (CPAP): Perspectives of health professionals in Malawi",
-  "journal": "PloS one",
-  "year": 2020,
-  "doi": "10.1371/journal.pone.0228915",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.4
  },
  {
   "key": "pmid:32041413",
