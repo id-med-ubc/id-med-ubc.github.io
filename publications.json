@@ -1028,21 +1028,6 @@
   "impact": 1.6
  },
  {
-  "key": "pmid:42815796",
-  "posted": 1790726400,
-  "authors": [
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.1016/j.jpeds.2026.115346",
-  "title": "Pediatric Outcome ImProvement through Coordination of Research Networks (POPCORN): Development of Multidisciplinary National Pediatric Research Infrastructure",
-  "journal": "The Journal of pediatrics",
-  "year": 2026,
-  "doi": "10.1016/j.jpeds.2026.115346",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.9
- },
- {
   "key": "pmid:42813794",
   "posted": 1790726400,
   "authors": [
@@ -1585,21 +1570,6 @@
   "last": "Muhammad Morshed"
  },
  {
-  "key": "pmid:42518640",
-  "posted": 1785196800,
-  "authors": [
-   "Manish Sadarangani"
-  ],
-  "link": "https://doi.org/10.1093/pch/pxag019",
-  "title": "Paediatrician perspectives and experiences accessing language interpretation services in Paediatric healthcare settings: a POPCORN network qualitative descriptive study",
-  "journal": "Paediatrics & child health",
-  "year": 2026,
-  "doi": "10.1093/pch/pxag019",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.4
- },
- {
   "key": "pmid:42518664",
   "posted": 1785196800,
   "authors": [
@@ -1663,21 +1633,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
- },
- {
-  "key": "pmid:42480846",
-  "posted": 1784678400,
-  "authors": [
-   "Chelsea Elwood"
-  ],
-  "link": "https://doi.org/10.1016/j.jogc.2026.103470",
-  "title": "Temporal Trends in Hypertensive Disorders of Pregnancy in British Columbia, Canada",
-  "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
-  "year": 2026,
-  "doi": "10.1016/j.jogc.2026.103470",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.2
  },
  {
   "key": "pmid:42482088",
@@ -2195,22 +2150,6 @@
   "last": "Catherine Hogan"
  },
  {
-  "key": "pmid:42238429",
-  "posted": 1780531200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.64898/2026.05.14.26353143",
-  "title": "Derivation and validation of clinical prediction models for viral etiologies of acute diarrhea in North American children presenting for emergency care",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2026,
-  "doi": "10.64898/2026.05.14.26353143",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.0,
-  "last": "Daniel Leung"
- },
- {
   "key": "pmid:42235916",
   "posted": 1780531200,
   "authors": [
@@ -2452,21 +2391,6 @@
   "last": "Colin Lee"
  },
  {
-  "key": "pmid:42132636",
-  "posted": 1778716800,
-  "authors": [
-   "Michael Payne"
-  ],
-  "link": "https://doi.org/10.1097/PHM.0000000000003034",
-  "title": "Female Participation Across Different Post-Stroke Motor Rehabilitation Interventions",
-  "journal": "American journal of physical medicine & rehabilitation",
-  "year": 2026,
-  "doi": "10.1097/PHM.0000000000003034",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.1
- },
- {
   "key": "pmid:42131371",
   "posted": 1778716800,
   "authors": [
@@ -2563,21 +2487,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
- },
- {
-  "key": "pmid:42094148",
-  "posted": 1778112000,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.64898/2026.04.29.26352095",
-  "title": "Association between Weather Variables and Viral Gastroenteritis in the United States",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2026,
-  "doi": "10.64898/2026.04.29.26352095",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
  },
  {
   "key": "pmid:42091091",
@@ -3013,21 +2922,6 @@
   "impact": 2.3
  },
  {
-  "key": "pmid:41959054",
-  "posted": 1775779200,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.64898/2026.03.30.713641",
-  "title": "The emergence and molecular evolution of H5N1 influenza viruses in United States dairy cattle",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2026,
-  "doi": "10.64898/2026.03.30.713641",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.2
- },
- {
   "key": "pmid:41954934",
   "posted": 1775692800,
   "authors": [
@@ -3452,21 +3346,6 @@
   "impact": 2.9
  },
  {
-  "key": "pmid:41813009",
-  "posted": 1773273600,
-  "authors": [
-   "Kevin Meesters"
-  ],
-  "link": "https://doi.org/10.1111/pde.70199",
-  "title": "NEMO-NDAS: Case Report and Review of the Literature",
-  "journal": "Pediatric dermatology",
-  "year": 2026,
-  "doi": "10.1111/pde.70199",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.3
- },
- {
   "key": "pmid:41812057",
   "posted": 1773187200,
   "authors": [
@@ -3847,37 +3726,6 @@
   "oa": true,
   "impact": 2.6,
   "last": "Deb Money"
- },
- {
-  "key": "pmid:41659077",
-  "posted": 1770595200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.64898/2025.11.27.25341157",
-  "title": "Long-Term Antibody Responses to Vibrio cholerae Across Natural Infection, Vaccination, and Challenge: A Systematic Review",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2026,
-  "doi": "10.64898/2025.11.27.25341157",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
- },
- {
-  "key": "pmid:41659429",
-  "posted": 1770595200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.64898/2026.01.27.701854",
-  "title": "Longitudinal Changes in Nasal and Oral Microbiome and Antimicrobial Resistance Gene Profiles in Response to Human Fecal Microbiota Transplantation",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2026,
-  "doi": "10.64898/2026.01.27.701854",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.2,
-  "last": "Daniel Leung"
  },
  {
   "key": "pmid:41652581",
@@ -4628,21 +4476,6 @@
   "last": "Jeffrey Joy"
  },
  {
-  "key": "pmid:41356366",
-  "posted": 1765152000,
-  "authors": [
-   "Catherine Hogan"
-  ],
-  "link": "https://doi.org/10.21203/rs.3.rs-5744219/v1",
-  "title": "Stress-driven emergence of heritable non-genetic drug resistance",
-  "journal": "Research square",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-5744219/v1",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 0.3
- },
- {
   "key": "doi.org/10.1503/cmaj.250714",
   "posted": 1765090800,
   "authors": [
@@ -4732,34 +4565,6 @@
   "last": "Marthe Charles"
  },
  {
-  "key": "pmid:41332872",
-  "posted": 1764720000,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2025.11.21.25340591",
-  "title": "Effects of improved water, sanitation, handwashing and nutrition on early childhood IgG immune repertoire development against Shigella and enteroinvasive Escherichia coli (EIEC)",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2025,
-  "doi": "10.1101/2025.11.21.25340591",
-  "source": "pubmed",
-  "oa": true
- },
- {
-  "key": "pmid:41333437",
-  "posted": 1764720000,
-  "authors": [
-   "Michael Hawkes"
-  ],
-  "link": "https://doi.org/10.21203/rs.3.rs-8106913/v1",
-  "title": "Identification of acute kidney injury in African children with severe malaria: a multinational individual participant data meta-analysis",
-  "journal": "Research square",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-8106913/v1",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:41326046",
   "posted": 1764633600,
   "authors": [
@@ -4827,8 +4632,7 @@
   "authors": [
    "Rolando Barrios",
    "Julio Montaner",
-   "Kate Salters",
-   "Richard Lester"
+   "Kate Salters"
   ],
   "link": "https://doi.org/10.2196/68561",
   "title": "Evaluation of a Pilot mHealth Intervention to Engage Primary Care Clients at an Urban Clinic Serving Marginalized Populations: Mixed-Methods Cohort Study",
@@ -4952,21 +4756,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
- },
- {
-  "key": "pmid:41282059",
-  "posted": 1763942400,
-  "authors": [
-   "Yossaf Av-Gay"
-  ],
-  "link": "https://doi.org/10.21203/rs.3.rs-7820265/v1",
-  "title": "Saskemycin, a potent and selective antimycobacterial agent targeting a unique site on the ribosome",
-  "journal": "Research square",
-  "year": 2025,
-  "doi": "10.21203/rs.3.rs-7820265/v1",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 0.3
  },
  {
   "key": "pmid:41276214",
@@ -5433,21 +5222,6 @@
   "last": "Alissa Wright"
  },
  {
-  "key": "pmid:41088348",
-  "posted": 1760486400,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.1186/s41927-025-00571-2",
-  "title": "Text-based messaging to support rheumatoid arthritis care: an analysis of frequency and content of text-messages",
-  "journal": "BMC rheumatology",
-  "year": 2025,
-  "doi": "10.1186/s41927-025-00571-2",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.3
- },
- {
   "key": "pmid:41087048",
   "posted": 1760486400,
   "authors": [
@@ -5606,20 +5380,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.3
- },
- {
-  "key": "pmid:41040718",
-  "posted": 1759449600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2025.09.21.25336286",
-  "title": "Reconstructing pathogen-specific antibody binding epitopes and age-dependent immune signatures from proteomic-scale peptide libraries",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2025,
-  "doi": "10.1101/2025.09.21.25336286",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:41027698",
@@ -6027,21 +5787,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
- },
- {
-  "key": "pmid:40887753",
-  "posted": 1756684800,
-  "authors": [
-   "Julie van Schalkwyk"
-  ],
-  "link": "https://doi.org/10.1111/1471-0528.18351",
-  "title": "Differences in Risk Factors for Severe Preeclampsia and HELLP Syndrome in Singleton Versus Twin Pregnancies: A Population-Based Cohort Study",
-  "journal": "BJOG : an international journal of obstetrics and gynaecology",
-  "year": 2027,
-  "doi": "10.1111/1471-0528.18351",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.8
  },
  {
   "key": "pmid:40882895",
@@ -7024,22 +6769,6 @@
   "impact": 4.6
  },
  {
-  "key": "pmid:40560345",
-  "posted": 1750809600,
-  "authors": [
-   "Tyson Miao"
-  ],
-  "link": "https://doi.org/10.1007/s12630-025-02983-7",
-  "title": "Safety of nonselective nonsteroidal anti-inflammatory drugs in cardiac surgery: a historical cohort study",
-  "journal": "Canadian journal of anaesthesia = Journal canadien d'anesthesie",
-  "year": 2025,
-  "doi": "10.1007/s12630-025-02983-7",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.6,
-  "first": "Tyson Miao"
- },
- {
   "key": "pmid:40539673",
   "posted": 1750377600,
   "authors": [
@@ -7098,22 +6827,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 15.5
- },
- {
-  "key": "pmid:40486500",
-  "posted": 1749427200,
-  "authors": [
-   "David Patrick"
-  ],
-  "link": "https://doi.org/10.3389/falgy.2025.1621332",
-  "title": "Editorial: Preventing childhood asthma-the neglected impact of existing public health interventions",
-  "journal": "Frontiers in allergy",
-  "year": 2025,
-  "doi": "10.3389/falgy.2025.1621332",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.0,
-  "first": "David Patrick"
  },
  {
   "key": "pmid:40472672",
@@ -7185,39 +6898,6 @@
   "impact": 1.7
  },
  {
-  "key": "pmid:40472310",
-  "posted": 1749081600,
-  "authors": [
-   "Conor Broderick"
-  ],
-  "link": "https://doi.org/10.1212/WNL.0000000000213663",
-  "title": "Journal Club: Cancer Risk Among Patients With Multiple Sclerosis: A 10-Year Nationwide Retrospective Cohort Study",
-  "journal": "Neurology",
-  "year": 2025,
-  "doi": "10.1212/WNL.0000000000213663",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.5
- },
- {
-  "key": "pmid:40462973",
-  "posted": 1748995200,
-  "authors": [
-   "Viviane Lima",
-   "Mark Hull",
-   "Chanson Brumme",
-   "Julio Montaner",
-   "Silvia Guillemi"
-  ],
-  "link": "https://doi.org/10.1101/2025.05.16.654538",
-  "title": "Prolonged non-suppressible viremia sustained by a clonally expanded, genomically defective provirus with an immune-evasive HIV protein expression profile",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2025,
-  "doi": "10.1101/2025.05.16.654538",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:40460587",
   "posted": 1748995200,
   "authors": [
@@ -7284,22 +6964,6 @@
   "oa": true,
   "impact": 4.9,
   "last": "Michael Hawkes"
- },
- {
-  "key": "pmid:40454224",
-  "posted": 1748822400,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.1002/ece3.71475",
-  "title": "Deciphering Cryptic Population Structure in Western Sandhill Crane Subspecies (Antigone canadensis) of the Pacific Flyway",
-  "journal": "Ecology and evolution",
-  "year": 2025,
-  "doi": "10.1002/ece3.71475",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.2,
-  "last": "Jeffrey Joy"
  },
  {
   "key": "pmid:40453520",
@@ -8026,20 +7690,6 @@
   "impact": 2.3
  },
  {
-  "key": "pmid:40162250",
-  "posted": 1743379200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2025.03.09.25323598",
-  "title": "Expanding cholera serosurveillance to vaccinated populations",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2025,
-  "doi": "10.1101/2025.03.09.25323598",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:40162793",
   "posted": 1743379200,
   "authors": [
@@ -8149,21 +7799,6 @@
   "oa": true,
   "impact": 2.0,
   "first": "Calvin Lo"
- },
- {
-  "key": "pmid:40123051",
-  "posted": 1742774400,
-  "authors": [
-   "Chelsea Elwood"
-  ],
-  "link": "https://doi.org/10.1002/pds.70129",
-  "title": "Prevalence Trends and Patterns of Perinatal ADHD Stimulant Medication Use in British Columbia, Canada",
-  "journal": "Pharmacoepidemiology and drug safety",
-  "year": 2025,
-  "doi": "10.1002/pds.70129",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.4
  },
  {
   "key": "pmid:40112854",
@@ -8321,37 +7956,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.0
- },
- {
-  "key": "pmid:40061355",
-  "posted": 1741564800,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2025.02.26.25322966",
-  "title": "Longterm kinetics of vibriocidal antibody responses after V. cholerae infection in the Democratic Republic of Congo",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2025,
-  "doi": "10.1101/2025.02.26.25322966",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
- },
- {
-  "key": "pmid:40061248",
-  "posted": 1741564800,
-  "authors": [
-   "Basil Kadoura"
-  ],
-  "link": "https://doi.org/10.1093/pch/pxae082",
-  "title": "Gender-affirming practices for the general paediatrician",
-  "journal": "Paediatrics & child health",
-  "year": 2025,
-  "doi": "10.1093/pch/pxae082",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.4,
-  "first": "Basil Kadoura"
  },
  {
   "key": "pmid:40044190",
@@ -8550,20 +8154,6 @@
   "last": "Marthe Charles"
  },
  {
-  "key": "pmid:39974885",
-  "posted": 1740009600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2025.01.27.635056",
-  "title": "Insights into global antimicrobial resistance dynamics through the sequencing of enteric bacteria from U.S. international travelers",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2025,
-  "doi": "10.1101/2025.01.27.635056",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:39972521",
   "posted": 1740009600,
   "authors": [
@@ -8755,21 +8345,6 @@
   "oa": true,
   "impact": 4.6,
   "last": "Horacio Bach"
- },
- {
-  "key": "pmid:39935733",
-  "posted": 1739318400,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.1017/gmh.2025.3",
-  "title": "Findings from the Tushirikiane-4-MH (supporting each other for mental health) mobile health-supported virtual reality randomized controlled trial among urban refugee youth in Kampala, Uganda",
-  "journal": "Global mental health (Cambridge, England)",
-  "year": 2025,
-  "doi": "10.1017/gmh.2025.3",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.8
  },
  {
   "key": "pmid:39923778",
@@ -9281,20 +8856,6 @@
   "oa": true,
   "impact": 7.0,
   "last": "Peter Phillips"
- },
- {
-  "key": "pmid:39763533",
-  "posted": 1736208000,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2024.12.16.24318937",
-  "title": "Epidemiology of Vibrio Cholerae Infections in the Households of Cholera Patients in the Democratic Republic of the Congo: PICHA7 Prospective Cohort Study",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2024,
-  "doi": "10.1101/2024.12.16.24318937",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:39764437",
@@ -9836,21 +9397,6 @@
   "last": "Daniel Leung"
  },
  {
-  "key": "pmid:39484255",
-  "posted": 1730678400,
-  "authors": [
-   "Julie Bettinger"
-  ],
-  "link": "https://doi.org/10.1101/2024.10.18.24314709",
-  "title": "An Online Application to Explain Community Immunity with Personalized Avatars: A Randomized Controlled Trial",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2024,
-  "doi": "10.1101/2024.10.18.24314709",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.0
- },
- {
   "key": "pmid:39490414",
   "posted": 1730678400,
   "authors": [
@@ -10099,21 +9645,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.9
- },
- {
-  "key": "pmid:39403834",
-  "posted": 1728950400,
-  "authors": [
-   "Patrick Wong"
-  ],
-  "link": "https://doi.org/10.1111/his.15347",
-  "title": "Infiltrative epitheliosis of the breast; a pitfall for pathologists, a case report and a review focusing on the diagnostic approach and interpretative pitfalls",
-  "journal": "Histopathology",
-  "year": 2025,
-  "doi": "10.1111/his.15347",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.3
  },
  {
   "key": "pmid:39396934",
@@ -10753,22 +10284,6 @@
   "last": "Michael Hawkes"
  },
  {
-  "key": "pmid:39131185",
-  "posted": 1723420800,
-  "authors": [
-   "Melanie Murray"
-  ],
-  "link": "https://doi.org/10.1037/cbs0000363",
-  "title": "Exploring Sense of Purpose and Conscientiousness as Correlates to Health and Well-Being With Indigenous and Low Socioeconomic Communities on Coast Salish Territories, Vancouver, Canada",
-  "journal": "Canadian journal of behavioural science. Revue canadienne des sciences du comportement",
-  "year": 2024,
-  "doi": "10.1037/cbs0000363",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.3,
-  "last": "Melanie Murray"
- },
- {
   "key": "pmid:39116997",
   "posted": 1723161600,
   "authors": [
@@ -11209,20 +10724,6 @@
   "impact": 2.4
  },
  {
-  "key": "pmid:38947061",
-  "posted": 1719792000,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.21203/rs.3.rs-4549934/v1",
-  "title": "A simple phylogenetic approach to analyze hypermutated HIV proviruses reveals insights into their dynamics and persistence during antiretroviral therapy",
-  "journal": "Research square",
-  "year": 2024,
-  "doi": "10.21203/rs.3.rs-4549934/v1",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:38941555",
   "posted": 1719532800,
   "authors": [
@@ -11314,22 +10815,6 @@
   "impact": 2.3
  },
  {
-  "key": "pmid:38899368",
-  "posted": 1718841600,
-  "authors": [
-   "Jennifer Tam"
-  ],
-  "link": "https://doi.org/10.1111/medu.15457",
-  "title": "Not in the file: How competency committees work with undocumented contributions",
-  "journal": "Medical education",
-  "year": 2024,
-  "doi": "10.1111/medu.15457",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.1,
-  "last": "Jennifer Tam"
- },
- {
   "key": "pmid:38892433",
   "posted": 1718755200,
   "authors": [
@@ -11343,21 +10828,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.1
- },
- {
-  "key": "pmid:38875111",
-  "posted": 1718323200,
-  "authors": [
-   "David Forrest"
-  ],
-  "link": "https://doi.org/10.1056/NEJMoa2404245",
-  "title": "Stress Ulcer Prophylaxis during Invasive Mechanical Ventilation",
-  "journal": "The New England journal of medicine",
-  "year": 2024,
-  "doi": "10.1056/NEJMoa2404245",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 31.3
  },
  {
   "key": "pmid:38874161",
@@ -11681,21 +11151,6 @@
   "first": "Marthe Charles"
  },
  {
-  "key": "pmid:38764594",
-  "posted": 1716163200,
-  "authors": [
-   "Natalie Prystajecky",
-   "Jeffrey Joy"
-  ],
-  "link": "https://pubmed.ncbi.nlm.nih.gov/38764594/",
-  "title": "The Canadian VirusSeq Data Portal & Duotang: open resources for SARS-CoV-2 viral sequences and genomic epidemiology",
-  "journal": "ArXiv",
-  "year": 2024,
-  "doi": null,
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:38754783",
   "posted": 1715904000,
   "authors": [
@@ -11933,21 +11388,6 @@
   "journal": "Frontiers in medicine",
   "year": 2024,
   "doi": "10.3389/fmed.2024.1380731",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.8
- },
- {
-  "key": "pmid:38668061",
-  "posted": 1714089600,
-  "authors": [
-   "Gale Ladua"
-  ],
-  "link": "https://doi.org/10.3390/curroncol31040158",
-  "title": "Symptom Burden and Time from Symptom Onset to Cancer Diagnosis in Patients with Early-Onset Colorectal Cancer: A Multicenter Retrospective Analysis",
-  "journal": "Current oncology (Toronto, Ont.)",
-  "year": 2024,
-  "doi": "10.3390/curroncol31040158",
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
@@ -12555,21 +11995,6 @@
   "last": "Inna Sekirov"
  },
  {
-  "key": "pmid:38390288",
-  "posted": 1708646400,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.3389/fsoc.2024.1303295",
-  "title": "Alignment and specifics of Brazilian health agencies in relation to the international premises for the implementation of digital health in primary health care: a rhetorical analysis",
-  "journal": "Frontiers in sociology",
-  "year": 2024,
-  "doi": "10.3389/fsoc.2024.1303295",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.0
- },
- {
   "key": "pmid:38389331",
   "posted": 1708646400,
   "authors": [
@@ -12618,22 +12043,6 @@
   "last": "Dave Goldfarb"
  },
  {
-  "key": "pmid:38378221",
-  "posted": 1708473600,
-  "authors": [
-   "Basil Kadoura"
-  ],
-  "link": "https://doi.org/10.1503/cmaj.230001",
-  "title": "Anorexia nervosa in adolescent males",
-  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
-  "year": 2024,
-  "doi": "10.1503/cmaj.230001",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.5,
-  "first": "Basil Kadoura"
- },
- {
   "key": "pmid:38375582",
   "posted": 1708387200,
   "authors": [
@@ -12665,21 +12074,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
- },
- {
-  "key": "pmid:38376004",
-  "posted": 1708387200,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.1002/acr2.11652",
-  "title": "\"How are you?\" Perspectives From Patients and Health Care Providers of Text Messaging to Support Rheumatoid Arthritis Care: A Thematic Analysis",
-  "journal": "ACR open rheumatology",
-  "year": 2024,
-  "doi": "10.1002/acr2.11652",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.4
  },
  {
   "key": "pmid:38359926",
@@ -12843,21 +12237,6 @@
   "impact": 5.1,
   "first": "Claudine Desruisseaux",
   "last": "Marthe Charles"
- },
- {
-  "key": "pmid:38293128",
-  "posted": 1706659200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2024.01.16.575894",
-  "title": "MAIT Cells Modulate Innate Immune Cells and Inhibit Colon Cancer Growth",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2024,
-  "doi": "10.1101/2024.01.16.575894",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
  },
  {
   "key": "pmid:38292817",
@@ -13355,21 +12734,6 @@
   "impact": 5.7
  },
  {
-  "key": "pmid:38169728",
-  "posted": 1704326400,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.3389/fphar.2023.1271618",
-  "title": "Implementation and impact of the global access principles at the University of British Columbia: current successes and future challenges",
-  "journal": "Frontiers in pharmacology",
-  "year": 2023,
-  "doi": "10.3389/fphar.2023.1271618",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.3
- },
- {
   "key": "pmid:38172409",
   "posted": 1704326400,
   "authors": [
@@ -13606,21 +12970,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
- },
- {
-  "key": "pmid:38043843",
-  "posted": 1701648000,
-  "authors": [
-   "Chelsea Elwood"
-  ],
-  "link": "https://doi.org/10.1016/j.fertnstert.2023.11.031",
-  "title": "Complications after opportunistic salpingectomy compared with tubal ligation at cesarean section: a retrospective cohort study",
-  "journal": "Fertility and sterility",
-  "year": 2024,
-  "doi": "10.1016/j.fertnstert.2023.11.031",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
  },
  {
   "key": "pmid:38035132",
@@ -14042,39 +13391,6 @@
   "impact": 1.3
  },
  {
-  "key": "pmid:37873274",
-  "posted": 1698105600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.10.12.23296959",
-  "title": "Assessment of Model Estimated and Directly Observed Weather Data for Etiological Prediction of Diarrhea",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.10.12.23296959",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
- },
- {
-  "key": "pmid:37873490",
-  "posted": 1698105600,
-  "authors": [
-   "Chris Lowe",
-   "Rolando Barrios",
-   "Marc Romney",
-   "Julio Montaner",
-   "Chanson Brumme"
-  ],
-  "link": "https://doi.org/10.1101/2023.10.08.23296718",
-  "title": "Effects of COVID-19 mRNA vaccination on HIV viremia and reservoir size",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.10.08.23296718",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:37874904",
   "posted": 1698105600,
   "authors": [
@@ -14418,20 +13734,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.9
- },
- {
-  "key": "pmid:37808732",
-  "posted": 1696809600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.09.28.23296313",
-  "title": "Drivers of inappropriate use of antimicrobials in South Asia: A systematic review of qualitative literature",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.09.28.23296313",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:37805603",
@@ -14815,20 +14117,6 @@
   "first": "Jocelyn Srigley"
  },
  {
-  "key": "pmid:37645749",
-  "posted": 1693353600,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.21203/rs.3.rs-3259040/v1",
-  "title": "The replication-competent HIV reservoir is a genetically restricted, younger subset of the overall pool of HIV proviruses persisting during therapy, which is highly genetically stable over time",
-  "journal": "Research square",
-  "year": 2023,
-  "doi": "10.21203/rs.3.rs-3259040/v1",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:37644048",
   "posted": 1693353600,
   "authors": [
@@ -14893,21 +14181,6 @@
   "impact": 3.1
  },
  {
-  "key": "pmid:37609267",
-  "posted": 1692748800,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.08.08.23293840",
-  "title": "Integration of population-level data sources into an individual-level clinical prediction model for dengue virus test positivity",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.08.08.23293840",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
- },
- {
   "key": "pmid:37607785",
   "posted": 1692748800,
   "authors": [
@@ -14968,21 +14241,6 @@
   "oa": true,
   "impact": 1.2,
   "first": "Victoria Weaver"
- },
- {
-  "key": "pmid:37577483",
-  "posted": 1691971200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.07.27.23293208",
-  "title": "Clinical Impact of Multiplex Molecular Diagnostic Testing in Children with Acute Gastroenteritis Presenting to An Emergency Department: A Multicenter Prospective Study",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.07.27.23293208",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
  },
  {
   "key": "pmid:37574645",
@@ -16088,7 +15346,6 @@
   "posted": 1684972800,
   "authors": [
    "Kate Salters",
-   "Richard Lester",
    "Rolando Barrios"
   ],
   "link": "https://doi.org/10.1177/10497323231167829",
@@ -16348,21 +15605,6 @@
   "oa": true,
   "impact": 1.9,
   "last": "Kate Salters"
- },
- {
-  "key": "pmid:37090500",
-  "posted": 1682294400,
-  "authors": [
-   "Chanson Brumme",
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.1101/2023.04.12.536611",
-  "title": "HIV reservoirs are dominated by genetically younger and clonally enriched proviruses",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2023,
-  "doi": "10.1101/2023.04.12.536611",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:37076145",
@@ -17136,35 +16378,6 @@
   "oa": true,
   "impact": 3.1,
   "last": "Deb Money"
- },
- {
-  "key": "pmid:36798289",
-  "posted": 1676678400,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.02.06.23285537",
-  "title": "A population-based serological survey of Vibrio cholerae antibody titers in Ouest Department, Haiti in the year prior to the 2022 cholera outbreak",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.02.06.23285537",
-  "source": "pubmed",
-  "oa": true
- },
- {
-  "key": "pmid:36798150",
-  "posted": 1676678400,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2023.02.08.23285625",
-  "title": "Derivation and external validation of a clinical prognostic model identifying children at risk of death following presentation for diarrheal care",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2023,
-  "doi": "10.1101/2023.02.08.23285625",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
  },
  {
   "key": "pmid:36795054",
@@ -18109,21 +17322,6 @@
   "impact": 4.4
  },
  {
-  "key": "pmid:36480274",
-  "posted": 1670544000,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.2196/42342",
-  "title": "Mobile Health-Supported Virtual Reality and Group Problem Management Plus: Protocol for a Cluster Randomized Trial Among Urban Refugee and Displaced Youth in Kampala, Uganda (Tushirikiane4MH, Supporting Each Other for Mental Health)",
-  "journal": "JMIR research protocols",
-  "year": 2022,
-  "doi": "10.2196/42342",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.7
- },
- {
   "key": "pmid:36470208",
   "posted": 1670284800,
   "authors": [
@@ -18182,22 +17380,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.3
- },
- {
-  "key": "pmid:36440462",
-  "posted": 1669680000,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.3389/fdgth.2022.928602",
-  "title": "Mobile phone access and preferences among medical inpatients at an urban Canadian hospital for post-discharge planning: A pre-COVID-19 cross-sectional survey",
-  "journal": "Frontiers in digital health",
-  "year": 2022,
-  "doi": "10.3389/fdgth.2022.928602",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 8.9,
-  "last": "Richard Lester"
  },
  {
   "key": "pmid:36430385",
@@ -19357,22 +18539,6 @@
   "impact": 2.7
  },
  {
-  "key": "pmid:35981329",
-  "posted": 1660867200,
-  "authors": [
-   "Jollee Fung"
-  ],
-  "link": "https://doi.org/10.1097/PEC.0000000000002826",
-  "title": "A 2-Phase Survey to Assess a Facility's Readiness for Pediatric Essential Emergency and Critical Care in Resource-Limited Settings: A Literature Review and Survey Development",
-  "journal": "Pediatric emergency care",
-  "year": 2022,
-  "doi": "10.1097/PEC.0000000000002826",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.4,
-  "first": "Jollee Fung"
- },
- {
   "key": "pmid:35970286",
   "posted": 1660608000,
   "authors": [
@@ -19879,20 +19045,6 @@
   "impact": 6.2
  },
  {
-  "key": "pmid:35860221",
-  "posted": 1658448000,
-  "authors": [
-   "Agatha Jassem"
-  ],
-  "link": "https://doi.org/10.1101/2022.01.28.477987",
-  "title": "Mapping SARS-CoV-2 antigenic relationships and serological responses",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2023,
-  "doi": "10.1101/2022.01.28.477987",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:35863836",
   "posted": 1658448000,
   "authors": [
@@ -20236,21 +19388,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.6
- },
- {
-  "key": "pmid:35694189",
-  "posted": 1655164800,
-  "authors": [
-   "Gale Ladua"
-  ],
-  "link": "https://doi.org/10.1177/17588359221097940",
-  "title": "Characterizing the KRAS G12C mutation in metastatic colorectal cancer: a population-based cohort and assessment of expression differences in The Cancer Genome Atlas",
-  "journal": "Therapeutic advances in medical oncology",
-  "year": 2022,
-  "doi": "10.1177/17588359221097940",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.9
  },
  {
   "key": "pmid:35689507",
@@ -20696,21 +19833,6 @@
   "impact": 3.7
  },
  {
-  "key": "pmid:35483046",
-  "posted": 1651190400,
-  "authors": [
-   "Allison Mah"
-  ],
-  "link": "https://doi.org/10.1503/cjs.021321",
-  "title": "2021 Canadian Surgery Forum: Virtual, online Sept. 21-24, 2021",
-  "journal": "Canadian journal of surgery. Journal canadien de chirurgie",
-  "year": 2021,
-  "doi": "10.1503/cjs.021321",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.2
- },
- {
   "key": "pmid:35477737",
   "posted": 1651190400,
   "authors": [
@@ -21082,29 +20204,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
- },
- {
-  "key": "pmid:35350205",
-  "posted": 1648684800,
-  "authors": [
-   "Junine Toy",
-   "Victor Leung",
-   "Natalie Prystajecky",
-   "Chris Lowe",
-   "Marc Romney",
-   "Rolando Barrios",
-   "Silvia Guillemi",
-   "Chanson Brumme",
-   "Julio Montaner",
-   "Mark Hull"
-  ],
-  "link": "https://doi.org/10.1101/2022.03.22.22272793",
-  "title": "People with HIV receiving suppressive antiretroviral therapy show typical antibody durability after dual COVID-19 vaccination, and strong third dose responses",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2022,
-  "doi": "10.1101/2022.03.22.22272793",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:35347305",
@@ -21579,21 +20678,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.6
- },
- {
-  "key": "pmid:35165130",
-  "posted": 1644969600,
-  "authors": [
-   "Stephan Saad"
-  ],
-  "link": "https://doi.org/10.1503/cmaj.202400",
-  "title": "A systematic review of evidence-based practices for clinical education and health care delivery in the clinical teaching unit",
-  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
-  "year": 2022,
-  "doi": "10.1503/cmaj.202400",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.5
  },
  {
   "key": "pmid:35144848",
@@ -22151,25 +21235,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
- },
- {
-  "key": "pmid:35018381",
-  "posted": 1642032000,
-  "authors": [
-   "Victor Leung",
-   "Chanson Brumme",
-   "Julio Montaner",
-   "Natalie Prystajecky",
-   "Chris Lowe",
-   "Marc Romney"
-  ],
-  "link": "https://doi.org/10.1101/2022.01.06.22268745",
-  "title": "Older Adults Mount Less Durable Humoral Responses to a Two-dose COVID-19 mRNA Vaccine Regimen, but Strong Initial Responses to a Third Dose",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2022,
-  "doi": "10.1101/2022.01.06.22268745",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:35018142",
@@ -23398,27 +22463,6 @@
   "impact": 1.9
  },
  {
-  "key": "pmid:34671779",
-  "posted": 1634860800,
-  "authors": [
-   "Junine Toy",
-   "Victor Leung",
-   "Marc Romney",
-   "Rolando Barrios",
-   "Silvia Guillemi",
-   "Chanson Brumme",
-   "Julio Montaner",
-   "Mark Hull"
-  ],
-  "link": "https://doi.org/10.1101/2021.10.03.21264320",
-  "title": "Humoral immune responses to COVID-19 vaccination in people living with HIV receiving suppressive antiretroviral therapy",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2021,
-  "doi": "10.1101/2021.10.03.21264320",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:34672403",
   "posted": 1634860800,
   "authors": [
@@ -23594,20 +22638,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.8
- },
- {
-  "key": "pmid:34611660",
-  "posted": 1633564800,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.21203/rs.3.rs-927070/v1",
-  "title": "Global landscape of SARS-CoV-2 genomic surveillance, public availability extent of genomic data, and epidemic shaped by variants",
-  "journal": "Research square",
-  "year": 2021,
-  "doi": "10.21203/rs.3.rs-927070/v1",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:34609485",
@@ -23952,21 +22982,6 @@
   "doi": "10.1038/s41591-021-01488-2",
   "oa": true,
   "impact": 31.8
- },
- {
-  "key": "pmid:34494029",
-  "posted": 1631145600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2021.08.26.21262699",
-  "title": "Prediction of vaccine efficacy of the Delta variant",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2021,
-  "doi": "10.1101/2021.08.26.21262699",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.0
  },
  {
   "key": "pmid:34489909",
@@ -24464,21 +23479,6 @@
   "impact": 0.4
  },
  {
-  "key": "pmid:34301727",
-  "posted": 1627171200,
-  "authors": [
-   "Gale Ladua"
-  ],
-  "link": "https://doi.org/10.1158/1055-9965.EPI-21-0507",
-  "title": "Hereditary and Inflammatory Bowel Disease-Related Early Onset Colorectal Cancer Have Unique Characteristics and Clinical Course Compared with Sporadic Disease",
-  "journal": "Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology",
-  "year": 2021,
-  "doi": "10.1158/1055-9965.EPI-21-0507",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 0.8
- },
- {
   "key": "pmid:34295859",
   "posted": 1627084800,
   "authors": [
@@ -24676,21 +23676,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 8.6
- },
- {
-  "key": "pmid:34226561",
-  "posted": 1625616000,
-  "authors": [
-   "Charlotte Rosen"
-  ],
-  "link": "https://doi.org/10.1038/s41467-021-24390-4",
-  "title": "Purkinje cell axonal swellings enhance action potential fidelity and cerebellar function",
-  "journal": "Nature communications",
-  "year": 2021,
-  "doi": "10.1038/s41467-021-24390-4",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 20.7
  },
  {
   "key": "pmid:34220354",
@@ -25060,22 +24045,6 @@
   "impact": 4.0
  },
  {
-  "key": "pmid:34074634",
-  "posted": 1622678400,
-  "authors": [
-   "Jollee Fung"
-  ],
-  "link": "https://doi.org/10.9778/cmajo.20200263",
-  "title": "Hospital outcomes of children admitted to intensive care in British Columbia via interfacility transfer versus direct admission from 2015 to 2017: a descriptive analysis",
-  "journal": "CMAJ open",
-  "year": 2021,
-  "doi": "10.9778/cmajo.20200263",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.9,
-  "first": "Jollee Fung"
- },
- {
   "key": "pmid:34062285",
   "posted": 1622592000,
   "authors": [
@@ -25399,20 +24368,6 @@
   "oa": true,
   "impact": 6.6,
   "last": "Jeffrey Joy"
- },
- {
-  "key": "pmid:33972950",
-  "posted": 1620777600,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2021.05.03.21256506",
-  "title": "Comprehensive mapping of neutralizing antibodies against SARS-CoV-2 variants induced by natural infection or vaccination",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2021,
-  "doi": "10.1101/2021.05.03.21256506",
-  "source": "pubmed",
-  "oa": true
  },
  {
   "key": "pmid:33966631",
@@ -25956,24 +24911,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.3
- },
- {
-  "key": "pmid:33791737",
-  "posted": 1617321600,
-  "authors": [
-   "Chanson Brumme",
-   "Victor Leung",
-   "Julio Montaner",
-   "Marc Romney"
-  ],
-  "link": "https://doi.org/10.1101/2021.03.17.21253773",
-  "title": "Weak humoral immune reactivity among residents of long-term care facilities following one dose of the BNT162b2 mRNA COVID-19 vaccine",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2021,
-  "doi": "10.1101/2021.03.17.21253773",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.0
  },
  {
   "key": "pmid:33780007",
@@ -27154,21 +26091,6 @@
   "last": "Elizabeth Parfitt"
  },
  {
-  "key": "pmid:33349756",
-  "posted": 1608681600,
-  "authors": [
-   "Samuel Harder"
-  ],
-  "link": "https://doi.org/10.36834/cmej.67817",
-  "title": "Why you should Mini-Med School: Mini-Med School as an intervention to increase health literacy",
-  "journal": "Canadian medical education journal",
-  "year": 2020,
-  "doi": "10.36834/cmej.67817",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6
- },
- {
   "key": "pmid:33345203",
   "posted": 1608595200,
   "authors": [
@@ -27355,22 +26277,6 @@
   "impact": 3.7
  },
  {
-  "key": "pmid:33282867",
-  "posted": 1607385600,
-  "authors": [
-   "Theodore Steiner"
-  ],
-  "link": "https://doi.org/10.3389/fcell.2020.583919",
-  "title": "Regenerative Intestinal Stem Cells Induced by Acute and Chronic Injury: The Saving Grace of the Epithelium?",
-  "journal": "Frontiers in cell and developmental biology",
-  "year": 2020,
-  "doi": "10.3389/fcell.2020.583919",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.8,
-  "last": "Theodore Steiner"
- },
- {
   "key": "pmid:33272875",
   "posted": 1607126400,
   "authors": [
@@ -27478,22 +26384,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 4.0
- },
- {
-  "key": "pmid:33246713",
-  "posted": 1606608000,
-  "authors": [
-   "Linda Hoang"
-  ],
-  "link": "https://doi.org/10.1053/j.semdp.2020.09.004",
-  "title": "A review of prognostic factors in squamous cell carcinoma of the vulva: Evidence from the last decade",
-  "journal": "Seminars in diagnostic pathology",
-  "year": 2021,
-  "doi": "10.1053/j.semdp.2020.09.004",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.3,
-  "last": "Linda Hoang"
  },
  {
   "key": "pmid:33239227",
@@ -27662,20 +26552,6 @@
   "last": "Ashley Roberts"
  },
  {
-  "key": "pmid:33173878",
-  "posted": 1605139200,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2020.10.30.20223545",
-  "title": "SARS-CoV-2 Innate Effector Associations and Viral Load in Early Nasopharyngeal Infection",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2020,
-  "doi": "10.1101/2020.10.30.20223545",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:33164745",
   "posted": 1604966400,
   "authors": [
@@ -27709,21 +26585,6 @@
   "last": "Marthe Charles"
  },
  {
-  "key": "pmid:33134854",
-  "posted": 1604448000,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.12688/gatesopenres.13081.2",
-  "title": "Interventions to improve birth outcomes of pregnant women living in low- and middle-income countries: a systematic review and network meta-analysis",
-  "journal": "Gates open research",
-  "year": 2019,
-  "doi": "10.12688/gatesopenres.13081.2",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.1
- },
- {
   "key": "pmid:33141806",
   "posted": 1604448000,
   "authors": [
@@ -27753,21 +26614,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.9
- },
- {
-  "key": "pmid:32259047",
-  "posted": 1604361600,
-  "authors": [
-   "Richard Lester"
-  ],
-  "link": "https://doi.org/10.12688/gatesopenres.13083.2",
-  "title": "Interventions to improve linear growth during complementary feeding period for children aged 6-24 months living in low- and middle-income countries: a systematic review and network meta-analysis",
-  "journal": "Gates open research",
-  "year": 2019,
-  "doi": "10.12688/gatesopenres.13083.2",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.1
  },
  {
   "key": "pmid:33124994",
@@ -27949,22 +26795,6 @@
   "impact": 3.2
  },
  {
-  "key": "pmid:33025382",
-  "posted": 1602115200,
-  "authors": [
-   "Jennifer Tam"
-  ],
-  "link": "https://doi.org/10.1007/s40037-020-00624-x",
-  "title": "The role of previously undocumented data in the assessment of medical trainees in clinical competency committees",
-  "journal": "Perspectives on medical education",
-  "year": 2020,
-  "doi": "10.1007/s40037-020-00624-x",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.2,
-  "first": "Jennifer Tam"
- },
- {
   "key": "pmid:33022315",
   "posted": 1602028800,
   "authors": [
@@ -28125,20 +26955,6 @@
   "impact": 9.5
  },
  {
-  "key": "pmid:32935122",
-  "posted": 1600300800,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2020.09.11.20192773",
-  "title": "Serological evidence of human infection with SARS-CoV-2: a systematic review and meta-analysis",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2020,
-  "doi": "10.1101/2020.09.11.20192773",
-  "source": "pubmed",
-  "oa": true
- },
- {
   "key": "pmid:32936919",
   "posted": 1600300800,
   "authors": [
@@ -28212,21 +27028,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.9
- },
- {
-  "key": "pmid:32908977",
-  "posted": 1599782400,
-  "authors": [
-   "Natalie Prystajecky"
-  ],
-  "link": "https://doi.org/10.1101/2020.09.04.283077",
-  "title": "Improvements to the ARTIC multiplex PCR method for SARS-CoV-2 genome sequencing using nanopore",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2020,
-  "doi": "10.1101/2020.09.04.283077",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.2
  },
  {
   "key": "pmid:32908184",
@@ -28645,21 +27446,6 @@
   "oa": false,
   "impact": 7.0,
   "last": "Manish Sadarangani"
- },
- {
-  "key": "pmid:32676615",
-  "posted": 1595030400,
-  "authors": [
-   "Daniel Leung"
-  ],
-  "link": "https://doi.org/10.1101/2020.07.07.20148510",
-  "title": "Modeling reductions in SARS-CoV-2 transmission and hospital burden achieved by prioritizing testing using a clinical prediction rule",
-  "journal": "medRxiv : the preprint server for health sciences",
-  "year": 2020,
-  "doi": "10.1101/2020.07.07.20148510",
-  "source": "pubmed",
-  "oa": true,
-  "last": "Daniel Leung"
  },
  {
   "key": "pmid:32675565",
@@ -29081,21 +27867,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.0
- },
- {
-  "key": "pmid:32511416",
-  "posted": 1591660800,
-  "authors": [
-   "Jeffrey Joy"
-  ],
-  "link": "https://doi.org/10.1101/2020.05.21.109322",
-  "title": "The emergence of SARS-CoV-2 in Europe and the US",
-  "journal": "bioRxiv : the preprint server for biology",
-  "year": 2020,
-  "doi": "10.1101/2020.05.21.109322",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.2
  },
  {
   "key": "pmid:32504737",
@@ -29866,21 +28637,6 @@
   "last": "Chris Lowe"
  },
  {
-  "key": "pmid:32250183",
-  "posted": 1586217600,
-  "authors": [
-   "David Patrick"
-  ],
-  "link": "https://doi.org/10.1177/1352458520908163",
-  "title": "Fatigue, sleep disorders, anaemia and pain in the multiple sclerosis prodrome",
-  "journal": "Multiple sclerosis (Houndmills, Basingstoke, England)",
-  "year": 2021,
-  "doi": "10.1177/1352458520908163",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.7
- },
- {
   "key": "pmid:32242366",
   "posted": 1585958400,
   "authors": [
@@ -30256,21 +29012,6 @@
   "last": "Yossaf Av-Gay"
  },
  {
-  "key": "pmid:32111616",
-  "posted": 1583020800,
-  "authors": [
-   "Stephan Saad"
-  ],
-  "link": "https://doi.org/10.1136/bmjopen-2019-034370",
-  "title": "Clinical teaching unit design: a realist systematic review protocol of evidence-based practices for clinical education and health service delivery",
-  "journal": "BMJ open",
-  "year": 2020,
-  "doi": "10.1136/bmjopen-2019-034370",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 3.7
- },
- {
   "key": "pmid:32098644",
   "posted": 1582761600,
   "authors": [
@@ -30330,37 +29071,6 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.1
- },
- {
-  "key": "pmid:32089369",
-  "posted": 1582588800,
-  "authors": [
-   "Valéry Lavergne"
-  ],
-  "link": "https://doi.org/10.1016/j.ajem.2020.02.033",
-  "title": "Hemodialysis removal of caffeine",
-  "journal": "The American journal of emergency medicine",
-  "year": 2020,
-  "doi": "10.1016/j.ajem.2020.02.033",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 2.5
- },
- {
-  "key": "pmid:32083450",
-  "posted": 1582416000,
-  "authors": [
-   "Charlotte Rosen"
-  ],
-  "link": "https://doi.org/10.1515/jpm-2019-0344",
-  "title": "Pregnancy outcomes among women with peptic ulcer disease",
-  "journal": "Journal of perinatal medicine",
-  "year": 2020,
-  "doi": "10.1515/jpm-2019-0344",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 1.7,
-  "first": "Charlotte Rosen"
  },
  {
   "key": "pmid:32070161",
@@ -30847,22 +29557,6 @@
   "impact": 3.8
  },
  {
-  "key": "pmid:31796949",
-  "posted": 1575504000,
-  "authors": [
-   "Theodore Steiner"
-  ],
-  "link": "https://doi.org/10.1093/ecco-jcc/jjz194",
-  "title": "Enteroids Derived From Inflammatory Bowel Disease Patients Display Dysregulated Endoplasmic Reticulum Stress Pathways, Leading to Differential Inflammatory Responses and Dendritic Cell Maturation",
-  "journal": "Journal of Crohn's & colitis",
-  "year": 2020,
-  "doi": "10.1093/ecco-jcc/jjz194",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.5,
-  "last": "Theodore Steiner"
- },
- {
   "key": "pmid:31794519",
   "posted": 1575417600,
   "authors": [
@@ -31253,22 +29947,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.0
- },
- {
-  "key": "pmid:31242793",
-  "posted": 1561680000,
-  "authors": [
-   "Charlotte Rosen"
-  ],
-  "link": "https://doi.org/10.1080/14767058.2019.1637410",
-  "title": "Management and outcomes of peptic ulcer disease in pregnancy",
-  "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
-  "year": 2021,
-  "doi": "10.1080/14767058.2019.1637410",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.1,
-  "first": "Charlotte Rosen"
  },
  {
   "key": "pmid:31122930",
