@@ -59,7 +59,7 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
   <div class="pickers">
     <select id="sort" aria-label="Sort by">
       <option value="author">Sort by author</option>
-      <option value="date">Sort by date of publication</option>
+      <option value="date" selected>Sort by date of publication</option>
       <option value="journal">Sort by journal name</option>
       <option value="journalcount">Sort by papers per journal</option>
       <option value="collab">Sort by collaborations</option>
@@ -83,13 +83,11 @@ const KEEP_OLDER = ["David Harris"];  // shows his earlier papers too (David, De
 const expanded = new Set();
 let dateShown = PAGE;
 const $ = id => document.getElementById(id);
-let savedDir = null;
-try {
-  const s = localStorage.getItem("sort");
-  savedDir = localStorage.getItem("dir");
-  if (s === "count") savedDir = savedDir === "asc" ? "least" : "most";
-  if (s && [...$("sort").options].some(o => o.value === s)) $("sort").value = s;
-} catch (e) {}
+// Everyone starts at date of publication, newest first; sort choices are not remembered
+// between visits, and any choice saved by the old version is cleared (David, Dec 6, 2026)
+const savedDir = "desc";
+$("sort").value = "date";
+try { localStorage.removeItem("sort"); localStorage.removeItem("dir"); } catch (e) {}
 
 const DIRS = {
   author: [["asc", "A to Z"], ["desc", "Z to A"], ["most", "Most to least papers"], ["least", "Least to most papers"],
@@ -191,7 +189,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "66ab173bcc";
+const BUILD = "e55f66534d";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
@@ -218,11 +216,9 @@ fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
 $("q").addEventListener("input", () => { dateShown = PAGE; render(); });
 $("sort").addEventListener("change", () => {
   fillDirs();
-  try { localStorage.setItem("sort", $("sort").value); localStorage.setItem("dir", $("dir").value); } catch (e) {}
   dateShown = PAGE; render();
 });
 $("dir").addEventListener("change", () => {
-  try { localStorage.setItem("dir", $("dir").value); } catch (e) {}
   dateShown = PAGE; render();
 });
 $("list").addEventListener("click", e => {
