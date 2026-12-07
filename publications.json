@@ -42,22 +42,6 @@
   "impact": 5.8
  },
  {
-  "key": "pmid:43133956",
-  "posted": 1796342400,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1080/17435889.2026.2768987",
-  "title": "Nanomedicine in melanoma treatment: from nanoplatform design to clinical translation",
-  "journal": "Nanomedicine (London, England)",
-  "year": 2026,
-  "doi": "10.1080/17435889.2026.2768987",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 4.6,
-  "last": "Horacio Bach"
- },
- {
   "key": "pmid:43135153",
   "posted": 1796342400,
   "authors": [
@@ -1074,22 +1058,6 @@
   "impact": 5.1
  },
  {
-  "key": "pmid:42802703",
-  "posted": 1790553600,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1080/17435889.2026.2738705",
-  "title": "Sensitizing nanomedicine for platinum-resistant ovarian cancer",
-  "journal": "Nanomedicine (London, England)",
-  "year": 2026,
-  "doi": "10.1080/17435889.2026.2738705",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6,
-  "last": "Horacio Bach"
- },
- {
   "key": "pmid:42788376",
   "posted": 1790294400,
   "authors": [
@@ -2095,22 +2063,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
- },
- {
-  "key": "pmid:42307620",
-  "posted": 1781654400,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1080/17435889.2026.2689414",
-  "title": "Advancements in single-chain antibody functionalized nanoparticles for the treatment of advanced solid tumors",
-  "journal": "Nanomedicine (London, England)",
-  "year": 2026,
-  "doi": "10.1080/17435889.2026.2689414",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6,
-  "last": "Horacio Bach"
  },
  {
   "key": "pmid:42291841",
@@ -9542,22 +9494,6 @@
   "last": "Michael Chapman"
  },
  {
-  "key": "pmid:39670826",
-  "posted": 1734048000,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1080/17435889.2024.2439778",
-  "title": "Advancements in nanotechnology for diagnostics: a literature review, part II: advanced techniques in nuclear and optical imaging",
-  "journal": "Nanomedicine (London, England)",
-  "year": 2025,
-  "doi": "10.1080/17435889.2024.2439778",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6,
-  "last": "Horacio Bach"
- },
- {
   "key": "pmid:39659558",
   "posted": 1733875200,
   "authors": [
@@ -9573,22 +9509,6 @@
   "oa": true,
   "impact": 7.6,
   "last": "Julie Bettinger"
- },
- {
-  "key": "pmid:39661327",
-  "posted": 1733875200,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1080/17435889.2024.2439776",
-  "title": "Nanomedicine and clinical diagnostics part I: applications in conventional imaging (MRI, X-ray/CT, and ultrasound)",
-  "journal": "Nanomedicine (London, England)",
-  "year": 2025,
-  "doi": "10.1080/17435889.2024.2439776",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 4.6,
-  "last": "Horacio Bach"
  },
  {
   "key": "pmid:39640906",
@@ -11099,21 +11019,6 @@
   "oa": true,
   "impact": 1.6,
   "last": "Michael Hawkes"
- },
- {
-  "key": "pmid:39002651",
-  "posted": 1720915200,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.1016/j.chemosphere.2024.142826",
-  "title": "Inflammatory response of nanoparticles: Mechanisms, consequences, and strategies for mitigation",
-  "journal": "Chemosphere",
-  "year": 2024,
-  "doi": "10.1016/j.chemosphere.2024.142826",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 7.9
  },
  {
   "key": "pmid:38992308",
@@ -12983,22 +12888,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.9
- },
- {
-  "key": "pmid:38284393",
-  "posted": 1706486400,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.2217/nnm-2023-0267",
-  "title": "Nanomedicine-mediated drug delivery for potential treatment of inflammatory bowel disease: a narrative review",
-  "journal": "Nanomedicine (London, England)",
-  "year": 2024,
-  "doi": "10.2217/nnm-2023-0267",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 4.6,
-  "last": "Horacio Bach"
  },
  {
   "key": "pmid:38267930",
@@ -16362,22 +16251,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.6
- },
- {
-  "key": "pmid:37175653",
-  "posted": 1683936000,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.3390/ijms24097946",
-  "title": "The Tumor Immune Microenvironment in Clear Cell Renal Cell Carcinoma",
-  "journal": "International journal of molecular sciences",
-  "year": 2023,
-  "doi": "10.3390/ijms24097946",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.1,
-  "last": "Horacio Bach"
  },
  {
   "key": "pmid:37166680",
@@ -21708,21 +21581,6 @@
   "impact": 5.6
  },
  {
-  "key": "pmid:35163138",
-  "posted": 1644969600,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.3390/ijms23031215",
-  "title": "Metabolomic Fingerprinting for the Detection of Early-Stage Lung Cancer: From the Genome to the Metabolome",
-  "journal": "International journal of molecular sciences",
-  "year": 2022,
-  "doi": "10.3390/ijms23031215",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.1
- },
- {
   "key": "pmid:35165130",
   "posted": 1644969600,
   "authors": [
@@ -24218,22 +24076,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.8,
-  "last": "Horacio Bach"
- },
- {
-  "key": "pmid:34445366",
-  "posted": 1630108800,
-  "authors": [
-   "Horacio Bach"
-  ],
-  "link": "https://doi.org/10.3390/ijms22168661",
-  "title": "Current and Future Development in Lung Cancer Diagnosis",
-  "journal": "International journal of molecular sciences",
-  "year": 2021,
-  "doi": "10.3390/ijms22168661",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 7.1,
   "last": "Horacio Bach"
  },
  {
