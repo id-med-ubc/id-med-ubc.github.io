@@ -189,6 +189,17 @@ function render() {
   }
   $("list").innerHTML = html || `<p class="empty">No matching papers.</p>`;
 }
+// Home-screen web apps keep an old cached copy of this page; compare against the live
+// page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
+const BUILD = "daea69ff7d";
+function checkBuild() {
+  fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
+    const m = t.match(/const BUILD = "([^"]*)";/);
+    if (m && m[1] && m[1] !== BUILD) location.replace("./?v=" + m[1]);
+  }).catch(() => {});
+}
+checkBuild();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkBuild(); });
 fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   // Show the year a paper came out online: journals often date the print issue a year
   // ahead (a Dec 2026 paper in a "2027" issue), which split the year headings (Dec 6, 2026)
