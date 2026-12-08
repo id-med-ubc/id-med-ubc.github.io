@@ -1,5 +1,19 @@
 [
  {
+  "key": "sciencedirect.com/science/article/pii/s0264410x26012405",
+  "posted": 1796757475,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://www.sciencedirect.com/science/article/pii/S0264410X26012405",
+  "title": "Misclassification bias in severity undermines estimates of COVID-19 vaccine effectiveness: Evidence from a national study",
+  "journal": "Vaccine",
+  "year": 2027,
+  "doi": "10.1016/j.vaccine.2026.129431",
+  "oa": true,
+  "impact": 4.0
+ },
+ {
   "key": "academic.oup.com/ofid/article-abstract/13/supplement_3/ofag633.1497/9177520",
   "posted": 1796658071,
   "authors": [
@@ -19816,6 +19830,21 @@
   "impact": 6.6
  },
  {
+  "key": "pmid:35483046",
+  "posted": 1651190400,
+  "authors": [
+   "Allison Mah"
+  ],
+  "link": "https://doi.org/10.1503/cjs.021321",
+  "title": "2021 Canadian Surgery Forum: Virtual, online Sept. 21-24, 2021",
+  "journal": "Canadian journal of surgery. Journal canadien de chirurgie",
+  "year": 2021,
+  "doi": "10.1503/cjs.021321",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.2
+ },
+ {
   "key": "pmid:35476258",
   "posted": 1651104000,
   "authors": [
@@ -29901,20 +29930,5 @@
   "oa": true,
   "impact": 3.1,
   "first": "David Harris"
- },
- {
-  "key": "pmid:35483046",
-  "posted": 1651190400,
-  "authors": [
-   "Allison Mah"
-  ],
-  "link": "https://doi.org/10.1503/cjs.021321",
-  "title": "2021 Canadian Surgery Forum: Virtual, online Sept. 21-24, 2021",
-  "journal": "Canadian journal of surgery. Journal canadien de chirurgie",
-  "year": 2021,
-  "doi": "10.1503/cjs.021321",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 2.2
  }
 ]
