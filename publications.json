@@ -29901,5 +29901,20 @@
   "oa": true,
   "impact": 3.1,
   "first": "David Harris"
+ },
+ {
+  "key": "pmid:35483046",
+  "posted": 1651190400,
+  "authors": [
+   "Allison Mah"
+  ],
+  "link": "https://doi.org/10.1503/cjs.021321",
+  "title": "2021 Canadian Surgery Forum: Virtual, online Sept. 21-24, 2021",
+  "journal": "Canadian journal of surgery. Journal canadien de chirurgie",
+  "year": 2021,
+  "doi": "10.1503/cjs.021321",
+  "source": "pubmed",
+  "oa": true,
+  "impact": 2.2
  }
 ]
