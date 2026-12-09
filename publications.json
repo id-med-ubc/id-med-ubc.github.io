@@ -90,6 +90,19 @@
   "impact": 6.6
  },
  {
+  "key": "pmid:43154925",
+  "posted": 1796774400,
+  "authors": [
+   "Emma Finlayson-Trick"
+  ],
+  "link": "https://doi.org/10.1016/j.idc.2026.10.008",
+  "title": "Bacterial Infections Associated with Biologic Therapies",
+  "journal": "Infectious disease clinics of North America",
+  "year": 2026,
+  "doi": "10.1016/j.idc.2026.10.008",
+  "source": "pubmed"
+ },
+ {
   "key": "academic.oup.com/ofid/article-abstract/13/supplement_3/ofag633.1969/9178645",
   "posted": 1796759354,
   "authors": [
@@ -329,7 +342,8 @@
   "posted": 1796083200,
   "authors": [
    "Elizabeth King",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.2196/98305",
   "title": "Combining Community Engagement and AI-Assisted Translation for Health Research Materials: Tutorial From a Community-Engaged HIV Study",
@@ -437,7 +451,8 @@
    "Jeffrey Wong",
    "Chelsea Elwood",
    "Manish Sadarangani",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://www.sciencedirect.com/science/article/pii/S0264410X26011746",
   "title": "Differences in patient attitudes on respiratory syncytial virus immunization among Canadian jurisdictions with and without publicly funded universal nirsevimab programs",
@@ -712,7 +727,8 @@
    "Sara Belga",
    "Lisa Li",
    "Victoria Weaver",
-   "Shaqil Peermohamed"
+   "Shaqil Peermohamed",
+   "Othman Alhekail"
   ],
   "link": "https://doi.org/10.3138/jammi-2026-0011",
   "title": "Successful voriconazole therapy after itraconazole hypersensitivity in cutaneous blastomycosis",
@@ -783,7 +799,8 @@
    "Shaqil Peermohamed",
    "Claudine Desruisseaux",
    "Marthe Charles",
-   "Suefay Liu"
+   "Suefay Liu",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1128/asmcr.00116-26",
   "title": "Verruconis gallopava pulmonary infection in a patient with Cushing's syndrome",
@@ -1050,7 +1067,8 @@
    "Victor Leung",
    "Marc Romney",
    "Chris Lowe",
-   "Patrick Tang"
+   "Patrick Tang",
+   "Emma Finlayson-Trick"
   ],
   "link": "https://doi.org/10.1093/ofid/ofag654",
   "title": "Hypervirulent Klebsiella pneumoniae Infections in Vancouver, Canada: A Clinical, Microbiological, and Genetic Retrospective Investigation",
@@ -1376,7 +1394,8 @@
   "authors": [
    "Chelsea Elwood",
    "Manish Sadarangani",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.cct.2026.108475",
   "title": "Rationale and design of a clinical trial of a reduced dosing schedule for the nonavalent human papillomavirus vaccine in women living with HIV: The NOVA-HIV study",
@@ -1486,7 +1505,8 @@
   "posted": 1788912000,
   "authors": [
    "Chelsea Elwood",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.jogc.2026.103490",
   "title": "Updates in the SOGC Statement on RSV Immunization to Prevent Infant RSV Infection",
@@ -1729,7 +1749,8 @@
   "authors": [
    "Jen Grant",
    "Victor Leung",
-   "William Connors"
+   "William Connors",
+   "Yi Zhen Jia"
   ],
   "link": "https://doi.org/10.1093/jtm/taag074",
   "title": "Cluster of genomically linked Mycobacterium abscessus infections following hair transplantation in Turkey",
@@ -1747,7 +1768,9 @@
   "authors": [
    "Calvin Lo",
    "Hasan Hamze",
-   "Muhammad Morshed"
+   "Muhammad Morshed",
+   "Cole Schonhofer",
+   "Alan Gou"
   ],
   "link": "https://doi.org/10.46747/cfp.720708451",
   "title": "Update on Lyme disease diagnostic approaches and protocols in Canada: Overview of existing testing strategies and limitations",
@@ -2669,7 +2692,8 @@
   "authors": [
    "Chelsea Elwood",
    "Laura Sauvé",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1097/QAI.0000000000003898",
   "title": "Developing a Preterm Birth Prediction Model in Pregnant People With HIV Using a Population-Based Cohort",
@@ -2686,7 +2710,8 @@
   "posted": 1778112000,
   "authors": [
    "Jollee Fung",
-   "Natasha Press"
+   "Natasha Press",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1099/acmi.0.001160.v3",
   "title": "Reactive infectious mucocutaneous eruption secondary to Chlamydia pneumoniae infection in a 19-year-old: a case report",
@@ -2989,7 +3014,9 @@
    "Dave Goldfarb",
    "Jocelyn Srigley",
    "Jonathan Gubbay",
-   "Miguel Imperial"
+   "Miguel Imperial",
+   "Genevieve Amaral",
+   "Abdulrahman Almodahka"
   ],
   "link": "https://doi.org/10.1128/spectrum.03703-25",
   "title": "Performance of the Xpert Xpress Strep A for detection of Streptococcus pyogenes from pediatric pleural fluids",
@@ -3007,7 +3034,8 @@
    "Calvin Lo",
    "Hasan Hamze",
    "Jen Grant",
-   "Victor Yuen"
+   "Victor Yuen",
+   "Genevieve Amaral"
   ],
   "link": "https://doi.org/10.1099/acmi.0.001122.v3",
   "title": "Antimicrobial susceptibility and distribution trends among inducible AmpC-producing Enterobacterales at a regional health authority in British Columbia: a 5-year retrospective review",
@@ -3115,7 +3143,8 @@
   "key": "pmid:41950243",
   "posted": 1775606400,
   "authors": [
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1371/journal.pone.0346489",
   "title": "Concordance between self-report and six commonly used clinical estimates or serological measures: Insights from a Canadian healthy aging study",
@@ -3463,7 +3492,8 @@
   "posted": 1773619200,
   "authors": [
    "Jeffrey Wong",
-   "Chelsea Elwood"
+   "Chelsea Elwood",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.jogc.2026.103262",
   "title": "Three-Year Effectiveness of a Multidisciplinary Approach to Penicillin Allergy De-labelling in Pregnant Patients",
@@ -4352,7 +4382,8 @@
    "Suefay Liu",
    "Jennifer Tat",
    "Anthony Lieu",
-   "Marthe Charles"
+   "Marthe Charles",
+   "Emma Finlayson-Trick"
   ],
   "link": "https://doi.org/10.1128/spectrum.02511-25",
   "title": "Evaluation of the Bruker MALDI Biotyper (MBT) subtyping module for detection of Klebsiella pneumoniae carbapenemase (KPC) in Enterobacterales in a Canadian clinical microbiology laboratory",
@@ -4808,7 +4839,8 @@
   "posted": 1764288000,
   "authors": [
    "Melanie Murray",
-   "Elizabeth King"
+   "Elizabeth King",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1080/09540121.2025.2588379",
   "title": "Delivery of the women-centred HIV care model in Canadian HIV clinics: an environmental scan",
@@ -5369,7 +5401,8 @@
    "Nancy Matic",
    "Chris Lowe",
    "Sara Belga",
-   "Alissa Wright"
+   "Alissa Wright",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1016/j.jcv.2025.105879",
   "title": "Utility of cytomegalovirus (CMV) qualitative polymerase chain reaction from gastrointestinal biopsies in diagnosis of CMV gastrointestinal disease: A 10-year retrospective study",
@@ -5694,6 +5727,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:40976373",
+  "posted": 1758499200,
+  "authors": [
+   "Emma Finlayson-Trick"
+  ],
+  "link": "https://doi.org/10.1016/j.ijantimicag.2025.107627",
+  "title": "Phage therapy: An international survey of attitudes and experiences amongst clinicians",
+  "journal": "International journal of antimicrobial agents",
+  "year": 2025,
+  "doi": "10.1016/j.ijantimicag.2025.107627",
+  "source": "pubmed"
  },
  {
   "key": "pmid:40963477",
@@ -6204,7 +6250,8 @@
    "Chelsea Elwood",
    "Deb Money",
    "Laura Sauvé",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.vaccine.2025.127594",
   "title": "Knowledge gaps and research priorities regarding vaccination in pregnancy: A Canadian perspective from the prevention of infections in the maternal-infant dyad (PRIMED) consortium",
@@ -6260,7 +6307,8 @@
    "Michael Payne",
    "Linda Hoang",
    "Samuel Chorlton",
-   "Aleksandra Stefanovic"
+   "Aleksandra Stefanovic",
+   "Genevieve Amaral"
   ],
   "link": "https://doi.org/10.1016/j.diagmicrobio.2025.117034",
   "title": "Evaluation of the NG-Test® CTX-M MULTI lateral flow immunoassay and genomic discovery of a blaCTX-M-27 variant with a premature stop codon",
@@ -6977,7 +7025,8 @@
   "key": "pmid:40496886",
   "posted": 1749600000,
   "authors": [
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1016/j.eclinm.2025.103246",
   "title": "Sex differences in discontinuations due to side effects of second-generation integrase strand transfer inhibitors: a systematic review and meta-analysis",
@@ -7030,7 +7079,8 @@
    "Victor Leung",
    "Marc Romney",
    "Patrick Tang",
-   "Aleksandra Stefanovic"
+   "Aleksandra Stefanovic",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1099/jmm.0.002022",
   "title": "Xpert MTB/RIF Ultra performance on bronchial specimens in diagnosing pulmonary tuberculosis in Vancouver, Canada",
@@ -7146,7 +7196,8 @@
   "authors": [
    "Chelsea Elwood",
    "Laura Sauvé",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1177/09564624251347458",
   "title": "Sexually transmitted infections and bacterial vaginosis and preterm birth in pregnant people living with HIV: A population-based cohort study",
@@ -7459,7 +7510,8 @@
   "posted": 1746489600,
   "authors": [
    "Elizabeth King",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1111/hiv.70035",
   "title": "Self-reported HIV viral load is reliable and not affected by adverse lived experiences of women living with HIV in British Columbia",
@@ -7605,7 +7657,8 @@
   "authors": [
    "Calvin Lo",
    "Kevin Afra",
-   "Shazia Masud"
+   "Shazia Masud",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.3390/tropicalmed10040108",
   "title": "Current Antimicrobial Susceptibility Trends and Clinical Outcomes of Typhoidal Salmonella in a Large Health Authority in British Columbia, Canada",
@@ -7933,7 +7986,8 @@
   "posted": 1742947200,
   "authors": [
    "Calvin Lo",
-   "William Bowie"
+   "William Bowie",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1099/acmi.0.000901.v3",
   "title": "Isolated Neisseria meningitidis-associated endophthalmitis in an immunocompetent host: case report and literature review",
@@ -8648,7 +8702,8 @@
   "key": "pmid:39890757",
   "posted": 1738368000,
   "authors": [
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1007/s10461-025-04644-8",
   "title": "Chronic Pain, Mental Health, and Sense of Purpose in Life Among Women Living with HIV Compared to HIV-Negative Women in the British Columbia CARMA-CHIWOS Collaboration (BCC3) Study",
@@ -9186,7 +9241,8 @@
    "Calvin Lo",
    "Shazia Masud",
    "Patrick Wong",
-   "Michael Chapman"
+   "Michael Chapman",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1099/acmi.0.000881.v3",
   "title": "Erysipelothrix rhusiopathiae-associated bloodstream infection in a patient with systemic lupus erythematosus: a case report and literature review",
@@ -9687,7 +9743,8 @@
   "posted": 1729382400,
   "authors": [
    "Chelsea Elwood",
-   "Ashley Roberts"
+   "Ashley Roberts",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1186/s13223-024-00918-3",
   "title": "Reliability and validation of an electronic penicillin allergy risk-assessment tool in a pregnant population",
@@ -10289,7 +10346,8 @@
   "posted": 1724716800,
   "authors": [
    "Chelsea Elwood",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1503/cmaj.241056",
   "title": "Listeriosis in pregnancy",
@@ -10436,7 +10494,8 @@
    "Ashley Roberts",
    "Manish Sadarangani",
    "Laura Sauvé",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.jogc.2024.102631",
   "title": "Comparison of Maternal and Infant Outcomes in SARS-CoV-2 Infected Pregnancies and Contemporaneous General Population Pregnancies From British Columbia",
@@ -11394,7 +11453,8 @@
    "Kate Salters",
    "Julio Montaner",
    "Rolando Barrios",
-   "David Moore"
+   "David Moore",
+   "Emma Finlayson-Trick"
   ],
   "link": "https://doi.org/10.1111/hiv.13654",
   "title": "Access to care and impact on HIV treatment interruptions during the COVID-19 pandemic among people living with HIV in British Columbia",
@@ -11849,7 +11909,8 @@
    "Chelsea Elwood",
    "Laura Sauvé",
    "Tatiana Sotindjo",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1097/QAI.0000000000003384",
   "title": "Retrospective Cohort Study on the Impact of the COVID-19 Pandemic on Pregnancy Outcomes for Women Living With HIV in British Columbia",
@@ -12606,7 +12667,8 @@
   "key": "pmid:38250285",
   "posted": 1705881600,
   "authors": [
-   "Jen Grant"
+   "Jen Grant",
+   "Jeong Min Kim"
   ],
   "link": "https://doi.org/10.3138/jammi-2022-0031",
   "title": "A retrospective review of empiric acyclovir prescribing practices for suspected viral central nervous system infections: A single-centre study",
@@ -14422,7 +14484,8 @@
   "key": "pmid:37547855",
   "posted": 1691366400,
   "authors": [
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1093/ofid/ofad350",
   "title": "Global Prevalence of Chronic Pain in Women with HIV: A Systematic Review and Meta-analysis",
@@ -14991,7 +15054,8 @@
   "key": "pmid:37336564",
   "posted": 1687219200,
   "authors": [
-   "Troy Grennan"
+   "Troy Grennan",
+   "Clara Van Ommen"
   ],
   "link": "https://doi.org/10.1503/cmaj.221849",
   "title": "A practical approach to the diagnosis and management of chlamydia and gonorrhea",
@@ -15566,7 +15630,8 @@
   "key": "pmid:37199608",
   "posted": 1684368000,
   "authors": [
-   "Dave Goldfarb"
+   "Dave Goldfarb",
+   "Emma Finlayson-Trick"
   ],
   "link": "https://doi.org/10.1128/spectrum.05273-22",
   "title": "The Effect of Oral Iron Supplementation on Gut Microbial Composition: a Secondary Analysis of a Double-Blind, Randomized Controlled Trial among Cambodian Women of Reproductive Age",
@@ -15793,7 +15858,8 @@
    "Josh Douglas",
    "Chelsea Elwood",
    "Allison Mah",
-   "Ashley Roberts"
+   "Ashley Roberts",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1186/s13223-023-00777-4",
   "title": "Penicillin de-labelling in vancouver, British Columbia, Canada: comparison of approaches, outcomes and future directions",
@@ -15824,7 +15890,8 @@
   "posted": 1681776000,
   "authors": [
    "Chelsea Elwood",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.3389/fcimb.2023.1144254",
   "title": "Maternal vaginal microbiome composition does not affect development of the infant gut microbiome in early life",
@@ -16042,6 +16109,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:36975214",
+  "posted": 1680048000,
+  "authors": [
+   "Cole Schonhofer"
+  ],
+  "link": "https://doi.org/10.1128/aac.01600-22",
+  "title": "The Natural Stilbenoid (-)-Hopeaphenol Inhibits HIV Transcription by Targeting Both PKC and NF-κB Signaling and Cyclin-Dependent Kinase 9",
+  "journal": "Antimicrobial agents and chemotherapy",
+  "year": 2023,
+  "doi": "10.1128/aac.01600-22",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36972913",
@@ -16466,7 +16546,8 @@
   "key": "pmid:36825901",
   "posted": 1677283200,
   "authors": [
-   "Ted Steiner"
+   "Ted Steiner",
+   "Cole Schonhofer"
   ],
   "link": "https://doi.org/10.1111/imcb.12636",
   "title": "T-cell activation-induced marker assays in health and disease",
@@ -17545,6 +17626,19 @@
   "last": "William Connors"
  },
  {
+  "key": "pmid:36399361",
+  "posted": 1668816000,
+  "authors": [
+   "Tetiana Povshedna"
+  ],
+  "link": "https://doi.org/10.1097/QAD.0000000000003369",
+  "title": "Dolutegravir-containing HIV therapy reversibly alters mitochondrial health and morphology in cultured human fibroblasts and peripheral blood mononuclear cells",
+  "journal": "AIDS (London, England)",
+  "year": 2023,
+  "doi": "10.1097/QAD.0000000000003369",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36396301",
   "posted": 1668729600,
   "authors": [
@@ -17715,7 +17809,8 @@
   "posted": 1667865600,
   "authors": [
    "Elizabeth King",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.3138/jammi-2021-0014",
   "title": "A practical clinical guide to counselling on and managing contraception, pre-conception planning, and menopause for women living with HIV",
@@ -19906,7 +20001,8 @@
   "posted": 1651536000,
   "authors": [
    "Chelsea Elwood",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1001/jama.2022.5906",
   "title": "Association of SARS-CoV-2 Infection During Pregnancy With Maternal and Perinatal Outcomes",
@@ -20193,7 +20289,8 @@
   "key": "pmid:35398550",
   "posted": 1649635200,
   "authors": [
-   "Chelsea Elwood"
+   "Chelsea Elwood",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.jaip.2022.03.025",
   "title": "Safety of direct oral challenge to amoxicillin in pregnant patients at a Canadian tertiary hospital",
@@ -21883,7 +21980,8 @@
   "posted": 1638489600,
   "authors": [
    "Elizabeth King",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Clara Van Ommen"
   ],
   "link": "https://doi.org/10.1097/GME.0000000000001871",
   "title": "Age at menopause in women living with HIV: a systematic review",
@@ -23371,7 +23469,8 @@
   "authors": [
    "Elizabeth King",
    "Mary Kestler",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/S2352-3018(21)00148-X",
   "title": "Menopausal hormone therapy for women living with HIV",
@@ -23436,7 +23535,8 @@
   "authors": [
    "Chelsea Elwood",
    "Elizabeth King",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Tetiana Povshedna"
   ],
   "link": "https://doi.org/10.1136/bmjopen-2020-046558",
   "title": "British Columbia CARMA-CHIWOS Collaboration (BCC3): protocol for a community-collaborative cohort study examining healthy ageing with and for women living with HIV",
@@ -25507,7 +25607,8 @@
   "posted": 1614124800,
   "authors": [
    "Eric Eckbo",
-   "Marthe Charles"
+   "Marthe Charles",
+   "Gannon Yu"
   ],
   "link": "https://doi.org/10.1503/cmaj.201644",
   "title": "Relapsing fever in a traveller returning from Senegal",
@@ -25615,6 +25716,20 @@
   "impact": 4.4,
   "first": "Viviane Lima",
   "last": "Julio Montaner"
+ },
+ {
+  "key": "pmid:33577894",
+  "posted": 1613174400,
+  "authors": [
+   "Cole Schonhofer"
+  ],
+  "link": "https://doi.org/10.1016/j.bcp.2021.114462",
+  "title": "Flavonoid-based inhibition of cyclin-dependent kinase 9 without concomitant inhibition of histone deacetylases durably reinforces HIV latency",
+  "journal": "Biochemical pharmacology",
+  "year": 2021,
+  "doi": "10.1016/j.bcp.2021.114462",
+  "source": "pubmed",
+  "first": "Cole Schonhofer"
  },
  {
   "key": "pmid:33560098",
@@ -27332,6 +27447,19 @@
   "last": "Horacio Bach"
  },
  {
+  "key": "pmid:32788215",
+  "posted": 1597363200,
+  "authors": [
+   "Cole Schonhofer"
+  ],
+  "link": "https://doi.org/10.1074/jbc.RA120.013031",
+  "title": "The African natural product knipholone anthrone and its analogue anthralin (dithranol) enhance HIV-1 latency reversal",
+  "journal": "The Journal of biological chemistry",
+  "year": 2020,
+  "doi": "10.1074/jbc.RA120.013031",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32780095",
   "posted": 1597190400,
   "authors": [
@@ -27345,6 +27473,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:32771379",
+  "posted": 1597104000,
+  "authors": [
+   "Julie van Schalkwyk"
+  ],
+  "link": "https://doi.org/10.1016/j.ajog.2020.08.002",
+  "title": "Maternal outcome of pregnant women admitted to intensive care units for coronavirus disease 2019",
+  "journal": "American journal of obstetrics and gynecology",
+  "year": 2020,
+  "doi": "10.1016/j.ajog.2020.08.002",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32762780",
@@ -27676,6 +27817,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 11.8
+ },
+ {
+  "key": "pmid:32625097",
+  "posted": 1594080000,
+  "authors": [
+   "Cole Schonhofer"
+  ],
+  "link": "https://doi.org/10.3389/fphar.2020.00905",
+  "title": "Novel Histone Deacetylase Inhibitors and HIV-1 Latency-Reversing Agents Identified by Large-Scale Virtual Screening",
+  "journal": "Frontiers in pharmacology",
+  "year": 2020,
+  "doi": "10.3389/fphar.2020.00905",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32620372",
@@ -28841,6 +28995,19 @@
   "impact": 0.9
  },
  {
+  "key": "pmid:32171506",
+  "posted": 1584403200,
+  "authors": [
+   "Julie van Schalkwyk"
+  ],
+  "link": "https://doi.org/10.1016/j.jogc.2019.11.072",
+  "title": "Prioritizing Maternal Sepsis: National Adoption of an Obstetric Early Warning System to Prevent Morbidity and Mortality",
+  "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+  "year": 2020,
+  "doi": "10.1016/j.jogc.2019.11.072",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32153798",
   "posted": 1583884800,
   "authors": [
@@ -29410,7 +29577,8 @@
   "posted": 1578009600,
   "authors": [
    "Chelsea Elwood",
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1097/QAD.0000000000002464",
   "title": "Investigation of factors associated with spontaneous preterm birth in pregnant women living with HIV",
@@ -29947,7 +30115,8 @@
   "key": "pmid:31092068",
   "posted": 1558051200,
   "authors": [
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1080/14767058.2019.1613362",
   "title": "The association between antiretroviral therapy and early placental function: a cohort study",
