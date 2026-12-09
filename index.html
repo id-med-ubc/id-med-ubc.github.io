@@ -77,7 +77,7 @@ const surname = n => n.trim().split(/\s+/).pop();
 const slug = n => n.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-");
 const byName = (a, b) => surname(a).localeCompare(surname(b)) || a.localeCompare(b);
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-let pubs = [];
+let pubs = [], people = [];  // people.json: everyone who could be listed, papers or not (David, Dec 9, 2026)
 const SINCE = 2020, YEAR_AGO = Date.now() / 1000 - 365 * 86400, PAGE = 50;
 const KEEP_OLDER = ["David Harris"];  // shows his earlier papers too (David, Dec 6, 2026)
 const expanded = new Set();
@@ -175,10 +175,14 @@ function render() {
     const by = {};
     for (const p of hits) for (const a of p.authors)
       if (authorOk(a) && (!role || p[role] === a)) (by[a] ||= []).push(p);
+    if (!role && sort === "author" && !collab && !oaOnly)
+      for (const n of people) if (!by[n] && (!q || n.toLowerCase().includes(q))) by[n] = [];
+    $("count").textContent = `${plural(hits.length, "paper")} · ${plural(Object.keys(by).length, "author")}`;
     const names = Object.keys(by).sort(byName);
     if (dir === "most" || dir === "least") names.sort((a, b) => dir === "most" ? by[b].length - by[a].length : by[a].length - by[b].length);
     else if (desc) names.reverse();
     html = names.map(n => {
+      if (!by[n].length) return section(n, n, [], `No papers since Jan ${SINCE}`, n, false);
       const since = by[n].filter(p => !p.year || p.year >= SINCE).length;
       const what = role === "first" ? " as primary author" : role === "last" ? " as last author" : "";
       const sub = `${plural(since, "paper")}${what} since Jan ${SINCE}${since < by[n].length ? ` · ${by[n].length} in total` : ""}`;
@@ -189,7 +193,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "e55f66534d";
+const BUILD = "5b1ad11203";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
@@ -198,7 +202,9 @@ function checkBuild() {
 }
 checkBuild();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) checkBuild(); });
-fetch("publications.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+Promise.all([fetch("publications.json", {cache: "no-cache"}).then(r => r.json()),
+             fetch("people.json", {cache: "no-cache"}).then(r => r.json()).catch(() => [])]).then(([d, ppl]) => {
+  people = Array.isArray(ppl) ? ppl : [];
   // Show the year a paper came out online: journals often date the print issue a year
   // ahead (a Dec 2026 paper in a "2027" issue), which split the year headings (Dec 6, 2026)
   for (const p of d) if (p.posted) {
