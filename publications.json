@@ -1146,7 +1146,10 @@
   "key": "pmid:42843520",
   "posted": 1791331200,
   "authors": [
-   "Deb Money"
+   "Deb Money",
+   "Manish Sadarangani",
+   "Chelsea Elwood",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/j.jogc.2026.103542",
   "title": "Rates of Human Papillomavirus Vaccination among Women and People with a Cervix Living with HIV in Canada",
@@ -1194,7 +1197,8 @@
   "key": "pmid:42833230",
   "posted": 1791158400,
   "authors": [
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1016/S2352-3018(26)00204-3",
   "title": "Long-term immunogenicity and efficacy of the quadrivalent human papillomavirus vaccine in women with HIV: a longitudinal cohort study",
@@ -1553,7 +1557,9 @@
   "posted": 1788393600,
   "authors": [
    "Manish Sadarangani",
-   "Deb Money"
+   "Deb Money",
+   "Julie Bettinger",
+   "Chelsea Elwood"
   ],
   "link": "https://doi.org/10.1016/j.vaccine.2026.129122",
   "title": "Self-reported reactogenicity after COVID-19 vaccination with and without influenza vaccine coadministration during pregnancy in Canada",
@@ -1563,6 +1569,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:42674788",
+  "posted": 1788134400,
+  "authors": [
+   "David Forrest"
+  ],
+  "link": "https://doi.org/10.1136/bmjopen-2026-119937",
+  "title": "Proton pump inhibitors in invasively ventilated patients with SARS-CoV-2: a substudy of the re-evaluating the inhibition of stress erosions trial",
+  "journal": "BMJ open",
+  "year": 2026,
+  "doi": "10.1136/bmjopen-2026-119937",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42659904",
@@ -1781,6 +1800,19 @@
   "oa": true,
   "impact": 1.0,
   "last": "Muhammad Morshed"
+ },
+ {
+  "key": "pmid:42509604",
+  "posted": 1785196800,
+  "authors": [
+   "Dave Goldfarb"
+  ],
+  "link": "https://doi.org/10.1097/INF.0000000000005331",
+  "title": "Evaluation of Rotavirus Vaccine Effectiveness by Severity of Rotavirus Disease: Findings From the MNSSTER-V Project",
+  "journal": "The Pediatric infectious disease journal",
+  "year": 2026,
+  "doi": "10.1097/INF.0000000000005331",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42494570",
@@ -2252,7 +2284,8 @@
   "key": "pmid:42285107",
   "posted": 1781308800,
   "authors": [
-   "Deb Money"
+   "Deb Money",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1097/QAI.0000000000003902",
   "title": "Incidence and Prevalence of Human Papillomavirus Infection to Predict Outcomes from HPV-Based Cervical Cancer Screening in Women and People with a Cervix Living with HIV",
@@ -2296,6 +2329,19 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:42276312",
+  "posted": 1781222400,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.1016/j.tmaid.2026.103002",
+  "title": "Outbreak preparedness and response in a globalized world: are we ready?",
+  "journal": "Travel medicine and infectious disease",
+  "year": 2026,
+  "doi": "10.1016/j.tmaid.2026.103002",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:42270159",
   "posted": 1781136000,
   "authors": [
@@ -2310,6 +2356,21 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.2
+ },
+ {
+  "key": "pmid:42262751",
+  "posted": 1780963200,
+  "authors": [
+   "Manish Sadarangani",
+   "Dave Goldfarb",
+   "Jocelyn Srigley"
+  ],
+  "link": "https://doi.org/10.1001/jamanetworkopen.2026.17575",
+  "title": "Acute Respiratory Tract Infections and Severe Disease Among Hospitalized Children",
+  "journal": "JAMA network open",
+  "year": 2026,
+  "doi": "10.1001/jamanetworkopen.2026.17575",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42243943",
@@ -2410,6 +2471,19 @@
   "impact": 7.1
  },
  {
+  "key": "pmid:42190669",
+  "posted": 1779840000,
+  "authors": [
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1016/j.lanmic.2026.101429",
+  "title": "Improving prediction of future Mycoplasma pneumoniae epidemics using data-driven transmission models",
+  "journal": "The Lancet. Microbe",
+  "year": 2026,
+  "doi": "10.1016/j.lanmic.2026.101429",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:42182846",
   "posted": 1779667200,
   "authors": [
@@ -2459,6 +2533,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.3
+ },
+ {
+  "key": "pmid:42167899",
+  "posted": 1779408000,
+  "authors": [
+   "Dave Goldfarb"
+  ],
+  "link": "https://doi.org/10.1136/bmjpo-2026-004505",
+  "title": "Enhancing respiratory virus surveillance among hospitalised children: a machine learning-based predictive model",
+  "journal": "BMJ paediatrics open",
+  "year": 2026,
+  "doi": "10.1136/bmjpo-2026-004505",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42164569",
@@ -3176,7 +3263,8 @@
   "posted": 1775433600,
   "authors": [
    "Manish Sadarangani",
-   "Hana Mitchell"
+   "Hana Mitchell",
+   "Julie Bettinger"
   ],
   "link": "https://doi.org/10.1111/petr.70314",
   "title": "Immunogenicity and Safety of Live Attenuated Varicella Vaccine in Children and Youth With Solid Organ Transplants in Canada: A Canadian Immunization Research Network Study",
@@ -3409,7 +3497,9 @@
   "key": "pmid:41848549",
   "posted": 1773792000,
   "authors": [
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Sara Belga",
+   "Allison Mah"
   ],
   "link": "https://doi.org/10.1080/21645515.2026.2644030",
   "title": "Hematologic adverse events following COVID-19 vaccination and revaccination in persons aged 12 and above: A Canadian Immunization Research Network study",
@@ -4594,7 +4684,12 @@
   "key": "pmid:41396589",
   "posted": 1765756800,
   "authors": [
-   "Deb Money"
+   "Deb Money",
+   "Manish Sadarangani",
+   "Chelsea Elwood",
+   "Laura Sauvé",
+   "Ashley Roberts",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1001/jama.2025.21001",
   "title": "The Role of Vaccination in Maternal and Perinatal Outcomes Associated With COVID-19 in Pregnancy",
@@ -5995,6 +6090,20 @@
   "impact": 4.8
  },
  {
+  "key": "pmid:40887575",
+  "posted": 1756771200,
+  "authors": [
+   "David Forrest",
+   "Alastair Teale"
+  ],
+  "link": "https://doi.org/10.1186/s12931-025-03331-5",
+  "title": "Divergent biological pathways distinguish community-acquired pneumonia from COVID-19 despite similar plasma cytokine profiles",
+  "journal": "Respiratory research",
+  "year": 2025,
+  "doi": "10.1186/s12931-025-03331-5",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40882895",
   "posted": 1756512000,
   "authors": [
@@ -6592,6 +6701,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.6
+ },
+ {
+  "key": "pmid:40683283",
+  "posted": 1752969600,
+  "authors": [
+   "Manish Sadarangani",
+   "Dave Goldfarb"
+  ],
+  "link": "https://doi.org/10.1016/j.lanmic.2025.101191",
+  "title": "Mycoplasma pneumoniae: re-emergence and beyond",
+  "journal": "The Lancet. Microbe",
+  "year": 2025,
+  "doi": "10.1016/j.lanmic.2025.101191",
+  "source": "pubmed"
  },
  {
   "key": "pmid:40678586",
@@ -7556,6 +7679,22 @@
   "impact": 2.2
  },
  {
+  "key": "pmid:40317972",
+  "posted": 1746230400,
+  "authors": [
+   "Deb Money",
+   "Viviane Lima",
+   "Kate Salters",
+   "Mary Kestler"
+  ],
+  "link": "https://doi.org/10.1111/hiv.70034",
+  "title": "Antiretroviral therapy use, self-reported adherence, and viral suppression among women living with HIV in Canada",
+  "journal": "HIV medicine",
+  "year": 2025,
+  "doi": "10.1111/hiv.70034",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40304159",
   "posted": 1745971200,
   "authors": [
@@ -7677,7 +7816,8 @@
   "authors": [
    "Jennifer Tam",
    "Julie Bettinger",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1016/j.jpeds.2025.114594",
   "title": "Influenza-Associated Mortality Among Children in Canada from 2004 to 2022",
@@ -7740,7 +7880,8 @@
   "posted": 1744329600,
   "authors": [
    "Jocelyn Srigley",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Dave Goldfarb"
   ],
   "link": "https://doi.org/10.1001/jamanetworkopen.2025.4666",
   "title": "Risk Factors for Severe Disease Among Children Hospitalized With Respiratory Syncytial Virus",
@@ -7755,7 +7896,9 @@
   "key": "pmid:40209769",
   "posted": 1744329600,
   "authors": [
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Deb Money",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1097/INF.0000000000004811",
   "title": "Clinical and Immunologic Impact of CMV Coinfection Among Children Living With HIV in Canada",
@@ -8084,7 +8227,8 @@
   "key": "pmid:40083965",
   "posted": 1741910400,
   "authors": [
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Jocelyn Srigley"
   ],
   "link": "https://doi.org/10.1016/j.lana.2025.101034",
   "title": "Performance of the World Health Organization (WHO) severe acute respiratory infection (SARI) case definitions in hospitalized children and youth: cross-sectional study",
@@ -8202,6 +8346,22 @@
   "source": "pubmed",
   "oa": false,
   "impact": 1.9
+ },
+ {
+  "key": "pmid:40040329",
+  "posted": 1741132800,
+  "authors": [
+   "Deb Money",
+   "Viviane Lima",
+   "Kate Salters",
+   "Mary Kestler"
+  ],
+  "link": "https://doi.org/10.1111/hiv.70008",
+  "title": "Impact of mental health service use on the HIV care cascade among women",
+  "journal": "HIV medicine",
+  "year": 2025,
+  "doi": "10.1111/hiv.70008",
+  "source": "pubmed"
  },
  {
   "key": "pmid:40030142",
@@ -8567,7 +8727,10 @@
   "posted": 1738972800,
   "authors": [
    "Manish Sadarangani",
-   "Deb Money"
+   "Deb Money",
+   "Julie Bettinger",
+   "Chelsea Elwood",
+   "Tatiana Sotindjo"
   ],
   "link": "https://doi.org/10.1016/j.vaccine.2025.126818",
   "title": "Acceptance and preference between respiratory syncytial virus vaccination during pregnancy and infant monoclonal antibody among pregnant and postpartum persons in Canada",
@@ -8670,7 +8833,9 @@
   "authors": [
    "Julie Bettinger",
    "Manish Sadarangani",
-   "Deb Money"
+   "Deb Money",
+   "Chelsea Elwood",
+   "Tatiana Sotindjo"
   ],
   "link": "https://doi.org/10.1080/21645515.2025.2458353",
   "title": "Acceptance and attitudes towards COVID-19 vaccination during pregnancy in Canada",
@@ -10453,6 +10618,19 @@
   "first": "Michael Hawkes"
  },
  {
+  "key": "pmid:39146948",
+  "posted": 1723766400,
+  "authors": [
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1016/S2666-5247(24)00134-4",
+  "title": "WHO global research priorities for antimicrobial resistance in human health",
+  "journal": "The Lancet. Microbe",
+  "year": 2024,
+  "doi": "10.1016/S2666-5247(24)00134-4",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39143912",
   "posted": 1723680000,
   "authors": [
@@ -10527,7 +10705,8 @@
   "posted": 1723075200,
   "authors": [
    "Laura Sauvé",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Deb Money"
   ],
   "link": "https://doi.org/10.1097/QAI.0000000000003467",
   "title": "Lower Neutrophil Count Without Clinical Consequence Among Children of African Ancestry Living With HIV in Canada",
@@ -10870,7 +11049,10 @@
   "key": "pmid:38976264",
   "posted": 1720396800,
   "authors": [
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Julie Bettinger",
+   "Jennifer Tam",
+   "Tatiana Sotindjo"
   ],
   "link": "https://doi.org/10.1001/jamanetworkopen.2024.22833",
   "title": "Mental Health Hospitalizations in Canadian Children, Adolescents, and Young Adults Over the COVID-19 Pandemic",
@@ -10941,6 +11123,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.5
+ },
+ {
+  "key": "pmid:38941068",
+  "posted": 1719532800,
+  "authors": [
+   "Ted Steiner"
+  ],
+  "link": "https://doi.org/10.1007/s40121-024-01007-z",
+  "title": "Integrated Safety and Efficacy Analyses of Phase 3 Trials of a Microbiome Therapeutic for Recurrent CDI",
+  "journal": "Infectious diseases and therapy",
+  "year": 2024,
+  "doi": "10.1007/s40121-024-01007-z",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38927468",
@@ -13137,7 +13332,8 @@
   "posted": 1701648000,
   "authors": [
    "Julie Bettinger",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1097/INF.0000000000004199",
   "title": "Bloodstream Infections in Children Hospitalized for Influenza, the Canadian Immunization Monitoring Program Active",
@@ -13414,7 +13610,8 @@
   "posted": 1699228800,
   "authors": [
    "Julie Bettinger",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1007/s15010-023-02124-6",
   "title": "Antibiotic use in children hospitalised for influenza, 2010-2021: the Canadian Immunization Monitoring Program Active (IMPACT)",
@@ -13995,7 +14192,8 @@
   "posted": 1696377600,
   "authors": [
    "Manish Sadarangani",
-   "Julie Bettinger"
+   "Julie Bettinger",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1001/jamanetworkopen.2023.36863",
   "title": "Pediatric RSV-Associated Hospitalizations Before and During the COVID-19 Pandemic",
@@ -14165,7 +14363,9 @@
   "key": "pmid:37697938",
   "posted": 1694476800,
   "authors": [
-   "Viviane Lima"
+   "Viviane Lima",
+   "Julio Montaner",
+   "Kate Salters"
   ],
   "link": "https://doi.org/10.1093/infdis/jiad396",
   "title": "Hospital Readmissions Among Persons With Human Immunodeficiency Virus in the United States and Canada, 2005-2018: A Collaboration of Cohort Studies",
@@ -15924,7 +16124,8 @@
   "posted": 1681430400,
   "authors": [
    "Julie Bettinger",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1016/j.cmi.2023.04.001",
   "title": "Outcomes of immunocompromised children hospitalized for Influenza, 2010-2021, the Canadian Immunization Monitoring Program Active (IMPACT)",
@@ -16652,6 +16853,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.7
+ },
+ {
+  "key": "pmid:36780159",
+  "posted": 1676332800,
+  "authors": [
+   "Ted Steiner"
+  ],
+  "link": "https://doi.org/10.1001/jamanetworkopen.2022.55758",
+  "title": "Safety and Tolerability of SER-109 as an Investigational Microbiome Therapeutic in Adults With Recurrent Clostridioides difficile Infection: A Phase 3, Open-Label, Single-Arm Trial",
+  "journal": "JAMA network open",
+  "year": 2023,
+  "doi": "10.1001/jamanetworkopen.2022.55758",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36748616",
@@ -19394,6 +19608,20 @@
   "impact": 2.5
  },
  {
+  "key": "pmid:35789253",
+  "posted": 1657065600,
+  "authors": [
+   "Julio Montaner",
+   "Mark Hull"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciac540",
+  "title": "Impact of Hepatitis C Virus Cure on Depressive Symptoms in the Human Immunodeficiency Virus-Hepatitis C Virus Coinfected Population in Canada",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2023,
+  "doi": "10.1093/cid/ciac540",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35775280",
   "posted": 1656720000,
   "authors": [
@@ -19738,7 +19966,8 @@
   "key": "pmid:35620558",
   "posted": 1653696000,
   "authors": [
-   "Ashley Roberts"
+   "Ashley Roberts",
+   "Dave Goldfarb"
   ],
   "link": "https://doi.org/10.1093/pch/pxab110",
   "title": "All hands on deck: A multidisciplinary approach to SARS-CoV-2-associated MIS-C",
@@ -20002,7 +20231,10 @@
   "authors": [
    "Chelsea Elwood",
    "Deb Money",
-   "Julie van Schalkwyk"
+   "Julie van Schalkwyk",
+   "Manish Sadarangani",
+   "Laura Sauvé",
+   "Ashley Roberts"
   ],
   "link": "https://doi.org/10.1001/jama.2022.5906",
   "title": "Association of SARS-CoV-2 Infection During Pregnancy With Maternal and Perinatal Outcomes",
@@ -20399,6 +20631,19 @@
   "last": "Manish Sadarangani"
  },
  {
+  "key": "pmid:35364729",
+  "posted": 1648944000,
+  "authors": [
+   "David Patrick"
+  ],
+  "link": "https://doi.org/10.1007/s00134-022-06662-9",
+  "title": "Early increases in anti-SARS-CoV-2 antibody isotypes associated with organ dysfunction and mortality in patients hospitalized with COVID-19",
+  "journal": "Intensive care medicine",
+  "year": 2022,
+  "doi": "10.1007/s00134-022-06662-9",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35357366",
   "posted": 1648771200,
   "authors": [
@@ -20578,7 +20823,8 @@
   "posted": 1647475200,
   "authors": [
    "Julie Bettinger",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1016/j.lana.2021.100132",
   "title": "The effect of the COVID-19 pandemic on influenza-related hospitalization, intensive care admission and mortality in children in Canada: A population-based study",
@@ -22871,7 +23117,9 @@
   "key": "pmid:34609485",
   "posted": 1633478400,
   "authors": [
-   "Viviane Lima"
+   "Viviane Lima",
+   "Julio Montaner",
+   "Kate Salters"
   ],
   "link": "https://doi.org/10.1093/cid/ciab883",
   "title": "Discrimination and Calibration of the Veterans Aging Cohort Study Index 2.0 for Predicting Mortality Among People With Human Immunodeficiency Virus in North America",
@@ -22935,7 +23183,9 @@
   "key": "pmid:36337760",
   "posted": 1632960000,
   "authors": [
-   "Jen Grant"
+   "Jen Grant",
+   "David Patrick",
+   "Edith Blondel-Hill"
   ],
   "link": "https://doi.org/10.3138/jammi-2021-04-29",
   "title": "Duration of antibiotic therapy for common infections",
@@ -23076,7 +23326,8 @@
   "posted": 1632355200,
   "authors": [
    "Julie Bettinger",
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1542/peds.2020-049672",
   "title": "Antiviral Use in Canadian Children Hospitalized for Influenza",
@@ -23465,6 +23716,21 @@
   "impact": 3.3
  },
  {
+  "key": "pmid:34398239",
+  "posted": 1629158400,
+  "authors": [
+   "Julio Montaner",
+   "Viviane Lima",
+   "Kate Salters"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaa786",
+  "title": "Current and Past Immunodeficiency Are Associated With Higher Hospitalization Rates Among Persons on Virologically Suppressive Antiretroviral Therapy for up to 11 Years",
+  "journal": "The Journal of infectious diseases",
+  "year": 2021,
+  "doi": "10.1093/infdis/jiaa786",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34384545",
   "posted": 1628899200,
   "authors": [
@@ -23793,6 +24059,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
+ },
+ {
+  "key": "pmid:34269116",
+  "posted": 1626480000,
+  "authors": [
+   "Deb Money",
+   "Viviane Lima",
+   "Kate Salters",
+   "Mary Kestler"
+  ],
+  "link": "https://doi.org/10.1177/10778012211019047",
+  "title": "Help-Seeking to Cope With Experiences of Violence Among Women Living With HIV in Canada",
+  "journal": "Violence against women",
+  "year": 2022,
+  "doi": "10.1177/10778012211019047",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34256707",
@@ -24410,6 +24692,19 @@
   "oa": false,
   "impact": 1.8,
   "first": "Christine Lukac"
+ },
+ {
+  "key": "pmid:34023350",
+  "posted": 1621814400,
+  "authors": [
+   "Mark Hull"
+  ],
+  "link": "https://doi.org/10.1016/j.jhep.2021.04.056",
+  "title": "Sofosbuvir/velpatasvir for 12 vs. 6 weeks for the treatment of recently acquired hepatitis C infection",
+  "journal": "Journal of hepatology",
+  "year": 2021,
+  "doi": "10.1016/j.jhep.2021.04.056",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34021477",
@@ -26202,7 +26497,9 @@
   "key": "pmid:33383586",
   "posted": 1609459200,
   "authors": [
-   "Viviane Lima"
+   "Viviane Lima",
+   "Julio Montaner",
+   "Kate Salters"
   ],
   "link": "https://doi.org/10.1093/cid/ciaa1904",
   "title": "CD4 Count at Entry into Care and at Antiretroviral Therapy Prescription among Adults with Human Immunodeficiency Virus in the United States, 2005-2018",
@@ -26542,6 +26839,24 @@
   "impact": 4.0
  },
  {
+  "key": "pmid:33249444",
+  "posted": 1606694400,
+  "authors": [
+   "Julio Montaner",
+   "Mark Hull",
+   "Viviane Lima",
+   "Kate Salters",
+   "Silvia Guillemi",
+   "Peter Phillips"
+  ],
+  "link": "https://doi.org/10.1093/jac/dkaa484",
+  "title": "Increased CD4 : CD8 ratio normalization with implementation of current ART management guidelines",
+  "journal": "The Journal of antimicrobial chemotherapy",
+  "year": 2021,
+  "doi": "10.1093/jac/dkaa484",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33239227",
   "posted": 1606435200,
   "authors": [
@@ -26837,6 +27152,20 @@
   "impact": 1.7
  },
  {
+  "key": "pmid:33084891",
+  "posted": 1603324800,
+  "authors": [
+   "Julio Montaner",
+   "Kate Salters"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaa661",
+  "title": "Hospitalization Rates and Causes Among Persons With HIV in the United States and Canada, 2005-2015",
+  "journal": "The Journal of infectious diseases",
+  "year": 2021,
+  "doi": "10.1093/infdis/jiaa661",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33077536",
   "posted": 1603238400,
   "authors": [
@@ -26899,6 +27228,19 @@
   "oa": true,
   "impact": 6.9,
   "last": "Yossaf Av-Gay"
+ },
+ {
+  "key": "pmid:33045723",
+  "posted": 1602547200,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa1547",
+  "title": "The Potential Epidemiological Impact of Coronavirus Disease 2019 (COVID-19) on the Human Immunodeficiency Virus (HIV) Epidemic and the Cost-effectiveness of Linked, Opt-out HIV Testing: A Modeling Study in 6 US Cities",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa1547",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36341314",
@@ -27231,6 +27573,19 @@
   "oa": true,
   "impact": 4.0,
   "last": "Natalie Prystajecky"
+ },
+ {
+  "key": "pmid:32877548",
+  "posted": 1599091200,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaa130",
+  "title": "Ending the HIV Epidemic Among Persons Who Inject Drugs: A Cost-Effectiveness Analysis in Six US Cities",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiaa130",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32868357",
@@ -27775,7 +28130,8 @@
   "key": "pmid:32638023",
   "posted": 1594252800,
   "authors": [
-   "Deb Money"
+   "Deb Money",
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1093/infdis/jiaa410",
   "title": "Elevated Blood Mitochondrial DNA in Early Life Among Uninfected Children Exposed to Human Immunodeficiency Virus and Combination Antiretroviral Therapy in utero",
@@ -28082,7 +28438,8 @@
   "key": "pmid:32504083",
   "posted": 1591488000,
   "authors": [
-   "Mark Hull"
+   "Mark Hull",
+   "Julio Montaner"
   ],
   "link": "https://doi.org/10.1093/cid/ciaa702",
   "title": "Liver Fibrosis in Human Immunodeficiency Virus (HIV)-Hepatitis C Virus (HCV) Coinfection Before and After Sustained Virologic Response: What Is the Best Noninvasive Marker for Monitoring Regression?",
@@ -28092,6 +28449,22 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:32503397",
+  "posted": 1591488000,
+  "authors": [
+   "Deb Money",
+   "Viviane Lima",
+   "Kate Salters",
+   "Mary Kestler"
+  ],
+  "link": "https://doi.org/10.1089/jwh.2019.8121",
+  "title": "Assessing Gaps in Comprehensive HIV Care Across Settings of Care for Women Living with HIV in Canada",
+  "journal": "Journal of women's health (2002)",
+  "year": 2020,
+  "doi": "10.1089/jwh.2019.8121",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32492044",
@@ -29072,6 +29445,19 @@
   "impact": 4.6
  },
  {
+  "key": "pmid:32145760",
+  "posted": 1583712000,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1016/S2352-3018(20)30033-3",
+  "title": "Ending the HIV epidemic in the USA: an economic modelling study in six cities",
+  "journal": "The lancet. HIV",
+  "year": 2020,
+  "doi": "10.1016/S2352-3018(20)30033-3",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32143186",
   "posted": 1583539200,
   "authors": [
@@ -29660,6 +30046,19 @@
   "impact": 4.6
  },
  {
+  "key": "pmid:31865849",
+  "posted": 1577145600,
+  "authors": [
+   "Julio Montaner"
+  ],
+  "link": "https://doi.org/10.1177/0272989X19889356",
+  "title": "Development and Calibration of a Dynamic HIV Transmission Model for 6 US Cities",
+  "journal": "Medical decision making : an international journal of the Society for Medical Decision Making",
+  "year": 2020,
+  "doi": "10.1177/0272989X19889356",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:31858354",
   "posted": 1576886400,
   "authors": [
@@ -29958,7 +30357,8 @@
   "key": "pmid:31504327",
   "posted": 1568160000,
   "authors": [
-   "Mark Hull"
+   "Mark Hull",
+   "Julio Montaner"
   ],
   "link": "https://doi.org/10.1093/cid/ciz833",
   "title": "Eliminating Structural Barriers: The Impact of Unrestricted Access on Hepatitis C Treatment Uptake Among People Living With Human Immunodeficiency Virus",
@@ -30018,6 +30418,22 @@
   "first": "Chelsea Elwood"
  },
  {
+  "key": "pmid:31486006",
+  "posted": 1567728000,
+  "authors": [
+   "Deb Money",
+   "Viviane Lima",
+   "Kate Salters",
+   "Mary Kestler"
+  ],
+  "link": "https://doi.org/10.1007/s10461-019-02666-7",
+  "title": "Social Determinants of Health and Retention in HIV Care Among Recently Incarcerated Women Living with HIV in Canada",
+  "journal": "AIDS and behavior",
+  "year": 2020,
+  "doi": "10.1007/s10461-019-02666-7",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:31473138",
   "posted": 1567382400,
   "authors": [
@@ -30065,6 +30481,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:31314899",
+  "posted": 1563408000,
+  "authors": [
+   "Julie Bettinger"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiz152",
+  "title": "Neuraminidase Inhibitors and Hospital Length of Stay: A Meta-analysis of Individual Participant Data to Determine Treatment Effectiveness Among Patients Hospitalized With Nonfatal 2009 Pandemic Influenza A(H1N1) Virus Infection",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiz152",
+  "source": "pubmed"
  },
  {
   "key": "pmid:31280587",
