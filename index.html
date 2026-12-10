@@ -77,7 +77,7 @@ const surname = n => n.trim().split(/\s+/).pop();
 const slug = n => n.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-");
 const byName = (a, b) => surname(a).localeCompare(surname(b)) || a.localeCompare(b);
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-let pubs = [], people = [];  // people.json: everyone who could be listed, papers or not (David, Dec 9, 2026)
+let pubs = [], people = [], trainees = new Set();  // trainees.json: "^" roster people, labelled Trainee (Dec 9, 2026)  // people.json: everyone who could be listed, papers or not (David, Dec 9, 2026)
 const SINCE = 2020, YEAR_AGO = Date.now() / 1000 - 365 * 86400, PAGE = 50;
 const KEEP_OLDER = ["David Harris"];  // shows his earlier papers too (David, Dec 6, 2026)
 const expanded = new Set();
@@ -113,14 +113,15 @@ function fillDirs(keep) {
   $("dir").innerHTML = opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
   if (keep && opts.some(([v]) => v === keep)) $("dir").value = keep;
 }
+const who = n => esc(n) + (trainees.has(n) ? " (trainee)" : "");
 function item(p, skip) {
   const others = p.authors.filter(x => x !== skip);
   const meta = [p.journal ? `<em>${esc(p.journal)}</em>` : "", p.year || "",
-                skip !== undefined && others.length ? "with " + others.map(esc).join(", ") : ""].filter(Boolean).join(" · ");
+                skip !== undefined && others.length ? "with " + others.map(who).join(", ") : ""].filter(Boolean).join(" · ");
   return `<li><a class="t" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title || p.link)}</a>` +
          (p.oa ? `<span class="badge">Open access</span>` : "") +
          (meta ? `<div class="meta">${meta}</div>` : "") +
-         (skip === undefined ? `<div class="meta authors">${others.map(esc).join(", ")}</div>` : "") + `</li>`;
+         (skip === undefined ? `<div class="meta authors">${others.map(who).join(", ")}</div>` : "") + `</li>`;
 }
 function section(key, title, list, sub, skip, forceOpen) {
   const all = list.slice().sort((a, b) => b.posted - a.posted);
@@ -128,7 +129,7 @@ function section(key, title, list, sub, skip, forceOpen) {
   const initial = Math.max(3, all.filter(p => p.posted >= YEAR_AGO).length);
   const shown = open ? all : all.slice(0, initial);
   const btn = !open && all.length > initial ? `<button class="more" data-k="${esc(key)}">Show all ${plural(all.length, "paper")}</button>` : "";
-  return `<section class="author" id="${slug(key)}"><h2>${esc(title)}<small>${sub}</small></h2><ul>${shown.map(p => item(p, skip)).join("")}</ul>${btn}</section>`;
+  return `<section class="author" id="${slug(key)}"><h2>${esc(title)}${trainees.has(title) ? '<span class="badge">Trainee</span>' : ""}<small>${sub}</small></h2><ul>${shown.map(p => item(p, skip)).join("")}</ul>${btn}</section>`;
 }
 function render() {
   const q = $("q").value.trim().toLowerCase(), sort = $("sort").value, desc = $("dir").value === "desc";
@@ -193,7 +194,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "5b1ad11203";
+const BUILD = "33a4494b64";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
@@ -203,8 +204,10 @@ function checkBuild() {
 checkBuild();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) checkBuild(); });
 Promise.all([fetch("publications.json", {cache: "no-cache"}).then(r => r.json()),
-             fetch("people.json", {cache: "no-cache"}).then(r => r.json()).catch(() => [])]).then(([d, ppl]) => {
+             fetch("people.json", {cache: "no-cache"}).then(r => r.json()).catch(() => []),
+             fetch("trainees.json", {cache: "no-cache"}).then(r => r.json()).catch(() => [])]).then(([d, ppl, tr]) => {
   people = Array.isArray(ppl) ? ppl : [];
+  trainees = new Set(Array.isArray(tr) ? tr : []);
   // Show the year a paper came out online: journals often date the print issue a year
   // ahead (a Dec 2026 paper in a "2027" issue), which split the year headings (Dec 6, 2026)
   for (const p of d) if (p.posted) {
