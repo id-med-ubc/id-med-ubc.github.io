@@ -1979,6 +1979,20 @@
   "first": "Troy Grennan"
  },
  {
+  "key": "pmid:42464066",
+  "posted": 1784246400,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/add.70543",
+  "title": "Real-world comparative effects of slow-release oral morphine vs. methadone on healthcare use for opioid use disorder: A population-based target trial emulation",
+  "journal": "Addiction (Abingdon, England)",
+  "year": 2026,
+  "doi": "10.1111/add.70543",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:42462164",
   "posted": 1784160000,
   "authors": [
@@ -2897,6 +2911,7 @@
   "key": "pmid:42091091",
   "posted": 1778112000,
   "authors": [
+   "Jeffrey Wong",
    "Chelsea Elwood",
    "Laura Sauvé",
    "Deb Money",
@@ -4198,6 +4213,7 @@
   "key": "pmid:41668266",
   "posted": 1770768000,
   "authors": [
+   "Jeffrey Wong",
    "Laura Sauvé",
    "Deb Money"
   ],
@@ -4388,6 +4404,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 10.9
+ },
+ {
+  "key": "pmid:41589327",
+  "posted": 1769472000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1177/02698811251409147",
+  "title": "Drug harms in Canada: A multi-criteria decision analysis",
+  "journal": "Journal of psychopharmacology (Oxford, England)",
+  "year": 2026,
+  "doi": "10.1177/02698811251409147",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41576705",
@@ -6418,6 +6447,19 @@
   "last": "Patrick Tang"
  },
  {
+  "key": "pmid:40874578",
+  "posted": 1756512000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1177/07067437251367180",
+  "title": "Concordance Between Urine Drug Screening and Self-Reported Use in the Context of a Pragmatic Randomized-Controlled Trial in People with Prescription-Type Opioid Use Disorder: Concordance entre le dépistage de drogues dans l'urine et l'usage autodéclaré dans le contexte d'un essai pragmatique contrôlé à répartition aléatoire chez des personnes présentant un trouble lié à l'usage d'opioïdes vendus sur ordonnance",
+  "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+  "year": 2026,
+  "doi": "10.1177/07067437251367180",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40873027",
   "posted": 1756339200,
   "authors": [
@@ -6651,6 +6693,7 @@
   "key": "pmid:40810506",
   "posted": 1755129600,
   "authors": [
+   "Jeffrey Wong",
    "Laura Sauvé",
    "Deb Money"
   ],
@@ -7682,6 +7725,7 @@
   "key": "pmid:40446841",
   "posted": 1748649600,
   "authors": [
+   "Jeffrey Wong",
    "Chelsea Elwood",
    "Laura Sauvé",
    "Deb Money",
@@ -7767,6 +7811,7 @@
    "Gordon Ritchie",
    "Aleksandra Stefanovic",
    "Colin Lee",
+   "Samuel Chorlton",
    "Nancy Matic",
    "Marc Romney",
    "Chris Lowe"
@@ -8005,6 +8050,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
+ },
+ {
+  "key": "pmid:40328513",
+  "posted": 1746576000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/dar.14075",
+  "title": "Applying a Modified Version of the Prediction of Alcohol Withdrawal Severity Scale in a Canadian Community Withdrawal Management Setting",
+  "journal": "Drug and alcohol review",
+  "year": 2025,
+  "doi": "10.1111/dar.14075",
+  "source": "pubmed"
  },
  {
   "key": "pmid:40326278",
@@ -9992,6 +10050,20 @@
   "last": "Rolando Barrios"
  },
  {
+  "key": "pmid:39614597",
+  "posted": 1732924800,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1177/29767342241298044",
+  "title": "Comparative Effectiveness of Buprenorphine/Naloxone and Methadone on Methamphetamine/Amphetamine Use Among People with Opioid Use Disorder in Canada",
+  "journal": "Substance use & addiction journal",
+  "year": 2025,
+  "doi": "10.1177/29767342241298044",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:39609880",
   "posted": 1732838400,
   "authors": [
@@ -10396,6 +10468,20 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:39452757",
+  "posted": 1729814400,
+  "authors": [
+   "Vanessa Gow-Lee"
+  ],
+  "link": "https://doi.org/10.3390/pathogens13100886",
+  "title": "Outcomes of Invasive Fungal Infections Treated with Isavuconazole: A Retrospective Review",
+  "journal": "Pathogens (Basel, Switzerland)",
+  "year": 2024,
+  "doi": "10.3390/pathogens13100886",
+  "source": "pubmed",
+  "first": "Vanessa Gow-Lee"
+ },
+ {
   "key": "pmid:39435323",
   "posted": 1729555200,
   "authors": [
@@ -10612,6 +10698,20 @@
   "year": 2024,
   "doi": "10.1017/ice.2024.154",
   "source": "pubmed"
+ },
+ {
+  "key": "pmid:39394672",
+  "posted": 1728691200,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1177/29767342241279167",
+  "title": "Redesigning a Stopped Clinical Trial as an Emulated Trial Using Real-World Data to Explore the Effectiveness of Slow-Release Oral Morphine as a Treatment for Opioid Use Disorder",
+  "journal": "Substance use & addiction journal",
+  "year": 2025,
+  "doi": "10.1177/29767342241279167",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
  },
  {
   "key": "pmid:39386278",
@@ -10997,6 +11097,7 @@
   "key": "pmid:39254054",
   "posted": 1725926400,
   "authors": [
+   "Jeffrey Wong",
    "Chelsea Elwood"
   ],
   "link": "https://doi.org/10.1111/aogs.14964",
@@ -11363,6 +11464,19 @@
   "oa": true,
   "impact": 2.3,
   "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:39127891",
+  "posted": 1723334400,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/ajad.13635",
+  "title": "Opioid agonist treatment outcomes among individuals with a history of nonfatal overdose: Findings from a pragmatic, pan-Canadian, randomized control trial",
+  "journal": "The American journal on addictions",
+  "year": 2025,
+  "doi": "10.1111/ajad.13635",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39116997",
@@ -11981,6 +12095,20 @@
   "impact": 7.1
  },
  {
+  "key": "pmid:38877969",
+  "posted": 1718409600,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/ajad.13619",
+  "title": "Impact of baseline methamphetamine/amphetamine use on discontinuation of methadone and buprenorphine/naloxone among people with prescription-type opioid use disorder in Canada",
+  "journal": "The American journal on addictions",
+  "year": 2024,
+  "doi": "10.1111/ajad.13619",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:38874161",
   "posted": 1718323200,
   "authors": [
@@ -12428,6 +12556,20 @@
   "last": "David Moore"
  },
  {
+  "key": "pmid:38721650",
+  "posted": 1715212800,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/dar.13863",
+  "title": "Characterising methamphetamine/amphetamine use among opioid agonist therapy-seeking adults with prescription-type opioid use disorder in Canada",
+  "journal": "Drug and alcohol review",
+  "year": 2024,
+  "doi": "10.1111/dar.13863",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:38714447",
   "posted": 1715126400,
   "authors": [
@@ -12695,6 +12837,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:38580298",
+  "posted": 1712361600,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1080/15504263.2024.2329267",
+  "title": "Impact of Depressive Symptom Severity on Buprenorphine/Naloxone and Methadone Outcomes in People With Prescription-Type Opioid Use Disorder: Results From a Pragmatic Randomized Controlled Trial",
+  "journal": "Journal of dual diagnosis",
+  "year": 2024,
+  "doi": "10.1080/15504263.2024.2329267",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38575970",
   "posted": 1712275200,
   "authors": [
@@ -12908,6 +13063,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:38506171",
+  "posted": 1710892800,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/hiv.13636",
+  "title": "Sexually transmitted and blood-borne infection risk reduction with methadone and buprenorphine/naloxone among people with prescription-type opioid use disorder: Findings from a Canadian pragmatic randomized trial",
+  "journal": "HIV medicine",
+  "year": 2024,
+  "doi": "10.1111/hiv.13636",
+  "source": "pubmed",
+  "first": "Eugenia Socías"
  },
  {
   "key": "pmid:38500011",
@@ -13796,6 +13965,20 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:38254287",
+  "posted": 1705968000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1177/29767342231222103",
+  "title": "The FASTER-BUP Study, Extended-Release Injectable Buprenorphine for the Treatment of Opioid Use Disorder Among Individuals at High Risk of Overdose: Protocol for an Observational Prospective Study",
+  "journal": "Substance use & addiction journal",
+  "year": 2024,
+  "doi": "10.1177/29767342231222103",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:38246191",
   "posted": 1705881600,
   "authors": [
@@ -14461,6 +14644,19 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:38047694",
+  "posted": 1701648000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1128/spectrum.02979-23",
+  "title": "Targeted amplification-based whole genome sequencing of Monkeypox virus in clinical specimens",
+  "journal": "Microbiology spectrum",
+  "year": 2024,
+  "doi": "10.1128/spectrum.02979-23",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38035132",
   "posted": 1701302400,
   "authors": [
@@ -15031,7 +15227,8 @@
   "key": "pmid:37867395",
   "posted": 1698019200,
   "authors": [
-   "Mark Hull"
+   "Mark Hull",
+   "David Moore"
   ],
   "link": "https://doi.org/10.1080/10826084.2023.2269577",
   "title": "Attitudes of Gay, Bisexual, and Other Men Who Have Sex with Men (GBM) toward Their Use of Amphetamine-Type Stimulants and Relation to Reducing Use in Three Canadian Cities",
@@ -15128,6 +15325,7 @@
   "authors": [
    "Michael Hawkes",
    "Alastair McAlpine",
+   "Ahmed Almadani",
    "Jocelyn Srigley"
   ],
   "link": "https://doi.org/10.3171/2023.8.PEDS23348",
@@ -15695,6 +15893,20 @@
   "impact": 4.0
  },
  {
+  "key": "pmid:37697811",
+  "posted": 1694476800,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1177/07067437231194385",
+  "title": "The Association Between Self-Reported Anxiety and Retention in Opioid Agonist Therapy: Findings From a Canadian Pragmatic Trial",
+  "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+  "year": 2024,
+  "doi": "10.1177/07067437231194385",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:37687382",
   "posted": 1694217600,
   "authors": [
@@ -15969,6 +16181,7 @@
   "key": "pmid:37564927",
   "posted": 1691712000,
   "authors": [
+   "Ahmed Almadani",
    "Alastair McAlpine",
    "Jocelyn Srigley",
    "Michael Hawkes"
@@ -16189,6 +16402,20 @@
   "doi": "10.7759/cureus.40854",
   "source": "pubmed",
   "last": "Shivanjali Shankaran"
+ },
+ {
+  "key": "pmid:37488683",
+  "posted": 1690243200,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/add.16273",
+  "title": "Using a cascade of care framework to identify gaps in access to medications for alcohol use disorder in British Columbia, Canada",
+  "journal": "Addiction (Abingdon, England)",
+  "year": 2023,
+  "doi": "10.1111/add.16273",
+  "source": "pubmed",
+  "first": "Eugenia Socías"
  },
  {
   "key": "pmid:37483960",
@@ -17757,6 +17984,19 @@
   "impact": 2.6
  },
  {
+  "key": "pmid:37027087",
+  "posted": 1680912000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1007/s11136-023-03381-6",
+  "title": "Sensitivity to change of generic preference-based instruments (EQ-5D-3L, EQ-5D-5L, and HUI3) in the context of treatment for people with prescription-type opioid use disorder in Canada",
+  "journal": "Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation",
+  "year": 2023,
+  "doi": "10.1007/s11136-023-03381-6",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37019076",
   "posted": 1680739200,
   "authors": [
@@ -17906,6 +18146,19 @@
   "journal": "Analytical chemistry",
   "year": 2023,
   "doi": "10.1021/acs.analchem.2c04630",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:37001172",
+  "posted": 1680307200,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1089/can.2023.0031",
+  "title": "Implications of Cannabis Legalization on Substance-Related Benefits and Harms for People Who Use Opioids: A Canadian Perspective",
+  "journal": "Cannabis and cannabinoid research",
+  "year": 2023,
+  "doi": "10.1089/can.2023.0031",
   "source": "pubmed"
  },
  {
@@ -19864,6 +20117,19 @@
   "oa": true,
   "impact": 5.2,
   "last": "William Connors"
+ },
+ {
+  "key": "pmid:36423900",
+  "posted": 1669334400,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/dar.13580",
+  "title": "Examining fentanyl and its analogues in the unregulated drug supply of British Columbia, Canada using drug checking technologies",
+  "journal": "Drug and alcohol review",
+  "year": 2023,
+  "doi": "10.1111/dar.13580",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36409090",
@@ -22100,6 +22366,7 @@
   "key": "pmid:35759650",
   "posted": 1656374400,
   "authors": [
+   "David Moore",
    "Mark Hull"
   ],
   "link": "https://doi.org/10.1080/00918369.2022.2089075",
@@ -22214,6 +22481,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.0
+ },
+ {
+  "key": "pmid:35712892",
+  "posted": 1655510400,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/add.15954",
+  "title": "Impact of fentanyl use on initiation and discontinuation of methadone and buprenorphine/naloxone among people with prescription-type opioid use disorder: secondary analysis of a Canadian treatment trial",
+  "journal": "Addiction (Abingdon, England)",
+  "year": 2022,
+  "doi": "10.1111/add.15954",
+  "source": "pubmed",
+  "first": "Eugenia Socías"
  },
  {
   "key": "pmid:35709239",
@@ -22394,6 +22675,20 @@
   "first": "Victoria Weaver"
  },
  {
+  "key": "pmid:35661297",
+  "posted": 1654560000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/add.15973",
+  "title": "Challenges and opportunities for further research involving the cannabis-to-opioid use transition",
+  "journal": "Addiction (Abingdon, England)",
+  "year": 2022,
+  "doi": "10.1111/add.15973",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:35654888",
   "posted": 1654214400,
   "authors": [
@@ -22422,6 +22717,20 @@
   "impact": 24.8
  },
  {
+  "key": "pmid:35647886",
+  "posted": 1654128000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1089/can.2021.0229",
+  "title": "Use of Cannabis as a Harm Reduction Strategy Among People Who Use Drugs: A Cohort Study",
+  "journal": "Cannabis and cannabinoid research",
+  "year": 2023,
+  "doi": "10.1089/can.2021.0229",
+  "source": "pubmed",
+  "last": "Eugenia Socías"
+ },
+ {
   "key": "pmid:35641850",
   "posted": 1654041600,
   "authors": [
@@ -22442,6 +22751,7 @@
   "posted": 1654041600,
   "authors": [
    "Alastair McAlpine",
+   "Ahmed Almadani",
    "Jocelyn Srigley",
    "Michael Hawkes"
   ],
@@ -23278,6 +23588,7 @@
   "posted": 1649376000,
   "authors": [
    "Alastair McAlpine",
+   "Ahmed Almadani",
    "Jocelyn Srigley",
    "Michael Hawkes"
   ],
@@ -24375,6 +24686,19 @@
   "impact": 4.6
  },
  {
+  "key": "pmid:35080470",
+  "posted": 1643241600,
+  "authors": [
+   "Manish Sadarangani"
+  ],
+  "link": "https://doi.org/10.1128/msphere.00674-21",
+  "title": "Human B Cell Responses to Dominant and Subdominant Antigens Induced by a Meningococcal Outer Membrane Vesicle Vaccine in a Phase I Trial",
+  "journal": "mSphere",
+  "year": 2022,
+  "doi": "10.1128/msphere.00674-21",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35074019",
   "posted": 1643155200,
   "authors": [
@@ -24608,6 +24932,20 @@
   "doi": "10.1128/mbio.03789-21",
   "source": "pubmed",
   "first": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:35039354",
+  "posted": 1642550400,
+  "authors": [
+   "Samuel Harder"
+  ],
+  "link": "https://doi.org/10.1136/bcr-2021-245853",
+  "title": "Disseminated cutaneous Mycobacterium haemophilum infection in a patient on infliximab for rheumatoid arthritis",
+  "journal": "BMJ case reports",
+  "year": 2022,
+  "doi": "10.1136/bcr-2021-245853",
+  "source": "pubmed",
+  "first": "Samuel Harder"
  },
  {
   "key": "pmid:35033333",
@@ -27314,6 +27652,20 @@
   "first": "Laura Sauvé"
  },
  {
+  "key": "pmid:34328649",
+  "posted": 1627689600,
+  "authors": [
+   "Vanessa Gow-Lee"
+  ],
+  "link": "https://doi.org/10.1111/tid.13701",
+  "title": "Fatal recurrent disseminated Lomentospora prolificans infection during autologous hematopoietic stem cell transplantation: A case report and review, and discussion on the importance of prolonged neutropenia",
+  "journal": "Transplant infectious disease : an official journal of the Transplantation Society",
+  "year": 2021,
+  "doi": "10.1111/tid.13701",
+  "source": "pubmed",
+  "first": "Vanessa Gow-Lee"
+ },
+ {
   "key": "pmid:34305922",
   "posted": 1627344000,
   "authors": [
@@ -27588,6 +27940,7 @@
   "key": "pmid:34250191",
   "posted": 1626134400,
   "authors": [
+   "Elizabeth King",
    "Victoria Weaver",
    "Mary Kestler"
   ],
@@ -29575,6 +29928,20 @@
   "impact": 1.2
  },
  {
+  "key": "pmid:33730434",
+  "posted": 1616025600,
+  "authors": [
+   "David Moore"
+  ],
+  "link": "https://doi.org/10.1111/hiv.13080",
+  "title": "Gender disparities operate in opposite directions for hospitalizations and mortality among individuals receiving long-term ART in rural Uganda",
+  "journal": "HIV medicine",
+  "year": 2021,
+  "doi": "10.1111/hiv.13080",
+  "source": "pubmed",
+  "last": "David Moore"
+ },
+ {
   "key": "pmid:33723509",
   "posted": 1615939200,
   "authors": [
@@ -30964,6 +31331,20 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:33282015",
+  "posted": 1607385600,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.1177/1715163520958021",
+  "title": "There should only be one most responsible provider",
+  "journal": "Canadian pharmacists journal : CPJ = Revue des pharmaciens du Canada : RPC",
+  "year": 2020,
+  "doi": "10.1177/1715163520958021",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
   "key": "pmid:33272875",
   "posted": 1607126400,
   "authors": [
@@ -31298,6 +31679,20 @@
   "oa": true,
   "impact": 6.7,
   "last": "Daniel Leung"
+ },
+ {
+  "key": "pmid:33151601",
+  "posted": 1604620800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1111/hiv.13012",
+  "title": "Endothelial activation is associated with intestinal epithelial injury, systemic inflammation and treatment regimen in children living with vertically acquired HIV-1 infection",
+  "journal": "HIV medicine",
+  "year": 2021,
+  "doi": "10.1111/hiv.13012",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:33139423",
@@ -33440,6 +33835,20 @@
   "first": "Catherine Hogan"
  },
  {
+  "key": "pmid:32438453",
+  "posted": 1590105600,
+  "authors": [
+   "Mary Kestler"
+  ],
+  "link": "https://doi.org/10.1111/medu.14254",
+  "title": "Integrating a COVID-19 volunteer response into a Year-3 md curriculum",
+  "journal": "Medical education",
+  "year": 2020,
+  "doi": "10.1111/medu.14254",
+  "source": "pubmed",
+  "last": "Mary Kestler"
+ },
+ {
   "key": "pmid:32430309",
   "posted": 1590019200,
   "authors": [
@@ -33890,6 +34299,20 @@
   "impact": 4.1
  },
  {
+  "key": "pmid:32275415",
+  "posted": 1586563200,
+  "authors": [
+   "Yossaf Av-Gay"
+  ],
+  "link": "https://doi.org/10.1021/acs.jmedchem.0c00003",
+  "title": "MymA Bioactivated Thioalkylbenzoxazole Prodrug Family Active against Mycobacterium tuberculosis",
+  "journal": "Journal of medicinal chemistry",
+  "year": 2020,
+  "doi": "10.1021/acs.jmedchem.0c00003",
+  "source": "pubmed",
+  "last": "Yossaf Av-Gay"
+ },
+ {
   "key": "pmid:32271655",
   "posted": 1586476800,
   "authors": [
@@ -34216,6 +34639,20 @@
   "year": 2020,
   "doi": "10.1016/j.jogc.2019.11.072",
   "source": "pubmed"
+ },
+ {
+  "key": "pmid:32168418",
+  "posted": 1584144000,
+  "authors": [
+   "Melanie Murray"
+  ],
+  "link": "https://doi.org/10.1111/hiv.12843",
+  "title": "Rate of dyslipidemia higher among women living with HIV: A comparison of metabolic and cardiovascular health in a cohort to study aging in HIV",
+  "journal": "HIV medicine",
+  "year": 2020,
+  "doi": "10.1111/hiv.12843",
+  "source": "pubmed",
+  "last": "Melanie Murray"
  },
  {
   "key": "pmid:32153798",
@@ -34945,6 +35382,19 @@
   "oa": false,
   "impact": 2.5,
   "first": "Elizabeth King"
+ },
+ {
+  "key": "pmid:31899565",
+  "posted": 1578096000,
+  "authors": [
+   "Eugenia Socías"
+  ],
+  "link": "https://doi.org/10.1111/add.14947",
+  "title": "The cascade of care for opioid use disorder: a retrospective study in British Columbia, Canada",
+  "journal": "Addiction (Abingdon, England)",
+  "year": 2020,
+  "doi": "10.1111/add.14947",
+  "source": "pubmed"
  },
  {
   "key": "pmid:31895145",
