@@ -342,9 +342,9 @@
   "key": "pmid:43119333",
   "posted": 1796083200,
   "authors": [
+   "Tetiana Povshedna",
    "Elizabeth King",
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.2196/98305",
   "title": "Combining Community Engagement and AI-Assisted Translation for Health Research Materials: Tutorial From a Community-Engaged HIV Study",
@@ -739,11 +739,11 @@
   "key": "pmid:43017695",
   "posted": 1794441600,
   "authors": [
+   "Othman Alhekail",
    "Sara Belga",
    "Lisa Li",
    "Victoria Weaver",
-   "Shaqil Peermohamed",
-   "Othman Alhekail"
+   "Shaqil Peermohamed"
   ],
   "link": "https://doi.org/10.3138/jammi-2026-0011",
   "title": "Successful voriconazole therapy after itraconazole hypersensitivity in cutaneous blastomycosis",
@@ -824,11 +824,11 @@
   "key": "pmid:42979070",
   "posted": 1793750400,
   "authors": [
+   "Cole Schonhofer",
    "Shaqil Peermohamed",
    "Claudine Desruisseaux",
    "Marthe Charles",
-   "Suefay Liu",
-   "Cole Schonhofer"
+   "Suefay Liu"
   ],
   "link": "https://doi.org/10.1128/asmcr.00116-26",
   "title": "Verruconis gallopava pulmonary infection in a patient with Cushing's syndrome",
@@ -1087,6 +1087,7 @@
   "key": "pmid:42872194",
   "posted": 1791936000,
   "authors": [
+   "Emma Finlayson-Trick",
    "Aleksandra Stefanovic",
    "Michael Payne",
    "Gordon Ritchie",
@@ -1095,8 +1096,7 @@
    "Victor Leung",
    "Marc Romney",
    "Chris Lowe",
-   "Patrick Tang",
-   "Emma Finlayson-Trick"
+   "Patrick Tang"
   ],
   "link": "https://doi.org/10.1093/ofid/ofag654",
   "title": "Hypervirulent Klebsiella pneumoniae Infections in Vancouver, Canada: A Clinical, Microbiological, and Genetic Retrospective Investigation",
@@ -1807,10 +1807,10 @@
   "key": "pmid:42570302",
   "posted": 1786147200,
   "authors": [
+   "Yi Zhen Jia",
    "Jen Grant",
    "Victor Leung",
-   "William Connors",
-   "Yi Zhen Jia"
+   "William Connors"
   ],
   "link": "https://doi.org/10.1093/jtm/taag074",
   "title": "Cluster of genomically linked Mycobacterium abscessus infections following hair transplantation in Turkey",
@@ -1826,11 +1826,11 @@
   "key": "pmid:42527336",
   "posted": 1785369600,
   "authors": [
-   "Calvin Lo",
-   "Hasan Hamze",
-   "Muhammad Morshed",
    "Cole Schonhofer",
-   "Alan Gou"
+   "Calvin Lo",
+   "Alan Gou",
+   "Hasan Hamze",
+   "Muhammad Morshed"
   ],
   "link": "https://doi.org/10.46747/cfp.720708451",
   "title": "Update on Lyme disease diagnostic approaches and protocols in Canada: Overview of existing testing strategies and limitations",
@@ -2863,9 +2863,9 @@
   "key": "pmid:42094854",
   "posted": 1778112000,
   "authors": [
+   "Cole Schonhofer",
    "Jollee Fung",
-   "Natasha Press",
-   "Cole Schonhofer"
+   "Natasha Press"
   ],
   "link": "https://doi.org/10.1099/acmi.0.001160.v3",
   "title": "Reactive infectious mucocutaneous eruption secondary to Chlamydia pneumoniae infection in a 19-year-old: a case report",
@@ -3178,12 +3178,12 @@
   "key": "pmid:42007693",
   "posted": 1776643200,
   "authors": [
+   "Genevieve Amaral",
+   "Abdulrahman Almodahka",
    "Dave Goldfarb",
    "Jocelyn Srigley",
    "Jonathan Gubbay",
-   "Miguel Imperial",
-   "Genevieve Amaral",
-   "Abdulrahman Almodahka"
+   "Miguel Imperial"
   ],
   "link": "https://doi.org/10.1128/spectrum.03703-25",
   "title": "Performance of the Xpert Xpress Strep A for detection of Streptococcus pyogenes from pediatric pleural fluids",
@@ -3199,10 +3199,10 @@
   "posted": 1776643200,
   "authors": [
    "Calvin Lo",
+   "Genevieve Amaral",
    "Hasan Hamze",
    "Jen Grant",
-   "Victor Yuen",
-   "Genevieve Amaral"
+   "Victor Yuen"
   ],
   "link": "https://doi.org/10.1099/acmi.0.001122.v3",
   "title": "Antimicrobial susceptibility and distribution trends among inducible AmpC-producing Enterobacterales at a regional health authority in British Columbia: a 5-year retrospective review",
@@ -3234,10 +3234,10 @@
   "key": "pmid:41986254",
   "posted": 1776297600,
   "authors": [
-   "Jonathan Gubbay",
    "Miguel Imperial",
    "Muhammad Morshed",
    "Dave Goldfarb",
+   "Jonathan Gubbay",
    "Catherine Hogan",
    "Jennifer Tam"
   ],
@@ -3328,8 +3328,8 @@
   "key": "pmid:41950243",
   "posted": 1775606400,
   "authors": [
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Tetiana Povshedna",
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1371/journal.pone.0346489",
   "title": "Concordance between self-report and six commonly used clinical estimates or serological measures: Insights from a Canadian healthy aging study",
@@ -4628,6 +4628,7 @@
   "key": "pmid:41451988",
   "posted": 1766707200,
   "authors": [
+   "Emma Finlayson-Trick",
    "Heather Glassman",
    "Jasmine Ahmed-Bentley",
    "Claudine Desruisseaux",
@@ -4635,8 +4636,7 @@
    "Suefay Liu",
    "Jennifer Tat",
    "Anthony Lieu",
-   "Marthe Charles",
-   "Emma Finlayson-Trick"
+   "Marthe Charles"
   ],
   "link": "https://doi.org/10.1128/spectrum.02511-25",
   "title": "Evaluation of the Bruker MALDI Biotyper (MBT) subtyping module for detection of Klebsiella pneumoniae carbapenemase (KPC) in Enterobacterales in a Canadian clinical microbiology laboratory",
@@ -5110,9 +5110,9 @@
   "key": "pmid:41310963",
   "posted": 1764288000,
   "authors": [
+   "Tetiana Povshedna",
    "Melanie Murray",
-   "Elizabeth King",
-   "Tetiana Povshedna"
+   "Elizabeth King"
   ],
   "link": "https://doi.org/10.1080/09540121.2025.2588379",
   "title": "Delivery of the women-centred HIV care model in Canadian HIV clinics: an environmental scan",
@@ -5682,12 +5682,12 @@
   "key": "pmid:41086543",
   "posted": 1760486400,
   "authors": [
+   "Cole Schonhofer",
    "Calvin Lo",
    "Nancy Matic",
    "Chris Lowe",
    "Sara Belga",
-   "Alissa Wright",
-   "Cole Schonhofer"
+   "Alissa Wright"
   ],
   "link": "https://doi.org/10.1016/j.jcv.2025.105879",
   "title": "Utility of cytomegalovirus (CMV) qualitative polymerase chain reaction from gastrointestinal biopsies in diagnosis of CMV gastrointestinal disease: A 10-year retrospective study",
@@ -6611,6 +6611,7 @@
   "key": "pmid:40753700",
   "posted": 1754265600,
   "authors": [
+   "Genevieve Amaral",
    "Calvin Lo",
    "Gordon Ritchie",
    "Chris Lowe",
@@ -6619,8 +6620,7 @@
    "Michael Payne",
    "Linda Hoang",
    "Samuel Chorlton",
-   "Aleksandra Stefanovic",
-   "Genevieve Amaral"
+   "Aleksandra Stefanovic"
   ],
   "link": "https://doi.org/10.1016/j.diagmicrobio.2025.117034",
   "title": "Evaluation of the NG-Test® CTX-M MULTI lateral flow immunoassay and genomic discovery of a blaCTX-M-27 variant with a premature stop codon",
@@ -7377,8 +7377,8 @@
   "key": "pmid:40496886",
   "posted": 1749600000,
   "authors": [
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Tetiana Povshedna",
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1016/j.eclinm.2025.103246",
   "title": "Sex differences in discontinuations due to side effects of second-generation integrase strand transfer inhibitors: a systematic review and meta-analysis",
@@ -7438,14 +7438,14 @@
   "key": "pmid:40476851",
   "posted": 1749168000,
   "authors": [
+   "Cole Schonhofer",
    "Chris Lowe",
    "Michael Payne",
    "Nancy Matic",
    "Victor Leung",
    "Marc Romney",
    "Patrick Tang",
-   "Aleksandra Stefanovic",
-   "Cole Schonhofer"
+   "Aleksandra Stefanovic"
   ],
   "link": "https://doi.org/10.1099/jmm.0.002022",
   "title": "Xpert MTB/RIF Ultra performance on bronchial specimens in diagnosing pulmonary tuberculosis in Vancouver, Canada",
@@ -7887,9 +7887,9 @@
   "key": "pmid:40326278",
   "posted": 1746489600,
   "authors": [
+   "Tetiana Povshedna",
    "Elizabeth King",
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1111/hiv.70035",
   "title": "Self-reported HIV viral load is reliable and not affected by adverse lived experiences of women living with HIV in British Columbia",
@@ -8050,9 +8050,9 @@
   "posted": 1745539200,
   "authors": [
    "Calvin Lo",
+   "Cole Schonhofer",
    "Kevin Afra",
-   "Shazia Masud",
-   "Cole Schonhofer"
+   "Shazia Masud"
   ],
   "link": "https://doi.org/10.3390/tropicalmed10040108",
   "title": "Current Antimicrobial Susceptibility Trends and Clinical Outcomes of Typhoidal Salmonella in a Large Health Authority in British Columbia, Canada",
@@ -8410,8 +8410,8 @@
   "posted": 1742947200,
   "authors": [
    "Calvin Lo",
-   "William Bowie",
-   "Cole Schonhofer"
+   "Cole Schonhofer",
+   "William Bowie"
   ],
   "link": "https://doi.org/10.1099/acmi.0.000901.v3",
   "title": "Isolated Neisseria meningitidis-associated endophthalmitis in an immunocompetent host: case report and literature review",
@@ -9201,8 +9201,8 @@
   "key": "pmid:39890757",
   "posted": 1738368000,
   "authors": [
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Tetiana Povshedna",
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1007/s10461-025-04644-8",
   "title": "Chronic Pain, Mental Health, and Sense of Purpose in Life Among Women Living with HIV Compared to HIV-Negative Women in the British Columbia CARMA-CHIWOS Collaboration (BCC3) Study",
@@ -9738,10 +9738,10 @@
   "posted": 1734393600,
   "authors": [
    "Calvin Lo",
+   "Cole Schonhofer",
    "Shazia Masud",
    "Patrick Wong",
-   "Michael Chapman",
-   "Cole Schonhofer"
+   "Michael Chapman"
   ],
   "link": "https://doi.org/10.1099/acmi.0.000881.v3",
   "title": "Erysipelothrix rhusiopathiae-associated bloodstream infection in a patient with systemic lupus erythematosus: a case report and literature review",
@@ -12268,11 +12268,11 @@
   "key": "pmid:38720646",
   "posted": 1715212800,
   "authors": [
+   "Emma Finlayson-Trick",
    "Kate Salters",
    "Julio Montaner",
    "Rolando Barrios",
-   "David Moore",
-   "Emma Finlayson-Trick"
+   "David Moore"
   ],
   "link": "https://doi.org/10.1111/hiv.13654",
   "title": "Access to care and impact on HIV treatment interruptions during the COVID-19 pandemic among people living with HIV in British Columbia",
@@ -13727,8 +13727,8 @@
   "key": "pmid:38250285",
   "posted": 1705881600,
   "authors": [
-   "Jen Grant",
-   "Jeong Min Kim"
+   "Jeong Min Kim",
+   "Jen Grant"
   ],
   "link": "https://doi.org/10.3138/jammi-2022-0031",
   "title": "A retrospective review of empiric acyclovir prescribing practices for suspected viral central nervous system infections: A single-centre study",
@@ -14969,10 +14969,10 @@
   "key": "pmid:37856380",
   "posted": 1697673600,
   "authors": [
-   "Alastair McAlpine",
-   "Jocelyn Srigley",
    "Michael Hawkes",
-   "Ahmed Almadani"
+   "Alastair McAlpine",
+   "Ahmed Almadani",
+   "Jocelyn Srigley"
   ],
   "link": "https://doi.org/10.3171/2023.8.PEDS23348",
   "title": "Association of cerebrospinal fluid parameters with treatment and complications among children with cerebrospinal fluid shunt infections: a multicenter study",
@@ -15810,10 +15810,10 @@
   "key": "pmid:37564927",
   "posted": 1691712000,
   "authors": [
+   "Ahmed Almadani",
    "Alastair McAlpine",
    "Jocelyn Srigley",
-   "Michael Hawkes",
-   "Ahmed Almadani"
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1136/wjps-2023-000566",
   "title": "Comparison of pediatric ventriculo-peritoneal shunt infections arising in antibiotic-impregnated and standard catheters: a multicenter observational study",
@@ -15856,8 +15856,8 @@
   "key": "pmid:37547855",
   "posted": 1691366400,
   "authors": [
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Tetiana Povshedna",
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1093/ofid/ofad350",
   "title": "Global Prevalence of Chronic Pain in Women with HIV: A Systematic Review and Meta-analysis",
@@ -17187,8 +17187,8 @@
   "key": "pmid:37199608",
   "posted": 1684368000,
   "authors": [
-   "Dave Goldfarb",
-   "Emma Finlayson-Trick"
+   "Emma Finlayson-Trick",
+   "Dave Goldfarb"
   ],
   "link": "https://doi.org/10.1128/spectrum.05273-22",
   "title": "The Effect of Oral Iron Supplementation on Gut Microbial Composition: a Secondary Analysis of a Double-Blind, Randomized Controlled Trial among Cambodian Women of Reproductive Age",
@@ -18264,8 +18264,8 @@
   "key": "pmid:36825901",
   "posted": 1677283200,
   "authors": [
-   "Ted Steiner",
-   "Cole Schonhofer"
+   "Cole Schonhofer",
+   "Ted Steiner"
   ],
   "link": "https://doi.org/10.1111/imcb.12636",
   "title": "T-cell activation-induced marker assays in health and disease",
@@ -18537,8 +18537,8 @@
   "key": "pmid:36729117",
   "posted": 1675382400,
   "authors": [
-   "Agatha Jassem",
-   "Jonathan Gubbay"
+   "Jonathan Gubbay",
+   "Agatha Jassem"
   ],
   "link": "https://doi.org/10.2807/1560-7917.ES.2023.28.5.2300043",
   "title": "Vaccine effectiveness estimates from an early-season influenza A(H3N2) epidemic, including unique genetic diversity with reassortment, Canada, 2022/23",
@@ -20621,8 +20621,8 @@
   "key": "pmid:36148674",
   "posted": 1663977600,
   "authors": [
-   "Agatha Jassem",
-   "Jonathan Gubbay"
+   "Jonathan Gubbay",
+   "Agatha Jassem"
   ],
   "link": "https://doi.org/10.2807/1560-7917.ES.2022.27.38.2200720",
   "title": "Influenza vaccine effectiveness against A(H3N2) during the delayed 2021/22 epidemic in Canada",
@@ -21463,8 +21463,8 @@
   "key": "pmid:35879995",
   "posted": 1658880000,
   "authors": [
-   "Muhammad Morshed",
-   "Patrick Tang"
+   "Patrick Tang",
+   "Muhammad Morshed"
   ],
   "link": "https://doi.org/10.1038/s43856-022-00127-2",
   "title": "A diagnostic classifier for gene expression-based identification of early Lyme disease",
@@ -22171,9 +22171,9 @@
   "posted": 1654041600,
   "authors": [
    "Alastair McAlpine",
+   "Ahmed Almadani",
    "Jocelyn Srigley",
-   "Michael Hawkes",
-   "Ahmed Almadani"
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1093/jpids/piac037",
   "title": "Duration of Antibiotic Therapy and Timing of Shunt Reimplantation in Pediatric CSF Shunt Infections: A Retrospective Multicenter Case Series",
@@ -22548,10 +22548,10 @@
   "authors": [
    "Chelsea Elwood",
    "Deb Money",
-   "Julie van Schalkwyk",
    "Manish Sadarangani",
    "Laura Sauvé",
-   "Ashley Roberts"
+   "Ashley Roberts",
+   "Julie van Schalkwyk"
   ],
   "link": "https://doi.org/10.1001/jama.2022.5906",
   "title": "Association of SARS-CoV-2 Infection During Pregnancy With Maternal and Perinatal Outcomes",
@@ -22982,9 +22982,9 @@
   "posted": 1649376000,
   "authors": [
    "Alastair McAlpine",
+   "Ahmed Almadani",
    "Jocelyn Srigley",
-   "Michael Hawkes",
-   "Ahmed Almadani"
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1097/INF.0000000000003513",
   "title": "Cerebrospinal Fluid Shunt Infections: A Multicenter Pediatric Study",
@@ -24087,8 +24087,8 @@
   "key": "pmid:35064852",
   "posted": 1642896000,
   "authors": [
-   "Rolando Barrios",
-   "Eugenia Socías"
+   "Eugenia Socías",
+   "Rolando Barrios"
   ],
   "link": "https://doi.org/10.1007/s10461-021-03524-1",
   "title": "Periods of Homelessness Linked to Higher VACS Index Among HIV-Positive People Who Use Drugs",
@@ -26848,8 +26848,8 @@
   "authors": [
    "Chelsea Elwood",
    "Elizabeth King",
-   "Melanie Murray",
-   "Tetiana Povshedna"
+   "Tetiana Povshedna",
+   "Melanie Murray"
   ],
   "link": "https://doi.org/10.1136/bmjopen-2020-046558",
   "title": "British Columbia CARMA-CHIWOS Collaboration (BCC3): protocol for a community-collaborative cohort study examining healthy ageing with and for women living with HIV",
@@ -28043,9 +28043,9 @@
   "key": "pmid:34035663",
   "posted": 1622073600,
   "authors": [
+   "Jonathan Gubbay",
    "Inna Sekirov",
-   "Muhammad Morshed",
-   "Jonathan Gubbay"
+   "Muhammad Morshed"
   ],
   "link": "https://doi.org/10.14745/ccdr.v47i04a01",
   "title": "Practical guidance for clinical laboratories for SARS-CoV-2 serology testing",
@@ -31401,8 +31401,8 @@
   "key": "pmid:32946281",
   "posted": 1600473600,
   "authors": [
-   "Manish Sadarangani",
-   "Adriana Cabrera"
+   "Adriana Cabrera",
+   "Manish Sadarangani"
   ],
   "link": "https://doi.org/10.1513/AnnalsATS.201906-443OC",
   "title": "Epidemiology of Burkholderia Infections in People with Cystic Fibrosis in Canada between 2000 and 2017",
@@ -32310,8 +32310,8 @@
   "key": "pmid:32641704",
   "posted": 1594339200,
   "authors": [
-   "Peter Tilley",
-   "Patrick Tang"
+   "Patrick Tang",
+   "Peter Tilley"
   ],
   "link": "https://doi.org/10.1038/s41598-020-68159-z",
   "title": "A metagenomics-based diagnostic approach for central nervous system infections in hospital acute care setting",
@@ -32607,8 +32607,8 @@
   "posted": 1592438400,
   "authors": [
    "Agatha Jassem",
-   "Natalie Prystajecky",
-   "Patrick Tang"
+   "Patrick Tang",
+   "Natalie Prystajecky"
   ],
   "link": "https://doi.org/10.3389/fvets.2020.00301",
   "title": "Extraction and Detection of Avian Influenza Virus From Wetland Sediment Using Enrichment-Based Targeted Resequencing",
@@ -33019,8 +33019,8 @@
   "key": "pmid:32442261",
   "posted": 1590192000,
   "authors": [
-   "Agatha Jassem",
-   "Jonathan Gubbay"
+   "Jonathan Gubbay",
+   "Agatha Jassem"
   ],
   "link": "https://doi.org/10.1093/cid/ciaa626",
   "title": "Influenza Vaccine Does Not Increase the Risk of Coronavirus or Other Noninfluenza Respiratory Viruses: Retrospective Analysis From Canada, 2010-2011 to 2016-2017",
@@ -33203,8 +33203,8 @@
   "key": "pmid:32405254",
   "posted": 1589500800,
   "authors": [
-   "Natalie Prystajecky",
-   "Jonathan Gubbay"
+   "Jonathan Gubbay",
+   "Natalie Prystajecky"
   ],
   "link": "https://doi.org/10.1016/j.jcv.2020.104433",
   "title": "Real-time PCR-based SARS-CoV-2 detection in Canadian laboratories",
@@ -34074,8 +34074,8 @@
   "key": "pmid:32098644",
   "posted": 1582761600,
   "authors": [
-   "Agatha Jassem",
-   "Jonathan Gubbay"
+   "Jonathan Gubbay",
+   "Agatha Jassem"
   ],
   "link": "https://doi.org/10.2807/1560-7917.ES.2020.25.7.2000103",
   "title": "Interim estimates of 2019/20 vaccine effectiveness during early-season co-circulation of influenza A and B viruses, Canada, February 2020",
@@ -34269,8 +34269,8 @@
   "key": "pmid:32026249",
   "posted": 1581033600,
   "authors": [
-   "Julio Montaner",
-   "Eugenia Socías"
+   "Eugenia Socías",
+   "Julio Montaner"
   ],
   "link": "https://doi.org/10.1007/s10461-020-02781-w",
   "title": "Longitudinal Factors Associated with Used Syringe Lending Among HIV-Positive Antiretroviral Therapy-Naïve People Who Inject Drugs in a Canadian Setting",
@@ -34729,8 +34729,8 @@
   "key": "pmid:31794519",
   "posted": 1575417600,
   "authors": [
-   "Laura Sauvé",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1097/QAD.0000000000002454",
   "title": "Challenges to achieving and maintaining viral suppression among children living with HIV",
@@ -35265,8 +35265,8 @@
   "key": "pmid:30919879",
   "posted": 1553817600,
   "authors": [
-   "Laura Sauvé",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Laura Sauvé"
   ],
   "link": "https://doi.org/10.1093/cid/ciz251",
   "title": "Clinical Correlates of Human Immunodeficiency Virus-1 (HIV-1) DNA and Inducible HIV-1 RNA Reservoirs in Peripheral Blood in Children With Perinatally Acquired HIV-1 Infection With Sustained Virologic Suppression for at Least 5 Years",
