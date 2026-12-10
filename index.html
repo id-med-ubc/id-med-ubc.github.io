@@ -9,8 +9,8 @@
 <meta name="apple-mobile-web-app-title" content="UBC ID/MM Pubs">
 <meta name="description" content="Recent publications by UBC Infectious Diseases and Microbiology authors.">
 <style>
-:root{--bg:#f7f8fa;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e2e5ea;--accent:#002145;--link:#0b5cad;--chip:#eef2f7}
-@media (prefers-color-scheme:dark){:root{--bg:#11151c;--card:#1a1f29;--ink:#e6e9ef;--muted:#9aa3b2;--line:#2b3240;--accent:#9cc3ff;--link:#8ab8ff;--chip:#242b38}}
+:root{--tr-ink:#8a4b00;--tr-bg:#ffedd1;--bg:#f7f8fa;--card:#fff;--ink:#1d2330;--muted:#5d6675;--line:#e2e5ea;--accent:#002145;--link:#0b5cad;--chip:#eef2f7}
+@media (prefers-color-scheme:dark){:root{--bg:#11151c;--card:#1a1f29;--ink:#e6e9ef;--muted:#9aa3b2;--line:#2b3240;--accent:#9cc3ff;--link:#8ab8ff;--chip:#242b38;--tr-ink:#ffc979;--tr-bg:#3d2c12}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 header{background:var(--accent);color:#fff;padding:28px 16px 22px}
@@ -29,6 +29,8 @@ li.year{font-weight:700;color:var(--muted);padding-top:14px;border-top:0}
 .filters label{display:flex;align-items:center;gap:6px;cursor:pointer}
 .filters input{width:18px;height:18px;accent-color:var(--link)}
 .badge{display:inline-block;margin-left:6px;padding:0 6px;border-radius:4px;background:var(--chip);color:var(--muted);font-size:.75rem;font-weight:normal;vertical-align:1px}
+.trainee{display:inline-block;margin-left:8px;padding:0 8px;border-radius:5px;background:var(--tr-bg);color:var(--tr-ink);font-size:inherit;font-weight:700;vertical-align:baseline}
+.tr{color:var(--tr-ink);font-weight:700}
 button.more{margin-top:8px;background:var(--chip);color:var(--link);border:0;border-radius:8px;padding:8px 12px;font-size:.9rem;cursor:pointer}
 section.author{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px;scroll-margin-top:12px}
 section.author h2{margin:0 0 8px;font-size:1.15rem}
@@ -113,7 +115,7 @@ function fillDirs(keep) {
   $("dir").innerHTML = opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
   if (keep && opts.some(([v]) => v === keep)) $("dir").value = keep;
 }
-const who = n => esc(n) + (trainees.has(n) ? " (trainee)" : "");
+const who = n => trainees.has(n) ? `${esc(n)} <span class="tr">(trainee)</span>` : esc(n);
 function item(p, skip) {
   const others = p.authors.filter(x => x !== skip);
   const meta = [p.journal ? `<em>${esc(p.journal)}</em>` : "", p.year || "",
@@ -129,7 +131,7 @@ function section(key, title, list, sub, skip, forceOpen) {
   const initial = Math.max(3, all.filter(p => p.posted >= YEAR_AGO).length);
   const shown = open ? all : all.slice(0, initial);
   const btn = !open && all.length > initial ? `<button class="more" data-k="${esc(key)}">Show all ${plural(all.length, "paper")}</button>` : "";
-  return `<section class="author" id="${slug(key)}"><h2>${esc(title)}${trainees.has(title) ? '<span class="badge">Trainee</span>' : ""}<small>${sub}</small></h2><ul>${shown.map(p => item(p, skip)).join("")}</ul>${btn}</section>`;
+  return `<section class="author" id="${slug(key)}"><h2>${esc(title)}${trainees.has(title) ? '<span class="trainee">Trainee</span>' : ""}<small>${sub}</small></h2><ul>${shown.map(p => item(p, skip)).join("")}</ul>${btn}</section>`;
 }
 function render() {
   const q = $("q").value.trim().toLowerCase(), sort = $("sort").value, desc = $("dir").value === "desc";
@@ -194,7 +196,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "33a4494b64";
+const BUILD = "d4390949de";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
