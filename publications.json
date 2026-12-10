@@ -791,7 +791,8 @@
    "Kate Salters",
    "Silvia Guillemi",
    "Viviane Lima",
-   "Julio Montaner"
+   "Julio Montaner",
+   "David Moore"
   ],
   "link": "https://doi.org/10.1186/s12889-026-28803-1",
   "title": "A cohort study examining factors associated with improvement in mental health symptoms among residents of a low-income neighborhood facing multiple axes of marginalization",
@@ -1744,6 +1745,7 @@
   "key": "pmid:42617038",
   "posted": 1787097600,
   "authors": [
+   "Jen Grant",
    "David Patrick"
   ],
   "link": "https://doi.org/10.1097/JOM.0000000000003865",
@@ -2207,6 +2209,30 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:42366103",
+  "posted": 1782691200,
+  "authors": [
+   "Emma Finlayson-Trick",
+   "Awatif Alenazi",
+   "Yi Zhen Jia",
+   "Gordon Ritchie",
+   "Aleksandra Stefanovic",
+   "Chris Lowe",
+   "Samuel Chorlton",
+   "Nancy Matic",
+   "Victor Leung",
+   "Marc Romney"
+  ],
+  "link": "https://doi.org/10.3201/eid3207.251914",
+  "title": "Phormia regina Fly as Vector for Ignatzschineria spp. Bacteremia in Persons Experiencing Homelessness, Canada, 2025",
+  "journal": "Emerging infectious diseases",
+  "year": 2026,
+  "doi": "10.3201/eid3207.251914",
+  "source": "pubmed",
+  "first": "Emma Finlayson-Trick",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:42363777",
@@ -3329,6 +3355,7 @@
   "posted": 1775606400,
   "authors": [
    "Tetiana Povshedna",
+   "Elizabeth King",
    "Melanie Murray"
   ],
   "link": "https://doi.org/10.1371/journal.pone.0346489",
@@ -3432,6 +3459,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.1
+ },
+ {
+  "key": "pmid:41924395",
+  "posted": 1775088000,
+  "authors": [
+   "Jen Grant"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v52i0102a05",
+  "title": "Invasive pneumococcal disease surveillance in Canada, 2023",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2026,
+  "doi": "10.14745/ccdr.v52i0102a05",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41910264",
@@ -4375,6 +4415,21 @@
   "last": "Troy Grennan"
  },
  {
+  "key": "pmid:41572366",
+  "posted": 1769126400,
+  "authors": [
+   "Colin Lee",
+   "Victor Leung"
+  ],
+  "link": "https://doi.org/10.1186/s13054-025-05820-x",
+  "title": "Reconsidering vancomycin trough targets in critically-ill patients",
+  "journal": "Critical care (London, England)",
+  "year": 2026,
+  "doi": "10.1186/s13054-025-05820-x",
+  "source": "pubmed",
+  "last": "Victor Leung"
+ },
+ {
   "key": "pmid:41559518",
   "posted": 1768953600,
   "authors": [
@@ -5095,7 +5150,9 @@
   "authors": [
    "Rolando Barrios",
    "Julio Montaner",
-   "Kate Salters"
+   "Kate Salters",
+   "Richard Lester",
+   "David Moore"
   ],
   "link": "https://doi.org/10.2196/68561",
   "title": "Evaluation of a Pilot mHealth Intervention to Engage Primary Care Clients at an Urban Clinic Serving Marginalized Populations: Mixed-Methods Cohort Study",
@@ -5889,22 +5946,6 @@
   "oa": true,
   "impact": 3.7,
   "last": "Manish Sadarangani"
- },
- {
-  "key": "pmid:41031486",
-  "posted": 1759276800,
-  "authors": [
-   "Chris Lowe"
-  ],
-  "link": "https://doi.org/10.1093/etojnl/vgaf245",
-  "title": "Partitioning of pharmaceuticals and personal care products in secondary wastewater treatment and estimated loadings and potential effects to the receiving environment",
-  "journal": "Environmental toxicology and chemistry",
-  "year": 2025,
-  "doi": "10.1093/etojnl/vgaf245",
-  "source": "pubmed",
-  "oa": false,
-  "impact": 3.8,
-  "last": "Chris Lowe"
  },
  {
   "key": "pmid:41022543",
@@ -7359,6 +7400,19 @@
   "impact": 2.7
  },
  {
+  "key": "pmid:40512348",
+  "posted": 1749772800,
+  "authors": [
+   "David Moore"
+  ],
+  "link": "https://doi.org/10.17269/s41997-025-01068-8",
+  "title": "Responding to the toxic drug crisis: Promising innovations, gaps, and calls to action",
+  "journal": "Canadian journal of public health = Revue canadienne de sante publique",
+  "year": 2025,
+  "doi": "10.17269/s41997-025-01068-8",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40504289",
   "posted": 1749686400,
   "authors": [
@@ -7378,7 +7432,8 @@
   "posted": 1749600000,
   "authors": [
    "Tetiana Povshedna",
-   "Melanie Murray"
+   "Melanie Murray",
+   "Elizabeth King"
   ],
   "link": "https://doi.org/10.1016/j.eclinm.2025.103246",
   "title": "Sex differences in discontinuations due to side effects of second-generation integrase strand transfer inhibitors: a systematic review and meta-analysis",
@@ -7999,21 +8054,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
- },
- {
-  "key": "pmid:40294512",
-  "posted": 1745884800,
-  "authors": [
-   "Chris Lowe"
-  ],
-  "link": "https://doi.org/10.1016/j.marpolbul.2025.118036",
-  "title": "Monitoring marine pollution effects through targeted environmental DNA (eDNA) testing in the Pacific northwest",
-  "journal": "Marine pollution bulletin",
-  "year": 2025,
-  "doi": "10.1016/j.marpolbul.2025.118036",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 6.4
  },
  {
   "key": "pmid:40294943",
@@ -9555,6 +9595,27 @@
   "oa": true,
   "impact": 7.0,
   "last": "Peter Phillips"
+ },
+ {
+  "key": "pmid:39773277",
+  "posted": 1736294400,
+  "authors": [
+   "Chris Lowe",
+   "Gordon Ritchie",
+   "Miguel Imperial",
+   "Nancy Matic",
+   "Aleksandra Stefanovic",
+   "Diana Whellams",
+   "Marc Romney"
+  ],
+  "link": "https://doi.org/10.3201/eid3102.241472",
+  "title": "Diphtheria Toxin-Producing Corynebacterium ramonii in Inner-City Population, Vancouver, British Columbia, Canada, 2019-2023",
+  "journal": "Emerging infectious diseases",
+  "year": 2025,
+  "doi": "10.3201/eid3102.241472",
+  "source": "pubmed",
+  "first": "Chris Lowe",
+  "last": "Marc Romney"
  },
  {
   "key": "pmid:39764437",
@@ -13110,6 +13171,19 @@
   "last": "Inna Sekirov"
  },
  {
+  "key": "pmid:38412464",
+  "posted": 1708992000,
+  "authors": [
+   "David Moore"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001915",
+  "title": "Human Immunodeficiency Virus Treatment Attitudes and Bacterial Sexually Transmitted Infections Among Gay and Bisexual Men",
+  "journal": "Sexually transmitted diseases",
+  "year": 2024,
+  "doi": "10.1097/OLQ.0000000000001915",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38389331",
   "posted": 1708646400,
   "authors": [
@@ -13526,6 +13600,8 @@
   "key": "pmid:38267971",
   "posted": 1706140800,
   "authors": [
+   "Calvin Lo",
+   "Victor Leung",
    "Nancy Matic",
    "Chris Lowe"
   ],
@@ -14090,20 +14166,6 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.9
- },
- {
-  "key": "pmid:38115547",
-  "posted": 1703030400,
-  "authors": [
-   "Patrick Tang"
-  ],
-  "link": "https://doi.org/10.1111/ans.18837",
-  "title": "Impact of COVID-19 on surgical exposure and training for general surgery trainees in Australia: a national audit",
-  "journal": "ANZ journal of surgery",
-  "year": 2024,
-  "doi": "10.1111/ans.18837",
-  "source": "pubmed",
-  "first": "Patrick Tang"
  },
  {
   "key": "pmid:38104090",
@@ -14971,7 +15033,6 @@
   "authors": [
    "Michael Hawkes",
    "Alastair McAlpine",
-   "Ahmed Almadani",
    "Jocelyn Srigley"
   ],
   "link": "https://doi.org/10.3171/2023.8.PEDS23348",
@@ -15419,7 +15480,11 @@
   "key": "pmid:37735805",
   "posted": 1695340800,
   "authors": [
-   "Katherine Plewes"
+   "Calvin Lo",
+   "Katherine Plewes",
+   "Sara Belga",
+   "Jan Hajek",
+   "Muhammad Morshed"
   ],
   "link": "https://doi.org/10.3201/eid2910.230809",
   "title": "Plasmodium knowlesi Infection in Traveler Returning to Canada from the Philippines, 2023",
@@ -15810,7 +15875,6 @@
   "key": "pmid:37564927",
   "posted": 1691712000,
   "authors": [
-   "Ahmed Almadani",
    "Alastair McAlpine",
    "Jocelyn Srigley",
    "Michael Hawkes"
@@ -17083,7 +17147,9 @@
   "key": "pmid:37225177",
   "posted": 1684972800,
   "authors": [
+   "David Moore",
    "Kate Salters",
+   "Richard Lester",
    "Rolando Barrios"
   ],
   "link": "https://doi.org/10.1177/10497323231167829",
@@ -17455,6 +17521,10 @@
   "authors": [
    "Josh Douglas",
    "Chelsea Elwood",
+   "Jen Grant",
+   "Tim Lau",
+   "Colin Lee",
+   "Victor Leung",
    "Allison Mah",
    "Ashley Roberts",
    "Julie van Schalkwyk"
@@ -21576,7 +21646,8 @@
   "key": "pmid:35863836",
   "posted": 1658448000,
   "authors": [
-   "Sara Belga"
+   "Sara Belga",
+   "Victor Leung"
   ],
   "link": "https://doi.org/10.1136/bmjopen-2021-053039",
   "title": "Low-dose trimethoprim-sulfamethoxazole for the treatment of Pneumocystis jirovecii pneumonia (LOW-TMP): protocol for a phase III randomised, placebo-controlled, dose-comparison trial",
@@ -21813,6 +21884,7 @@
   "posted": 1656460800,
   "authors": [
    "Kate Salters",
+   "David Moore",
    "Viviane Lima"
   ],
   "link": "https://doi.org/10.17269/s41997-022-00658-0",
@@ -22171,7 +22243,6 @@
   "posted": 1654041600,
   "authors": [
    "Alastair McAlpine",
-   "Ahmed Almadani",
    "Jocelyn Srigley",
    "Michael Hawkes"
   ],
@@ -22982,7 +23053,6 @@
   "posted": 1649376000,
   "authors": [
    "Alastair McAlpine",
-   "Ahmed Almadani",
    "Jocelyn Srigley",
    "Michael Hawkes"
   ],
@@ -24415,6 +24485,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
+ },
+ {
+  "key": "pmid:34996847",
+  "posted": 1641686400,
+  "authors": [
+   "Jeong Min Kim"
+  ],
+  "link": "https://doi.org/10.1136/thoraxjnl-2020-216497",
+  "title": "High-dose rifamycins in the treatment of TB: a systematic review and meta-analysis",
+  "journal": "Thorax",
+  "year": 2022,
+  "doi": "10.1136/thoraxjnl-2020-216497",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34991473",
@@ -26783,6 +26866,23 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:34388358",
+  "posted": 1628899200,
+  "authors": [
+   "Agatha Jassem",
+   "Marc Romney",
+   "Natalie Prystajecky",
+   "Linda Hoang"
+  ],
+  "link": "https://doi.org/10.3201/eid2711.211190",
+  "title": "Rapid Increase in SARS-CoV-2 P.1 Lineage Leading to Codominance with B.1.1.7 Lineage, British Columbia, Canada, January-April 2021",
+  "journal": "Emerging infectious diseases",
+  "year": 2021,
+  "doi": "10.3201/eid2711.211190",
+  "source": "pubmed",
+  "last": "Linda Hoang"
+ },
+ {
   "key": "pmid:34380724",
   "posted": 1628812800,
   "authors": [
@@ -27805,6 +27905,20 @@
   "last": "Patrick Tang"
  },
  {
+  "key": "pmid:34106606",
+  "posted": 1623283200,
+  "authors": [
+   "David Moore"
+  ],
+  "link": "https://doi.org/10.1097/MD.0000000000025763",
+  "title": "Durability of non-nucleotide reverse transcriptase inhibitor-based first-line ART regimens after 7 years of treatment in rural Uganda: A prospective cohort study",
+  "journal": "Medicine",
+  "year": 2021,
+  "doi": "10.1097/MD.0000000000025763",
+  "source": "pubmed",
+  "last": "David Moore"
+ },
+ {
   "key": "pmid:34091665",
   "posted": 1623024000,
   "authors": [
@@ -28714,7 +28828,8 @@
   "key": "pmid:33826423",
   "posted": 1617840000,
   "authors": [
-   "Muhammad Morshed"
+   "Muhammad Morshed",
+   "Jason Nguyen"
   ],
   "link": "https://doi.org/10.1089/vbz.2020.2743",
   "title": "Passive Tick Surveillance and Detection of Borrelia Species in Ticks from British Columbia, Canada: 2002-2018",
@@ -29901,22 +30016,6 @@
   "year": 2021,
   "doi": "10.3390/microorganisms9020245",
   "source": "pubmed"
- },
- {
-  "key": "pmid:33499996",
-  "posted": 1611792000,
-  "authors": [
-   "Shay-Anne Daniels"
-  ],
-  "link": "https://doi.org/10.1186/s42523-020-00056-2",
-  "title": "Bugs and drugs: a systems biology approach to characterising the effect of moxidectin on the horse's faecal microbiome",
-  "journal": "Animal microbiome",
-  "year": 2020,
-  "doi": "10.1186/s42523-020-00056-2",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 5.7,
-  "first": "Shay-Anne Daniels"
  },
  {
   "key": "pmid:33501959",
@@ -34682,6 +34781,23 @@
   "impact": 3.8
  },
  {
+  "key": "pmid:31855139",
+  "posted": 1576800000,
+  "authors": [
+   "Samuel Chorlton",
+   "Marc Romney",
+   "Gordon Ritchie",
+   "Chris Lowe"
+  ],
+  "link": "https://doi.org/10.3201/eid2601.191241",
+  "title": "Phenotypic and Genotypic Correlates of Penicillin Susceptibility in Nontoxigenic Corynebacterium diphtheriae, British Columbia, Canada, 2015-2018",
+  "journal": "Emerging infectious diseases",
+  "year": 2020,
+  "doi": "10.3201/eid2601.191241",
+  "source": "pubmed",
+  "last": "Chris Lowe"
+ },
+ {
   "key": "pmid:31851524",
   "posted": 1576713600,
   "authors": [
@@ -35142,6 +35258,19 @@
   "impact": 7.0,
   "first": "Hasan Hamze",
   "last": "Troy Grennan"
+ },
+ {
+  "key": "pmid:31377753",
+  "posted": 1564963200,
+  "authors": [
+   "Alissa Wright"
+  ],
+  "link": "https://doi.org/10.1038/s41390-019-0523-4",
+  "title": "Valganciclovir prophylaxis delays onset of EBV viremia in high-risk pediatric solid organ transplant recipients",
+  "journal": "Pediatric research",
+  "year": 2020,
+  "doi": "10.1038/s41390-019-0523-4",
+  "source": "pubmed"
  },
  {
   "key": "pmid:31321640",
