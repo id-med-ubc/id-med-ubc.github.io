@@ -8952,8 +8952,7 @@
   "key": "pmid:39968306",
   "posted": 1739923200,
   "authors": [
-   "William Bowie",
-   "Grant Stiver"
+   "William Bowie"
   ],
   "link": "https://doi.org/10.1093/ofid/ofaf058",
   "title": "Oseltamivir Reduces 30-Day Mortality in Older Adults With Influenza: A Pooled Analysis From the 2012-2019 Serious Outcomes Surveillance Network of the Canadian Immunization Research Network",
@@ -10724,6 +10723,7 @@
   "posted": 1727395200,
   "authors": [
    "Miguel Imperial",
+   "Kennard Tan",
    "Muhammad Morshed"
   ],
   "link": "https://doi.org/10.1128/spectrum.01084-24",
@@ -15615,8 +15615,7 @@
   "key": "pmid:37696717",
   "posted": 1694476800,
   "authors": [
-   "William Bowie",
-   "Grant Stiver"
+   "William Bowie"
   ],
   "link": "https://doi.org/10.1016/j.vaccine.2023.08.070",
   "title": "Vaccine Effectiveness of non-adjuvanted and adjuvanted trivalent inactivated influenza vaccines in the prevention of influenza-related hospitalization in older adults: A pooled analysis from the Serious Outcomes Surveillance (SOS) Network of the Canadian Immunization Research Network (CIRN)",
@@ -18385,6 +18384,20 @@
   "year": 2023,
   "doi": "10.1111/irv.13073",
   "source": "pubmed"
+ },
+ {
+  "key": "pmid:36815248",
+  "posted": 1677196800,
+  "authors": [
+   "Kennard Tan"
+  ],
+  "link": "https://doi.org/10.1017/ice.2023.19",
+  "title": "Risk factors associated with severe acute respiratory coronavirus virus 2 (SARS-CoV-2) transmission, outbreak duration, and mortality in acute-care settings",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2023,
+  "doi": "10.1017/ice.2023.19",
+  "source": "pubmed",
+  "last": "Kennard Tan"
  },
  {
   "key": "pmid:36806593",
@@ -23576,6 +23589,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 8.3
+ },
+ {
+  "key": "pmid:35227903",
+  "posted": 1646179200,
+  "authors": [
+   "Kennard Tan"
+  ],
+  "link": "https://doi.org/10.1016/j.anai.2022.02.008",
+  "title": "Anaphylaxis to a particular brew of beer due to specific strains of Saccharomyces cerevisiae",
+  "journal": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology",
+  "year": 2022,
+  "doi": "10.1016/j.anai.2022.02.008",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35225082",
