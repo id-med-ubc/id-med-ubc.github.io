@@ -757,6 +757,19 @@
   "first": "Charlotte Rosen"
  },
  {
+  "key": "pmid:43017685",
+  "posted": 1794441600,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2025-0045",
+  "title": "Correlation of seasonal influenza rates with hospital-acquired Clostridioides difficile rates: Implications for research and interventions for prevention",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2026,
+  "doi": "10.3138/jammi-2025-0045",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:43004345",
   "posted": 1794268800,
   "authors": [
@@ -2437,6 +2450,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.2
+ },
+ {
+  "key": "pmid:42217846",
+  "posted": 1780185600,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1016/j.scitotenv.2026.181851",
+  "title": "Longitudinal wastewater-based surveillance of vancomycin-resistant Enterococci in tertiary-care hospitals",
+  "journal": "The Science of the total environment",
+  "year": 2026,
+  "doi": "10.1016/j.scitotenv.2026.181851",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42191194",
@@ -10045,6 +10071,19 @@
   "impact": 5.5
  },
  {
+  "key": "pmid:39387197",
+  "posted": 1728777600,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1017/ice.2024.154",
+  "title": "Analysis of invasive group A streptococcal puerperal sepsis in Calgary, Alberta: clinical consequences and policy implications",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2024,
+  "doi": "10.1017/ice.2024.154",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39381928",
   "posted": 1728432000,
   "authors": [
@@ -13248,6 +13287,19 @@
   "last": "Daniel Leung"
  },
  {
+  "key": "pmid:38082421",
+  "posted": 1702339200,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1186/s12913-023-10350-9",
+  "title": "Implementation strategies for hospital-based probiotic administration in a stepped-wedge cluster randomized trial design for preventing hospital-acquired Clostridioides difficile infection",
+  "journal": "BMC health services research",
+  "year": 2023,
+  "doi": "10.1186/s12913-023-10350-9",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38081051",
   "posted": 1702252800,
   "authors": [
@@ -13294,6 +13346,19 @@
   "oa": true,
   "impact": 2.0,
   "last": "Dave Goldfarb"
+ },
+ {
+  "key": "pmid:38073551",
+  "posted": 1702252800,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1017/ice.2023.169",
+  "title": "Effectiveness of Bio-K+ for the prevention of Clostridioides difficile infection: Stepped-wedge cluster-randomized controlled trial",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2024,
+  "doi": "10.1017/ice.2023.169",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38061469",
@@ -17453,6 +17518,19 @@
   "last": "Dave Goldfarb"
  },
  {
+  "key": "pmid:36579780",
+  "posted": 1672358400,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1002/jmv.28442",
+  "title": "Surveillance for SARS-CoV-2 and its variants in wastewater of tertiary care hospitals correlates with increasing case burden and outbreaks",
+  "journal": "Journal of medical virology",
+  "year": 2023,
+  "doi": "10.1002/jmv.28442",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36577960",
   "posted": 1672272000,
   "authors": [
@@ -17806,6 +17884,19 @@
   "impact": 6.3
  },
  {
+  "key": "pmid:36442064",
+  "posted": 1669680000,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.7326/M22-1966",
+  "title": "Medical Masks Versus N95 Respirators for Preventing COVID-19 Among Health Care Workers : A Randomized Trial",
+  "journal": "Annals of internal medicine",
+  "year": 2022,
+  "doi": "10.7326/M22-1966",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36430385",
   "posted": 1669507200,
   "authors": [
@@ -17820,6 +17911,20 @@
   "oa": true,
   "impact": 7.1,
   "last": "Horacio Bach"
+ },
+ {
+  "key": "pmid:36435768",
+  "posted": 1669507200,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1186/s12879-022-07869-3",
+  "title": "Associations of the COVID-19 pandemic with the reported incidence of important endemic infectious disease agents and syndromes in Pakistan",
+  "journal": "BMC infectious diseases",
+  "year": 2022,
+  "doi": "10.1186/s12879-022-07869-3",
+  "source": "pubmed",
+  "first": "Bayan Missaghi"
  },
  {
   "key": "pmid:36424629",
@@ -18096,6 +18201,19 @@
   "oa": true,
   "impact": 1.6,
   "last": "Patrick Wong"
+ },
+ {
+  "key": "pmid:36340853",
+  "posted": 1667865600,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2021-0015",
+  "title": "A case series of infectious complications in medical tourists requiring hospital admission or outpatient home parenteral therapy",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2022,
+  "doi": "10.3138/jammi-2021-0015",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36336339",
@@ -22060,6 +22178,19 @@
   "last": "Troy Grennan"
  },
  {
+  "key": "pmid:34902579",
+  "posted": 1639440000,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1016/j.tmaid.2021.102235",
+  "title": "Environmental surveillance of Naegleria fowleri: A way forward for control of primary amoebic meningoencephalitis cases in Pakistan",
+  "journal": "Travel medicine and infectious disease",
+  "year": 2022,
+  "doi": "10.1016/j.tmaid.2021.102235",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34888688",
   "posted": 1639180800,
   "authors": [
@@ -23522,6 +23653,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.7
+ },
+ {
+  "key": "pmid:34466759",
+  "posted": 1630540800,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1016/j.ekir.2021.08.016",
+  "title": "SARS-CoV-2 Shedding in Dialysis Patients With COVID-19",
+  "journal": "Kidney international reports",
+  "year": 2021,
+  "doi": "10.1016/j.ekir.2021.08.016",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34462891",
@@ -27857,6 +28001,19 @@
   "oa": false,
   "impact": 2.7,
   "first": "Caitlyn Marek"
+ },
+ {
+  "key": "pmid:32741398",
+  "posted": 1596499200,
+  "authors": [
+   "Bayan Missaghi"
+  ],
+  "link": "https://doi.org/10.1017/ice.2020.392",
+  "title": "Lack of nosocomial transmission to exposed inpatients and coworkers in an investigation of five SARS-CoV-2-infected healthcare workers",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2021,
+  "doi": "10.1017/ice.2020.392",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32737658",
