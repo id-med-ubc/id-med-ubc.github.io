@@ -93,7 +93,8 @@
   "key": "pmid:43154925",
   "posted": 1796774400,
   "authors": [
-   "Emma Finlayson-Trick"
+   "Emma Finlayson-Trick",
+   "Sara Belga"
   ],
   "link": "https://doi.org/10.1016/j.idc.2026.10.008",
   "title": "Bacterial Infections Associated with Biologic Therapies",
@@ -3233,7 +3234,12 @@
   "key": "pmid:41986254",
   "posted": 1776297600,
   "authors": [
-   "Jonathan Gubbay"
+   "Jonathan Gubbay",
+   "Miguel Imperial",
+   "Muhammad Morshed",
+   "Dave Goldfarb",
+   "Catherine Hogan",
+   "Jennifer Tam"
   ],
   "link": "https://doi.org/10.3201/eid3204.251392",
   "title": "Pediatric Meningoencephalitis Cluster Caused by Snowshoe Hare Virus, Whistler, British Columbia, Canada, 2024",
@@ -14901,7 +14907,8 @@
   "authors": [
    "Inna Sekirov",
    "Agatha Jassem",
-   "Muhammad Morshed"
+   "Muhammad Morshed",
+   "Eugenia Socías"
   ],
   "link": "https://doi.org/10.1038/s41598-023-44069-8",
   "title": "Uptake of SARS-CoV-2 vaccination among structurally-marginalized people who use drugs in Vancouver, Canada",
@@ -14964,7 +14971,8 @@
   "authors": [
    "Alastair McAlpine",
    "Jocelyn Srigley",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Ahmed Almadani"
   ],
   "link": "https://doi.org/10.3171/2023.8.PEDS23348",
   "title": "Association of cerebrospinal fluid parameters with treatment and complications among children with cerebrospinal fluid shunt infections: a multicenter study",
@@ -15804,7 +15812,8 @@
   "authors": [
    "Alastair McAlpine",
    "Jocelyn Srigley",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Ahmed Almadani"
   ],
   "link": "https://doi.org/10.1136/wjps-2023-000566",
   "title": "Comparison of pediatric ventriculo-peritoneal shunt infections arising in antibiotic-impregnated and standard catheters: a multicenter observational study",
@@ -18544,7 +18553,8 @@
   "key": "pmid:36726239",
   "posted": 1675382400,
   "authors": [
-   "Melanie Murray"
+   "Melanie Murray",
+   "Clara Van Ommen"
   ],
   "link": "https://doi.org/10.1097/QAD.0000000000003481",
   "title": "Lower anti-Müllerian hormone levels are associated with HIV in reproductive age women and shorter leukocyte telomere length among late reproductive age women",
@@ -22162,7 +22172,8 @@
   "authors": [
    "Alastair McAlpine",
    "Jocelyn Srigley",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Ahmed Almadani"
   ],
   "link": "https://doi.org/10.1093/jpids/piac037",
   "title": "Duration of Antibiotic Therapy and Timing of Shunt Reimplantation in Pediatric CSF Shunt Infections: A Retrospective Multicenter Case Series",
@@ -22972,7 +22983,8 @@
   "authors": [
    "Alastair McAlpine",
    "Jocelyn Srigley",
-   "Michael Hawkes"
+   "Michael Hawkes",
+   "Ahmed Almadani"
   ],
   "link": "https://doi.org/10.1097/INF.0000000000003513",
   "title": "Cerebrospinal Fluid Shunt Infections: A Multicenter Pediatric Study",
@@ -24075,7 +24087,8 @@
   "key": "pmid:35064852",
   "posted": 1642896000,
   "authors": [
-   "Rolando Barrios"
+   "Rolando Barrios",
+   "Eugenia Socías"
   ],
   "link": "https://doi.org/10.1007/s10461-021-03524-1",
   "title": "Periods of Homelessness Linked to Higher VACS Index Among HIV-Positive People Who Use Drugs",
@@ -31388,7 +31401,8 @@
   "key": "pmid:32946281",
   "posted": 1600473600,
   "authors": [
-   "Manish Sadarangani"
+   "Manish Sadarangani",
+   "Adriana Cabrera"
   ],
   "link": "https://doi.org/10.1513/AnnalsATS.201906-443OC",
   "title": "Epidemiology of Burkholderia Infections in People with Cystic Fibrosis in Canada between 2000 and 2017",
@@ -31651,7 +31665,8 @@
   "key": "pmid:32857842",
   "posted": 1598659200,
   "authors": [
-   "Rolando Barrios"
+   "Rolando Barrios",
+   "Eugenia Socías"
   ],
   "link": "https://doi.org/10.1093/cid/ciaa1263",
   "title": "The Veterans Aging Cohort Study (VACS) Index Predicts Mortality in a Community-recruited Cohort of People With Human Immunodeficiency Virus (HIV) Who Use Illicit Drugs",
@@ -34254,7 +34269,8 @@
   "key": "pmid:32026249",
   "posted": 1581033600,
   "authors": [
-   "Julio Montaner"
+   "Julio Montaner",
+   "Eugenia Socías"
   ],
   "link": "https://doi.org/10.1007/s10461-020-02781-w",
   "title": "Longitudinal Factors Associated with Used Syringe Lending Among HIV-Positive Antiretroviral Therapy-Naïve People Who Inject Drugs in a Canadian Setting",
