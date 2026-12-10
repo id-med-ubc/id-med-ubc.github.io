@@ -4961,6 +4961,19 @@
   "impact": 12.9
  },
  {
+  "key": "pmid:41380725",
+  "posted": 1765497600,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1055/a-2768-2636",
+  "title": "Management of Infants Born to Pregnant Women with Reactive Syphilis Serology: Resource Saving from Using the Current Centers for Disease Control Guidelines",
+  "journal": "American journal of perinatology",
+  "year": 2026,
+  "doi": "10.1055/a-2768-2636",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:41371203",
   "posted": 1765411200,
   "authors": [
@@ -5398,6 +5411,19 @@
   "first": "Christine Lee"
  },
  {
+  "key": "pmid:41238523",
+  "posted": 1763164800,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1002/ijc.70215",
+  "title": "Risk of cancer among individuals with a history of bacterial sexually transmitted infections: A population-based study in Alberta, Canada",
+  "journal": "International journal of cancer",
+  "year": 2026,
+  "doi": "10.1002/ijc.70215",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:41232072",
   "posted": 1762992000,
   "authors": [
@@ -5603,6 +5629,7 @@
   "key": "pmid:41165318",
   "posted": 1761782400,
   "authors": [
+   "Petra Smyczek",
    "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1097/OLQ.0000000000002269",
@@ -6605,6 +6632,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.2
+ },
+ {
+  "key": "pmid:40815293",
+  "posted": 1755216000,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000002199",
+  "title": "Prevalence, Treatment, and Follow-Up for Lymphogranuloma Venereum Serovars of Chlamydia trachomatis Among Gay, Bisexual, and Other Men Who Have Sex With Men Attending Sexually Transmitted Infection Clinics in Alberta, Canada, 2018 to 2022",
+  "journal": "Sexually transmitted diseases",
+  "year": 2025,
+  "doi": "10.1097/OLQ.0000000000002199",
+  "source": "pubmed",
+  "last": "Petra Smyczek"
  },
  {
   "key": "pmid:40810506",
@@ -9989,6 +10030,7 @@
   "key": "pmid:39599563",
   "posted": 1732665600,
   "authors": [
+   "Petra Smyczek",
    "Michael Hawkes"
   ],
   "link": "https://doi.org/10.3390/pathogens13111010",
@@ -11201,6 +11243,19 @@
   "oa": true,
   "impact": 5.6,
   "last": "Yossaf Av-Gay"
+ },
+ {
+  "key": "pmid:39171783",
+  "posted": 1724284800,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000002068",
+  "title": "Retrospective Cohort Study of Financial Incentives for Sexually Transmitted Infection Testing and Treatment in an Outreach Population in Edmonton, Canada, 2018-2019",
+  "journal": "Sexually transmitted diseases",
+  "year": 2025,
+  "doi": "10.1097/OLQ.0000000000002068",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39156596",
@@ -14887,6 +14942,19 @@
   "impact": 2.6
  },
  {
+  "key": "pmid:37882549",
+  "posted": 1698278400,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1128/jcm.00606-23",
+  "title": "Use of genome sequencing to resolve differences in gradient diffusion and agar dilution antimicrobial susceptibility testing performance of Neisseria gonorrhoeae isolates in Alberta, Canada",
+  "journal": "Journal of clinical microbiology",
+  "year": 2023,
+  "doi": "10.1128/jcm.00606-23",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37877705",
   "posted": 1698192000,
   "authors": [
@@ -16468,6 +16536,19 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:37397818",
+  "posted": 1688342400,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2022-0016",
+  "title": "Retrospective audit of a convenience cohort of individuals on HIV pre-exposure prophylaxis in Alberta, Canada",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2022,
+  "doi": "10.3138/jammi-2022-0016",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37390832",
   "posted": 1688169600,
   "authors": [
@@ -17121,6 +17202,19 @@
   "last": "Chris Lowe"
  },
  {
+  "key": "pmid:37255248",
+  "posted": 1685491200,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001838",
+  "title": "Case Series of Stillbirths Due to Syphilis in Edmonton, Alberta, Canada",
+  "journal": "Sexually transmitted diseases",
+  "year": 2023,
+  "doi": "10.1097/OLQ.0000000000001838",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37249711",
   "posted": 1685404800,
   "authors": [
@@ -17744,6 +17838,19 @@
   "first": "Suefay Liu"
  },
  {
+  "key": "pmid:37008576",
+  "posted": 1680566400,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2022-0024",
+  "title": "Retrospective testing for the presence of monkeypox virus in a high-risk population from February-June 2022 in Alberta, Canada",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2023,
+  "doi": "10.3138/jammi-2022-0024",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37003423",
   "posted": 1680393600,
   "authors": [
@@ -18202,6 +18309,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:36868357",
+  "posted": 1677888000,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1016/j.cmi.2023.02.015",
+  "title": "Sensitivity and specificity of two investigational Point of care tests for Syphilis and HIV (PoSH Study) for the diagnosis and treatment of infectious syphilis in Canada: a cross-sectional study",
+  "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+  "year": 2023,
+  "doi": "10.1016/j.cmi.2023.02.015",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36864572",
@@ -19187,6 +19307,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:36583465",
+  "posted": 1672444800,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1111/ctr.14896",
+  "title": "Serologic follow-up of solid organ transplant recipients who received organs from donors with reactive syphilis tests: A retrospective cohort study",
+  "journal": "Clinical transplantation",
+  "year": 2023,
+  "doi": "10.1111/ctr.14896",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36579780",
   "posted": 1672358400,
   "authors": [
@@ -19557,6 +19690,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
+ },
+ {
+  "key": "pmid:36475978",
+  "posted": 1670544000,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1089/jchc.21.08.0079",
+  "title": "A Cross-Sectional, Retrospective Evaluation of Opt-Out Sexually Transmitted Infection Screening at Admission in a Short-Term Correctional Facility in Alberta, Canada",
+  "journal": "Journal of correctional health care : the official journal of the National Commission on Correctional Health Care",
+  "year": 2022,
+  "doi": "10.1089/jchc.21.08.0079",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36470208",
@@ -20430,6 +20576,19 @@
   "oa": true,
   "impact": 4.8,
   "last": "Agatha Jassem"
+ },
+ {
+  "key": "pmid:36215118",
+  "posted": 1665446400,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001721",
+  "title": "Population-Level Provider Compliance With Provincial Treatment Guidelines for the Management of Gonorrhea in Adolescents and Adults in Alberta, Canada; 2000 to 2019",
+  "journal": "Sexually transmitted diseases",
+  "year": 2023,
+  "doi": "10.1097/OLQ.0000000000001721",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36206660",
@@ -22588,6 +22747,19 @@
   "impact": 5.2
  },
  {
+  "key": "pmid:35551418",
+  "posted": 1652486400,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001648",
+  "title": "Retrospective Cohort Study Examining the Correlates of Reported Lifetime Stimulant Use in Persons Diagnosed With Infectious Syphilis in Alberta, Canada, 2018 to 2019",
+  "journal": "Sexually transmitted diseases",
+  "year": 2022,
+  "doi": "10.1097/OLQ.0000000000001648",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35543278",
   "posted": 1652313600,
   "authors": [
@@ -22762,6 +22934,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
+ },
+ {
+  "key": "pmid:35470347",
+  "posted": 1651017600,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001640",
+  "title": "Examination of Care Milestones for Preventing Congenital Syphilis Transmission Among Syphilis-Infected Pregnant Women in Alberta, Canada: 2017-2019",
+  "journal": "Sexually transmitted diseases",
+  "year": 2022,
+  "doi": "10.1097/OLQ.0000000000001640",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35466049",
@@ -23278,6 +23463,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 21.5
+ },
+ {
+  "key": "pmid:35342367",
+  "posted": 1648512000,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v48i23a02",
+  "title": "Outcomes of infectious syphilis in pregnant patients and maternal factors associated with congenital syphilis diagnosis, Alberta, 2017-2020",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2022,
+  "doi": "10.14745/ccdr.v48i23a02",
+  "source": "pubmed",
+  "last": "Petra Smyczek"
  },
  {
   "key": "pmid:35336923",
@@ -24037,6 +24236,19 @@
   "impact": 2.1
  },
  {
+  "key": "pmid:35093982",
+  "posted": 1643587200,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001610",
+  "title": "Retrospective Cohort Study of the Incidence and Outcomes of Jarisch-Herxheimer Reactions After Treatment of Infectious Syphilis in Late Pregnancy",
+  "journal": "Sexually transmitted diseases",
+  "year": 2022,
+  "doi": "10.1097/OLQ.0000000000001610",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35091665",
   "posted": 1643500800,
   "authors": [
@@ -24205,6 +24417,20 @@
   "oa": true,
   "impact": 3.2,
   "last": "Daniel Leung"
+ },
+ {
+  "key": "pmid:35067598",
+  "posted": 1643068800,
+  "authors": [
+   "Petra Smyczek"
+  ],
+  "link": "https://doi.org/10.1097/OLQ.0000000000001604",
+  "title": "Molecular Surveillance and Prediction of Antimicrobial Resistance of Neisseria gonorrhoeae in Northern Alberta, Canada, 2015 to 2018",
+  "journal": "Sexually transmitted diseases",
+  "year": 2022,
+  "doi": "10.1097/OLQ.0000000000001604",
+  "source": "pubmed",
+  "last": "Petra Smyczek"
  },
  {
   "key": "pmid:35064852",
@@ -30365,6 +30591,7 @@
   "key": "pmid:33390144",
   "posted": 1609804800,
   "authors": [
+   "Petra Smyczek",
    "Michael Hawkes"
   ],
   "link": "https://doi.org/10.2174/1570162X18999201231211658",
