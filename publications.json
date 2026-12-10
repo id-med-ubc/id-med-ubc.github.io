@@ -677,6 +677,20 @@
   "last": "Julio Montaner"
  },
  {
+  "key": "pmid:43028319",
+  "posted": 1794614400,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.3390/diagnostics16213445",
+  "title": "Syphilis/HIV Early Rapid Response (SHIVER): Community-Driven Point-of-Care Testing (POCT) Across Diverse Sites in Saskatchewan, Canada",
+  "journal": "Diagnostics (Basel, Switzerland)",
+  "year": 2026,
+  "doi": "10.3390/diagnostics16213445",
+  "source": "pubmed",
+  "last": "Stuart Skinner"
+ },
+ {
   "key": "sciencedirect.com/science/article/pii/s1755436526000757",
   "posted": 1794496656,
   "authors": [
@@ -1266,6 +1280,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.1
+ },
+ {
+  "key": "pmid:42805657",
+  "posted": 1790553600,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1136/bmjopen-2025-115476",
+  "title": "\"We were caught sleeping\": formulation of national policy to decentralise management of drug-resistant tuberculosis in South Africa - a qualitative policy analysis study",
+  "journal": "BMJ open",
+  "year": 2026,
+  "doi": "10.1136/bmjopen-2025-115476",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42788376",
@@ -1891,6 +1918,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 11.0
+ },
+ {
+  "key": "pmid:42483034",
+  "posted": 1784678400,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofag425",
+  "title": "Virologic Outcomes With Lenacapavir in People With Human Immunodeficiency Virus: A Multicenter Real-World Study",
+  "journal": "Open forum infectious diseases",
+  "year": 2026,
+  "doi": "10.1093/ofid/ofag425",
+  "source": "pubmed"
  },
  {
   "key": "pmid:42463179",
@@ -3043,6 +3083,19 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:42026006",
+  "posted": 1776988800,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1016/S2213-2600(26)00095-0",
+  "title": "Whole genome sequencing precision medicine strategy to shorten treatment for rifampicin-resistant tuberculosis (SMARTT): a pragmatic, randomised, single-blind phase 4 trial",
+  "journal": "The Lancet. Respiratory medicine",
+  "year": 2026,
+  "doi": "10.1016/S2213-2600(26)00095-0",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:42019800",
   "posted": 1776902400,
   "authors": [
@@ -3175,6 +3228,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.4
+ },
+ {
+  "key": "pmid:41986254",
+  "posted": 1776297600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.3201/eid3204.251392",
+  "title": "Pediatric Meningoencephalitis Cluster Caused by Snowshoe Hare Virus, Whistler, British Columbia, Canada, 2024",
+  "journal": "Emerging infectious diseases",
+  "year": 2026,
+  "doi": "10.3201/eid3204.251392",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41980572",
@@ -3429,6 +3495,19 @@
   "impact": 5.1
  },
  {
+  "key": "pmid:41877274",
+  "posted": 1774396800,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1186/s13063-026-09520-x",
+  "title": "Fluconazole plus flucytosine versus fluconazole alone for adults with HIV-associated cryptococcal antigenaemia identified through screening: a multi-centre phase III randomised-controlled trial",
+  "journal": "Trials",
+  "year": 2026,
+  "doi": "10.1186/s13063-026-09520-x",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:41866766",
   "posted": 1774224000,
   "authors": [
@@ -3620,6 +3699,19 @@
   "oa": false,
   "impact": 1.2,
   "last": "Chelsea Elwood"
+ },
+ {
+  "key": "pmid:41833826",
+  "posted": 1773619200,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1016/j.idnow.2026.105263",
+  "title": "Increasing rates of Chlamydia trachomatis infection in Alberta, Saskatchewan, and Manitoba compared to Canada overall, between 1991 and 2022",
+  "journal": "Infectious diseases now",
+  "year": 2026,
+  "doi": "10.1016/j.idnow.2026.105263",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41827034",
@@ -3839,6 +3931,19 @@
   "oa": false,
   "impact": 1.9,
   "last": "David Moore"
+ },
+ {
+  "key": "pmid:41737922",
+  "posted": 1771977600,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.1016/j.bglo.2025.100058",
+  "title": "Urinary carbonic anhydrase 1 excretion is a marker of hemolysis-triggering conditions suitable for point-of-care testing",
+  "journal": "Blood global hematology",
+  "year": 2026,
+  "doi": "10.1016/j.bglo.2025.100058",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41731436",
@@ -4326,6 +4431,19 @@
   "impact": 4.6
  },
  {
+  "key": "pmid:41539017",
+  "posted": 1768521600,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1016/j.jiph.2026.103148",
+  "title": "Epidemiology of hepatitis C in Alberta, Saskatchewan, and Manitoba compared to Canada, 1980-2023",
+  "journal": "Journal of infection and public health",
+  "year": 2026,
+  "doi": "10.1016/j.jiph.2026.103148",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:41532772",
   "posted": 1768348800,
   "authors": [
@@ -4452,6 +4570,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:41480649",
+  "posted": 1767312000,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1017/S0950268825100885",
+  "title": "Neisseria gonorrhoeae infection and antimicrobial resistance in Alberta, Saskatchewan, and Manitoba compared to Canada between 1980 and 2022",
+  "journal": "Epidemiology and infection",
+  "year": 2026,
+  "doi": "10.1017/S0950268825100885",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41467387",
@@ -4924,6 +5055,20 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:41324070",
+  "posted": 1764547200,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.14440/bladder.2025.0014",
+  "title": "Comparative analysis of urinary antibiograms in community pediatric and geriatric populations in British Columbia, Canada",
+  "journal": "Bladder (San Francisco, Calif.)",
+  "year": 2025,
+  "doi": "10.14440/bladder.2025.0014",
+  "source": "pubmed",
+  "last": "Eugene Yeung"
+ },
+ {
   "key": "pmid:41317434",
   "posted": 1764460800,
   "authors": [
@@ -5318,6 +5463,19 @@
   "last": "Yossaf Av-Gay"
  },
  {
+  "key": "pmid:41166919",
+  "posted": 1761868800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.puhe.2025.106016",
+  "title": "Estimating SARS-CoV-2 infection incidence and detection rates: Demonstrating a novel surveillance method",
+  "journal": "Public health",
+  "year": 2025,
+  "doi": "10.1016/j.puhe.2025.106016",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:41165332",
   "posted": 1761782400,
   "authors": [
@@ -5600,6 +5758,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.6
+ },
+ {
+  "key": "pmid:41065211",
+  "posted": 1759968000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1097/QAI.0000000000003779",
+  "title": "Trajectories of BMI Before, During, and After the COVID-19 Pandemic Among Participants in the MACS/WIHS Combined Cohort Study",
+  "journal": "Journal of acquired immune deficiency syndromes (1999)",
+  "year": 2026,
+  "doi": "10.1097/QAI.0000000000003779",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41055373",
@@ -6881,6 +7052,32 @@
   "last": "William Connors"
  },
  {
+  "key": "pmid:40671851",
+  "posted": 1752710400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2024-0030",
+  "title": "Multicentre Experience on the Diagnostic Yield of PCR Testing for Bacterial Pathogens in Sterile Site Infections",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2025,
+  "doi": "10.3138/jammi-2024-0030",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:40671854",
+  "posted": 1752710400,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2024-0026",
+  "title": "Evolution and Possible Explanations for the Trends in New HIV Diagnoses in Alberta, Saskatchewan, and Manitoba, Compared to the Rest of Canada, 1985-2022",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2025,
+  "doi": "10.3138/jammi-2024-0026",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40651577",
   "posted": 1752364800,
   "authors": [
@@ -7187,6 +7384,19 @@
   "impact": 15.5
  },
  {
+  "key": "pmid:40488740",
+  "posted": 1749427200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.7554/eLife.103690",
+  "title": "Assessing healthy vaccinee effect in COVID-19 vaccine effectiveness studies: a national cohort study in Qatar",
+  "journal": "eLife",
+  "year": 2025,
+  "doi": "10.7554/eLife.103690",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40472672",
   "posted": 1749168000,
   "authors": [
@@ -7442,6 +7652,19 @@
   "impact": 4.7,
   "first": "Victor Leung",
   "last": "Chris Lowe"
+ },
+ {
+  "key": "pmid:40423368",
+  "posted": 1748304000,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.3390/tropicalmed10050139",
+  "title": "Mycoplasma genitalium Infections and Associated Antimicrobial Resistance in Canada, 1980-2023",
+  "journal": "Tropical medicine and infectious disease",
+  "year": 2025,
+  "doi": "10.3390/tropicalmed10050139",
+  "source": "pubmed"
  },
  {
   "key": "pmid:40410006",
@@ -8057,6 +8280,19 @@
   "impact": 2.3
  },
  {
+  "key": "pmid:40165044",
+  "posted": 1743465600,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1186/s12866-025-03923-7",
+  "title": "Comparison of ciprofloxacin and aminoglycoside susceptibility testing for ceftriaxone non-susceptible Enterobacterales by disk diffusion and VITEK 2 vs. broth microdilution using updated Clinical and Laboratory Standards Institute breakpoints",
+  "journal": "BMC microbiology",
+  "year": 2025,
+  "doi": "10.1186/s12866-025-03923-7",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40162793",
   "posted": 1743379200,
   "authors": [
@@ -8133,6 +8369,19 @@
   "impact": 4.7,
   "first": "Julio Montaner",
   "last": "Rolando Barrios"
+ },
+ {
+  "key": "pmid:40139840",
+  "posted": 1743033600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1136/bmjresp-2024-002718",
+  "title": "Protection conferred by SARS-CoV-2 infection across a spectrum of reinfection symptoms and severities",
+  "journal": "BMJ open respiratory research",
+  "year": 2025,
+  "doi": "10.1136/bmjresp-2024-002718",
+  "source": "pubmed"
  },
  {
   "key": "pmid:40132940",
@@ -8250,6 +8499,19 @@
   "last": "Viviane Lima"
  },
  {
+  "key": "pmid:40093761",
+  "posted": 1742169600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofaf098",
+  "title": "Evaluating Hospital Admission Data as Indicators of COVID-19 Severity: A National Assessment in Qatar",
+  "journal": "Open forum infectious diseases",
+  "year": 2025,
+  "doi": "10.1093/ofid/ofaf098",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40083965",
   "posted": 1741910400,
   "authors": [
@@ -8344,6 +8606,19 @@
   "last": "Viviane Lima"
  },
  {
+  "key": "pmid:40048617",
+  "posted": 1741219200,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaf119",
+  "title": "Compromised Intestinal Barrier Resilience to Disruption in People With HIV",
+  "journal": "The Journal of infectious diseases",
+  "year": 2025,
+  "doi": "10.1093/infdis/jiaf119",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:40037609",
   "posted": 1741132800,
   "authors": [
@@ -8403,6 +8678,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.0
+ },
+ {
+  "key": "pmid:40026768",
+  "posted": 1740960000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1017/ash.2025.7",
+  "title": "An inpatient antimicrobial stewardship team driven penicillin allergy delabeling protocol for minimal and low-risk penicillin allergic patients",
+  "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+  "year": 2025,
+  "doi": "10.1017/ash.2025.7",
+  "source": "pubmed",
+  "first": "Shivanjali Shankaran"
  },
  {
   "key": "pmid:40018107",
@@ -8821,6 +9110,19 @@
   "impact": 4.8,
   "first": "Aleksandra Stefanovic",
   "last": "Marc Romney"
+ },
+ {
+  "key": "pmid:39910292",
+  "posted": 1738800000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41586-024-08511-9",
+  "title": "Differential protection against SARS-CoV-2 reinfection pre- and post-Omicron",
+  "journal": "Nature",
+  "year": 2025,
+  "doi": "10.1038/s41586-024-08511-9",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39906736",
@@ -9447,6 +9749,34 @@
   "last": "Michael Chapman"
  },
  {
+  "key": "pmid:39677391",
+  "posted": 1734307200,
+  "authors": [
+   "Laura Sauvé"
+  ],
+  "link": "https://doi.org/10.1093/pch/pxae044",
+  "title": "Diagnosis and management of congenital syphilis: Avoiding missed opportunities",
+  "journal": "Paediatrics & child health",
+  "year": 2024,
+  "doi": "10.1093/pch/pxae044",
+  "source": "pubmed",
+  "last": "Laura Sauvé"
+ },
+ {
+  "key": "pmid:39677392",
+  "posted": 1734307200,
+  "authors": [
+   "Laura Sauvé"
+  ],
+  "link": "https://doi.org/10.1093/pch/pxae040",
+  "title": "Le diagnostic et la prise en charge de la syphilis congénitale : ne laisser passer aucune occasion",
+  "journal": "Paediatrics & child health",
+  "year": 2024,
+  "doi": "10.1093/pch/pxae040",
+  "source": "pubmed",
+  "last": "Laura Sauvé"
+ },
+ {
   "key": "pmid:39659558",
   "posted": 1733875200,
   "authors": [
@@ -9579,6 +9909,32 @@
   "last": "Michael Hawkes"
  },
  {
+  "key": "pmid:39597670",
+  "posted": 1732665600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3390/microorganisms12112282",
+  "title": "Comparison of QIAstat-Dx and BioFire FilmArray Gastrointestinal Panels in a Pediatric Population",
+  "journal": "Microorganisms",
+  "year": 2024,
+  "doi": "10.3390/microorganisms12112282",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:39586351",
+  "posted": 1732579200,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1016/j.cmi.2024.11.031",
+  "title": "Establishing piperacillin-tazobactam susceptibility in ceftriaxone non-susceptible Enterobacterales: comparing disk diffusion, Etest, and VITEK 2 automated minimal inhibitory concentration measurements vs. broth microdilution",
+  "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+  "year": 2025,
+  "doi": "10.1016/j.cmi.2024.11.031",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39582027",
   "posted": 1732492800,
   "authors": [
@@ -9665,6 +10021,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 31.3
+ },
+ {
+  "key": "pmid:39563457",
+  "posted": 1732060800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1186/s13063-024-08634-4",
+  "title": "A phase 1 randomized controlled trial of a peptide-based group A streptococcal vaccine in healthy volunteers",
+  "journal": "Trials",
+  "year": 2024,
+  "doi": "10.1186/s13063-024-08634-4",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39560320",
@@ -9864,6 +10233,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.1
+ },
+ {
+  "key": "pmid:39446694",
+  "posted": 1729814400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1097/INF.0000000000004600",
+  "title": "First Reported Case of Brain Abscess in an Infant Caused by Staphylococcus argenteus",
+  "journal": "The Pediatric infectious disease journal",
+  "year": 2025,
+  "doi": "10.1097/INF.0000000000004600",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:39448997",
+  "posted": 1729814400,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.1186/s12936-024-05142-3",
+  "title": "The predictive capacity of biomarkers for clinical pulmonary oedema in patients with severe falciparum malaria is low: a prospective observational study",
+  "journal": "Malaria journal",
+  "year": 2024,
+  "doi": "10.1186/s12936-024-05142-3",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39435323",
@@ -10084,6 +10479,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:39386278",
+  "posted": 1728518400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v50i10a05",
+  "title": "Large scale analysis of the SARS-CoV-2 main protease reveals marginal presence of nirmatrelvir-resistant SARS-CoV-2 Omicron mutants in Ontario, Canada, December 2021-September 2023",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2024,
+  "doi": "10.14745/ccdr.v50i10a05",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39381928",
   "posted": 1728432000,
   "authors": [
@@ -10149,6 +10557,32 @@
   "last": "Horacio Bach"
  },
  {
+  "key": "pmid:39365578",
+  "posted": 1728000000,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1001/jamanetworkopen.2024.37861",
+  "title": "Infective Endocarditis Among Women Who Inject Drugs",
+  "journal": "JAMA network open",
+  "year": 2024,
+  "doi": "10.1001/jamanetworkopen.2024.37861",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:39343986",
+  "posted": 1727654400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1111/irv.13357",
+  "title": "BNT162b2 Versus mRNA-1273 Vaccines: Comparative Analysis of Long-Term Protection Against SARS-CoV-2 Infection and Severe COVID-19 in Qatar",
+  "journal": "Influenza and other respiratory viruses",
+  "year": 2024,
+  "doi": "10.1111/irv.13357",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39341602",
   "posted": 1727568000,
   "authors": [
@@ -10177,6 +10611,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.6
+ },
+ {
+  "key": "pmid:39338460",
+  "posted": 1727481600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3390/microorganisms12091785",
+  "title": "Clostridioides difficile Infections in Children: What Is the Optimal Laboratory Diagnostic Method?",
+  "journal": "Microorganisms",
+  "year": 2024,
+  "doi": "10.3390/microorganisms12091785",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39329478",
@@ -10426,6 +10873,32 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:39241084",
+  "posted": 1725580800,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0306101",
+  "title": "A machine-learning based model for automated recommendation of individualized treatment of rifampicin-resistant tuberculosis",
+  "journal": "PloS one",
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0306101",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:39232399",
+  "posted": 1725494400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.vaccine.2024.126266",
+  "title": "Immunoproteomic discovery of Mycobacterium bovis antigens, including the surface lipoprotein Mpt83 as a T cell antigen useful for vaccine development",
+  "journal": "Vaccine",
+  "year": 2024,
+  "doi": "10.1016/j.vaccine.2024.126266",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39226906",
   "posted": 1725408000,
   "authors": [
@@ -10512,6 +10985,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.0
+ },
+ {
+  "key": "pmid:39203546",
+  "posted": 1725062400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3390/microorganisms12081704",
+  "title": "Evaluation of Direct Antimicrobial Susceptibility Testing of Gram-Negative Bacilli and Staphylococcus aureus from Positive Pediatric Blood Culture Bottles Using BD Phoenix M50",
+  "journal": "Microorganisms",
+  "year": 2024,
+  "doi": "10.3390/microorganisms12081704",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:39204009",
+  "posted": 1725062400,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.3390/vaccines12080883",
+  "title": "Long-Term Safety and Immunogenicity of AZD1222 (ChAdOx1 nCoV-19): 2-Year Follow-Up from a Phase 3 Study",
+  "journal": "Vaccines",
+  "year": 2024,
+  "doi": "10.3390/vaccines12080883",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39192191",
@@ -10639,6 +11138,19 @@
   "oa": true,
   "impact": 3.0,
   "last": "Yossaf Av-Gay"
+ },
+ {
+  "key": "pmid:39159217",
+  "posted": 1724025600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0309154",
+  "title": "Population immunity to varicella in Canada: A Canadian Immunization Research Network (CIRN) study",
+  "journal": "PloS one",
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0309154",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39151967",
@@ -10893,6 +11405,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.1
+ },
+ {
+  "key": "pmid:39052720",
+  "posted": 1721952000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiad539",
+  "title": "Effectiveness of Influenza Vaccination During Pregnancy Against Laboratory-Confirmed Seasonal Influenza Among Infants Under 6 Months of Age in Ontario, Canada",
+  "journal": "The Journal of infectious diseases",
+  "year": 2024,
+  "doi": "10.1093/infdis/jiad539",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:39052659",
+  "posted": 1721952000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0305300",
+  "title": "Natural history of shedding and household transmission of severe acute respiratory syndrome coronavirus 2 using intensive high-resolution sampling",
+  "journal": "PloS one",
+  "year": 2024,
+  "doi": "10.1371/journal.pone.0305300",
+  "source": "pubmed"
  },
  {
   "key": "pmid:39043198",
@@ -11177,6 +11715,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:38940596",
+  "posted": 1719532800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/spectrum.00296-24",
+  "title": "Intra-hospital microbiome variability is driven by accessibility and clinical activities",
+  "journal": "Microbiology spectrum",
+  "year": 2024,
+  "doi": "10.1128/spectrum.00296-24",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38927468",
   "posted": 1719446400,
   "authors": [
@@ -11191,6 +11742,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.1
+ },
+ {
+  "key": "pmid:38930564",
+  "posted": 1719446400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3390/microorganisms12061181",
+  "title": "Use of PCR Cycle Threshold and Clinical Interventions to Aid in the Management of Pediatric Clostridioides difficile Patients",
+  "journal": "Microorganisms",
+  "year": 2024,
+  "doi": "10.3390/microorganisms12061181",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38923446",
@@ -11541,6 +12105,20 @@
   "impact": 4.8
  },
  {
+  "key": "pmid:38783720",
+  "posted": 1716508800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.ajic.2023.08.005",
+  "title": "Letter to the editor regarding the article: Diarrhea don'ts: Reducing inappropriate stool cultures and ova and parasite testing for nosocomial diarrhea",
+  "journal": "American journal of infection control",
+  "year": 2023,
+  "doi": "10.1016/j.ajic.2023.08.005",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
   "key": "pmid:38773691",
   "posted": 1716336000,
   "authors": [
@@ -11733,6 +12311,19 @@
   "first": "Calvin Lo"
  },
  {
+  "key": "pmid:38711666",
+  "posted": 1715040000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.heliyon.2024.e30267",
+  "title": "Leveraging wastewater surveillance for managing the spread of SARS-CoV-2 and concerned pathogens during FIFA World Cup Qatar 2022",
+  "journal": "Heliyon",
+  "year": 2024,
+  "doi": "10.1016/j.heliyon.2024.e30267",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38703468",
   "posted": 1714867200,
   "authors": [
@@ -11817,6 +12408,20 @@
   "impact": 4.8
  },
  {
+  "key": "pmid:38683766",
+  "posted": 1714348800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/ajcp/aqae050",
+  "title": "Quality improvements are effective in reducing preanalytical errors and rejection rates in clinical laboratories",
+  "journal": "American journal of clinical pathology",
+  "year": 2024,
+  "doi": "10.1093/ajcp/aqae050",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
   "key": "pmid:38637558",
   "posted": 1713484800,
   "authors": [
@@ -11850,6 +12455,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 0.9
+ },
+ {
+  "key": "pmid:38616439",
+  "posted": 1713139200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.vaccine.2024.04.026",
+  "title": "Effectiveness of two and three doses of COVID-19 mRNA vaccines against infection, symptoms, and severity in the pre-omicron era: A time-dependent gradient",
+  "journal": "Vaccine",
+  "year": 2024,
+  "doi": "10.1016/j.vaccine.2024.04.026",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38599893",
@@ -11887,6 +12505,19 @@
   "last": "Viviane Lima"
  },
  {
+  "key": "pmid:38591115",
+  "posted": 1712620800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taae053",
+  "title": "Protection of natural infection against reinfection with SARS-CoV-2 JN.1 variant",
+  "journal": "Journal of travel medicine",
+  "year": 2024,
+  "doi": "10.1093/jtm/taae053",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38586490",
   "posted": 1712534400,
   "authors": [
@@ -11900,6 +12531,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.4
+ },
+ {
+  "key": "pmid:38585580",
+  "posted": 1712534400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1002/ccr3.8684",
+  "title": "Streptococcus gordonii-associated infective endocarditis: Case series, literature review, and genetic study",
+  "journal": "Clinical case reports",
+  "year": 2024,
+  "doi": "10.1002/ccr3.8684",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38575970",
@@ -11948,6 +12592,20 @@
   "oa": true,
   "impact": 4.4,
   "last": "Horacio Bach"
+ },
+ {
+  "key": "pmid:38567366",
+  "posted": 1712102400,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2023-0009",
+  "title": "Finding significant pathogens in blood cultures in children: Should we set the timer to 36 hours?",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2024,
+  "doi": "10.3138/jammi-2023-0009",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
  },
  {
   "key": "pmid:38558389",
@@ -12010,6 +12668,19 @@
   "oa": true,
   "impact": 4.8,
   "first": "Kevin Meesters"
+ },
+ {
+  "key": "pmid:38529118",
+  "posted": 1711411200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3389/fmed.2024.1363045",
+  "title": "Addressing bias in the definition of SARS-CoV-2 reinfection: implications for underestimation",
+  "journal": "Frontiers in medicine",
+  "year": 2024,
+  "doi": "10.3389/fmed.2024.1363045",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38522725",
@@ -12401,6 +13072,19 @@
   "last": "Kevin Afra"
  },
  {
+  "key": "pmid:38414536",
+  "posted": 1709078400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v49i05a06",
+  "title": "COVID-19 farm outbreaks in Ontario, January-December 2020",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2023,
+  "doi": "10.14745/ccdr.v49i05a06",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38408924",
   "posted": 1708992000,
   "authors": [
@@ -12452,6 +13136,19 @@
   "first": "Kevin Meesters"
  },
  {
+  "key": "pmid:38390652",
+  "posted": 1708646400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.2807/1560-7917.ES.2024.29.8.2300239",
+  "title": "Measuring waning protection from seasonal influenza vaccination during nine influenza seasons, Ontario, Canada, 2010/11 to 2018/19",
+  "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
+  "year": 2024,
+  "doi": "10.2807/1560-7917.ES.2024.29.8.2300239",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38386593",
   "posted": 1708560000,
   "authors": [
@@ -12466,6 +13163,33 @@
   "oa": true,
   "impact": 2.6,
   "last": "Dave Goldfarb"
+ },
+ {
+  "key": "pmid:38383483",
+  "posted": 1708560000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1186/s40168-024-01758-4",
+  "title": "Distinct intestinal microbial signatures linked to accelerated systemic and intestinal biological aging",
+  "journal": "Microbiome",
+  "year": 2024,
+  "doi": "10.1186/s40168-024-01758-4",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:38383011",
+  "posted": 1708560000,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.46747/cfp.700281",
+  "title": "Obtaining the local Helicobacter pylori resistance rate is easier said than done",
+  "journal": "Canadian family physician Medecin de famille canadien",
+  "year": 2024,
+  "doi": "10.46747/cfp.700281",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
  },
  {
   "key": "pmid:38375582",
@@ -12499,6 +13223,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:38367643",
+  "posted": 1708214400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/S0140-6736(23)02502-3",
+  "title": "Solar-powered O2 delivery for the treatment of children with hypoxaemia in Uganda: a stepped-wedge, cluster randomised controlled trial",
+  "journal": "Lancet (London, England)",
+  "year": 2024,
+  "doi": "10.1016/S0140-6736(23)02502-3",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:38359926",
@@ -12577,6 +13315,34 @@
   "impact": 3.1
  },
  {
+  "key": "pmid:38353568",
+  "posted": 1707868800,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.1128/jcm.00822-23",
+  "title": "Photo Quiz: Were those hyphae or pseudohyphae in blood culture?",
+  "journal": "Journal of clinical microbiology",
+  "year": 2024,
+  "doi": "10.1128/jcm.00822-23",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
+  "key": "pmid:38353569",
+  "posted": 1707868800,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.1128/jcm.00824-23",
+  "title": "Answer to the Photo Quiz: Were those hyphae or pseudohyphae in blood culture?",
+  "journal": "Journal of clinical microbiology",
+  "year": 2024,
+  "doi": "10.1128/jcm.00824-23",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
   "key": "pmid:38333366",
   "posted": 1707436800,
   "authors": [
@@ -12590,6 +13356,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 15.5
+ },
+ {
+  "key": "pmid:38335447",
+  "posted": 1707436800,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1089/jwh.2023.0491",
+  "title": "Assessing Patient Acceptance of an Automated Algorithm to Identify Ciswomen for HIV Pre-Exposure Prophylaxis",
+  "journal": "Journal of women's health (2002)",
+  "year": 2024,
+  "doi": "10.1089/jwh.2023.0491",
+  "source": "pubmed",
+  "first": "Shivanjali Shankaran"
  },
  {
   "key": "pmid:38315007",
@@ -12664,6 +13444,20 @@
   "last": "Marthe Charles"
  },
  {
+  "key": "pmid:38299828",
+  "posted": 1706745600,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1128/jcm.01518-23",
+  "title": "The microbiological outcomes of culture-negative blood specimens using 16S rRNA broad-range PCR sequencing: a retrospective study in a Canadian province from 2018 to 2022",
+  "journal": "Journal of clinical microbiology",
+  "year": 2024,
+  "doi": "10.1128/jcm.01518-23",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
+ },
+ {
   "key": "pmid:38292817",
   "posted": 1706659200,
   "authors": [
@@ -12677,6 +13471,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.1
+ },
+ {
+  "key": "pmid:38294117",
+  "posted": 1706659200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciad719",
+  "title": "Neuroinvasive Francisella tularensis Infection: Report of 2 Cases and Review of the Literature",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2024,
+  "doi": "10.1093/cid/ciad719",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38290142",
@@ -12810,6 +13617,19 @@
   "oa": true,
   "impact": 4.9,
   "last": "Natalie Prystajecky"
+ },
+ {
+  "key": "pmid:38253978",
+  "posted": 1705968000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1007/s40615-023-01903-z",
+  "title": "Disproportionate Rates of COVID-19 Among Black Canadian Communities: Lessons from a Cross-Sectional Study in the First Year of the Pandemic",
+  "journal": "Journal of racial and ethnic health disparities",
+  "year": 2025,
+  "doi": "10.1007/s40615-023-01903-z",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38246191",
@@ -12966,6 +13786,19 @@
   "oa": true,
   "impact": 4.5,
   "last": "Manish Sadarangani"
+ },
+ {
+  "key": "pmid:38226964",
+  "posted": 1705363200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1099/mgen.0.001179",
+  "title": "Population genomic analyses reveal high diversity, recombination and nosocomial transmission among Candida glabrata (Nakaseomyces glabrata) isolates causing invasive infections",
+  "journal": "Microbial genomics",
+  "year": 2024,
+  "doi": "10.1099/mgen.0.001179",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38224350",
@@ -13253,6 +14086,20 @@
   "impact": 3.9
  },
  {
+  "key": "pmid:38115547",
+  "posted": 1703030400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1111/ans.18837",
+  "title": "Impact of COVID-19 on surgical exposure and training for general surgery trainees in Australia: a national audit",
+  "journal": "ANZ journal of surgery",
+  "year": 2024,
+  "doi": "10.1111/ans.18837",
+  "source": "pubmed",
+  "first": "Patrick Tang"
+ },
+ {
   "key": "pmid:38104090",
   "posted": 1702771200,
   "authors": [
@@ -13361,6 +14208,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:38066503",
+  "posted": 1702080000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1186/s12889-023-17266-3",
+  "title": "Access to healthcare services and confidence in healthcare professionals' management of malaria: the views of Francophone sub-Saharan African Immigrants living in western Canada",
+  "journal": "BMC public health",
+  "year": 2023,
+  "doi": "10.1186/s12889-023-17266-3",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38061469",
   "posted": 1701993600,
   "authors": [
@@ -13375,6 +14235,33 @@
   "oa": false,
   "impact": 0.9,
   "first": "Sara Belga"
+ },
+ {
+  "key": "pmid:38061757",
+  "posted": 1701993600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/aje/kwad239",
+  "title": "Estimating protection afforded by prior infection in preventing reinfection: applying the test-negative study design",
+  "journal": "American journal of epidemiology",
+  "year": 2024,
+  "doi": "10.1093/aje/kwad239",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:38058501",
+  "posted": 1701907200,
+  "authors": [
+   "Jennifer Tat"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2022-0014",
+  "title": "Early diagnosis of monomicrobial Clostridioides difficile bacteremia in a patient without colitis",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2023,
+  "doi": "10.3138/jammi-2022-0014",
+  "source": "pubmed",
+  "first": "Jennifer Tat"
  },
  {
   "key": "pmid:38054579",
@@ -13440,6 +14327,45 @@
   "impact": 2.9
  },
  {
+  "key": "pmid:38027884",
+  "posted": 1701216000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.heliyon.2023.e21404",
+  "title": "Seroprevalence of hepatitis E virus (HEV) among male craft and manual workers in Qatar (2020-2021)",
+  "journal": "Heliyon",
+  "year": 2023,
+  "doi": "10.1016/j.heliyon.2023.e21404",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:38027561",
+  "posted": 1701216000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.heliyon.2023.e22106",
+  "title": "Evaluation of Immulex S. pneumoniae Omni test for the direct detection of S. pneumoniae from positive blood cultures",
+  "journal": "Heliyon",
+  "year": 2023,
+  "doi": "10.1016/j.heliyon.2023.e22106",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:38019700",
+  "posted": 1701216000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1111/irv.13224",
+  "title": "SARS-CoV-2 infection and effects of age, sex, comorbidity, and vaccination among older individuals: A national cohort study",
+  "journal": "Influenza and other respiratory viruses",
+  "year": 2023,
+  "doi": "10.1111/irv.13224",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38012843",
   "posted": 1701129600,
   "authors": [
@@ -13469,6 +14395,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:37989513",
+  "posted": 1700611200,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.9778/cmajo.20230026",
+  "title": "Racial disparities in COVID-19 vaccination in Canada: results from the cross-sectional Canadian Community Health Survey",
+  "journal": "CMAJ open",
+  "year": 2023,
+  "doi": "10.9778/cmajo.20230026",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:37977868",
+  "posted": 1700265600,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1136/bmjopen-2022-067121",
+  "title": "Organisation of care for people receiving drug-resistant tuberculosis treatment in South Africa: a mixed methods study",
+  "journal": "BMJ open",
+  "year": 2023,
+  "doi": "10.1136/bmjopen-2022-067121",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37971267",
@@ -13604,6 +14556,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
+ },
+ {
+  "key": "pmid:37948389",
+  "posted": 1699574400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0287765",
+  "title": "Maternal varicella antibodies in children aged less than one year: Assessment of antibody decay",
+  "journal": "PloS one",
+  "year": 2023,
+  "doi": "10.1371/journal.pone.0287765",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37942030",
@@ -13783,6 +14748,19 @@
   "impact": 3.8
  },
  {
+  "key": "pmid:40017867",
+  "posted": 1698537600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1136/bmjph-2023-000479",
+  "title": "Turning point in COVID-19 severity and fatality during the pandemic: a national cohort study in Qatar",
+  "journal": "BMJ public health",
+  "year": 2023,
+  "doi": "10.1136/bmjph-2023-000479",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37885156",
   "posted": 1698364800,
   "authors": [
@@ -13842,6 +14820,33 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.3
+ },
+ {
+  "key": "pmid:37877691",
+  "posted": 1698192000,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1128/jcm.00913-23",
+  "title": "Microbiological characterization of Pneumocystis jirovecii pneumonia using quantitative PCR from nasopharyngeal specimens: a retrospective study in a Canadian province from 2019 to 2023",
+  "journal": "Journal of clinical microbiology",
+  "year": 2023,
+  "doi": "10.1128/jcm.00913-23",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
+ },
+ {
+  "key": "pmid:37877166",
+  "posted": 1698192000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1017/ice.2023.180",
+  "title": "Comparative antimicrobial use in coronavirus disease 2019 (COVID-19) and non-COVID-19 inpatients from 2019 to 2020: A multicenter ecological study",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2024,
+  "doi": "10.1017/ice.2023.180",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37874904",
@@ -13958,7 +14963,8 @@
   "posted": 1697673600,
   "authors": [
    "Alastair McAlpine",
-   "Jocelyn Srigley"
+   "Jocelyn Srigley",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.3171/2023.8.PEDS23348",
   "title": "Association of cerebrospinal fluid parameters with treatment and complications among children with cerebrospinal fluid shunt infections: a multicenter study",
@@ -14013,6 +15019,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.1
+ },
+ {
+  "key": "pmid:37851970",
+  "posted": 1697587200,
+  "authors": [
+   "Jennifer Tat"
+  ],
+  "link": "https://doi.org/10.1097/INF.0000000000004140",
+  "title": "A 20-Year Study of Intracranial Pyogenic Complications of Sinusitis in Children",
+  "journal": "The Pediatric infectious disease journal",
+  "year": 2024,
+  "doi": "10.1097/INF.0000000000004140",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37847573",
@@ -14269,6 +15288,19 @@
   "impact": 10.9
  },
  {
+  "key": "pmid:37792951",
+  "posted": 1696377600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1126/sciadv.adh0761",
+  "title": "History of primary-series and booster vaccination and protection against Omicron reinfection",
+  "journal": "Science advances",
+  "year": 2023,
+  "doi": "10.1126/sciadv.adh0761",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37780068",
   "posted": 1696204800,
   "authors": [
@@ -14332,6 +15364,19 @@
   "impact": 1.4
  },
  {
+  "key": "pmid:37740554",
+  "posted": 1695427200,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiad413",
+  "title": "Linezolid Population Pharmacokinetic Model in Plasma and Cerebrospinal Fluid Among Patients With Tuberculosis Meningitis",
+  "journal": "The Journal of infectious diseases",
+  "year": 2024,
+  "doi": "10.1093/infdis/jiad413",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37734937",
   "posted": 1695340800,
   "authors": [
@@ -14363,6 +15408,19 @@
   "last": "Jocelyn Srigley"
  },
  {
+  "key": "pmid:37735805",
+  "posted": 1695340800,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.3201/eid2910.230809",
+  "title": "Plasmodium knowlesi Infection in Traveler Returning to Canada from the Philippines, 2023",
+  "journal": "Emerging infectious diseases",
+  "year": 2023,
+  "doi": "10.3201/eid2910.230809",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37732492",
   "posted": 1695254400,
   "authors": [
@@ -14376,6 +15434,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.6
+ },
+ {
+  "key": "pmid:37717648",
+  "posted": 1694995200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.ijid.2023.09.005",
+  "title": "Short- and longer-term all-cause mortality among SARS-CoV-2- infected individuals and the pull-forward phenomenon in Qatar: a national cohort study",
+  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "year": 2023,
+  "doi": "10.1016/j.ijid.2023.09.005",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37716364",
@@ -14683,6 +15754,20 @@
   "impact": 1.1
  },
  {
+  "key": "pmid:37590386",
+  "posted": 1692230400,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1093/heapro/daad079",
+  "title": "Wellness Wheel Clinics: A First Nation community-partnered care model improving healthcare access, from healthcare providers' perspectives",
+  "journal": "Health promotion international",
+  "year": 2023,
+  "doi": "10.1093/heapro/daad079",
+  "source": "pubmed",
+  "last": "Stuart Skinner"
+ },
+ {
   "key": "pmid:37580641",
   "posted": 1692057600,
   "authors": [
@@ -14718,7 +15803,8 @@
   "posted": 1691712000,
   "authors": [
    "Alastair McAlpine",
-   "Jocelyn Srigley"
+   "Jocelyn Srigley",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1136/wjps-2023-000566",
   "title": "Comparison of pediatric ventriculo-peritoneal shunt infections arising in antibiotic-impregnated and standard catheters: a multicenter observational study",
@@ -14743,6 +15829,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.5
+ },
+ {
+  "key": "pmid:37555656",
+  "posted": 1691539200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taad106",
+  "title": "Bivalent mRNA-1273.214 vaccine effectiveness against SARS-CoV-2 omicron XBB* infections",
+  "journal": "Journal of travel medicine",
+  "year": 2023,
+  "doi": "10.1093/jtm/taad106",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37547855",
@@ -14808,6 +15907,19 @@
   "impact": 3.7
  },
  {
+  "key": "pmid:37533414",
+  "posted": 1691020800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.eclinm.2023.102102",
+  "title": "Population immunity of natural infection, primary-series vaccination, and booster vaccination in Qatar during the COVID-19 pandemic: an observational study",
+  "journal": "EClinicalMedicine",
+  "year": 2023,
+  "doi": "10.1016/j.eclinm.2023.102102",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37527902",
   "posted": 1690934400,
   "authors": [
@@ -14836,6 +15948,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
+ },
+ {
+  "key": "pmid:37524399",
+  "posted": 1690848000,
+  "authors": [
+   "Jennifer Tat"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.230269",
+  "title": "Blastomycosis",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2023,
+  "doi": "10.1503/cmaj.230269",
+  "source": "pubmed",
+  "first": "Jennifer Tat"
  },
  {
   "key": "pmid:37519440",
@@ -14871,6 +15997,33 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:37515986",
+  "posted": 1690675200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.ebiom.2023.104734",
+  "title": "Effects of previous infection, vaccination, and hybrid immunity against symptomatic Alpha, Beta, and Delta SARS-CoV-2 infections: an observational study",
+  "journal": "EBioMedicine",
+  "year": 2023,
+  "doi": "10.1016/j.ebiom.2023.104734",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:37492820",
+  "posted": 1690329600,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.7759/cureus.40854",
+  "title": "A Rare Case of Locally Contracted Cutaneous Corynebacterium diphtheriae",
+  "journal": "Cureus",
+  "year": 2023,
+  "doi": "10.7759/cureus.40854",
+  "source": "pubmed",
+  "last": "Shivanjali Shankaran"
+ },
+ {
   "key": "pmid:37483960",
   "posted": 1690156800,
   "authors": [
@@ -14899,6 +16052,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.5
+ },
+ {
+  "key": "pmid:37484035",
+  "posted": 1690156800,
+  "authors": [
+   "Laura Sauvé"
+  ],
+  "link": "https://doi.org/10.1093/pch/pxad015",
+  "title": "La réduction du risque d'infection périnatale chez les nouveau-nés de mères dont les soins prénatals étaient inappropriés",
+  "journal": "Paediatrics & child health",
+  "year": 2023,
+  "doi": "10.1093/pch/pxad015",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:37484040",
+  "posted": 1690156800,
+  "authors": [
+   "Laura Sauvé"
+  ],
+  "link": "https://doi.org/10.1093/pch/pxad014",
+  "title": "Reducing perinatal infection risk in newborns of mothers who received inadequate prenatal care",
+  "journal": "Paediatrics & child health",
+  "year": 2023,
+  "doi": "10.1093/pch/pxad014",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37478805",
@@ -14933,6 +16112,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.6
+ },
+ {
+  "key": "pmid:37467665",
+  "posted": 1689811200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.ebiom.2023.104721",
+  "title": "Inflammatory profiles in febrile children with moderate and severe malnutrition presenting at-hospital in Uganda are associated with increased mortality",
+  "journal": "EBioMedicine",
+  "year": 2023,
+  "doi": "10.1016/j.ebiom.2023.104721",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:37467300",
@@ -15222,6 +16415,19 @@
   "last": "David Patrick"
  },
  {
+  "key": "pmid:37379564",
+  "posted": 1687910400,
+  "authors": [
+   "Michael Payne"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0267137",
+  "title": "Increasing SARS-CoV-2 testing capacity through specimen pooling: An acute care center experience",
+  "journal": "PloS one",
+  "year": 2023,
+  "doi": "10.1371/journal.pone.0267137",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37368867",
   "posted": 1687824000,
   "authors": [
@@ -15283,6 +16489,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.6
+ },
+ {
+  "key": "pmid:37350754",
+  "posted": 1687478400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1080/10408398.2023.2217921",
+  "title": "A review of rapid food safety testing: using lateral flow assay platform to detect foodborne pathogens",
+  "journal": "Critical reviews in food science and nutrition",
+  "year": 2024,
+  "doi": "10.1080/10408398.2023.2217921",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37342314",
@@ -15379,6 +16598,19 @@
   "first": "Christine Lee"
  },
  {
+  "key": "pmid:37335754",
+  "posted": 1687132800,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/jpids/piad045",
+  "title": "Estimating the Incidence of First RSV Hospitalization in Children Born in Ontario, Canada",
+  "journal": "Journal of the Pediatric Infectious Diseases Society",
+  "year": 2023,
+  "doi": "10.1093/jpids/piad045",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37330139",
   "posted": 1687046400,
   "authors": [
@@ -15413,6 +16645,19 @@
   "impact": 6.0,
   "first": "Gordon Ritchie",
   "last": "Nancy Matic"
+ },
+ {
+  "key": "pmid:37328764",
+  "posted": 1686960000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1186/s12905-023-02460-7",
+  "title": "Development of a predictive model for identifying women vulnerable to HIV in Chicago",
+  "journal": "BMC women's health",
+  "year": 2023,
+  "doi": "10.1186/s12905-023-02460-7",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37321615",
@@ -15696,6 +16941,32 @@
   "impact": 5.6
  },
  {
+  "key": "pmid:37274182",
+  "posted": 1685923200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofad282",
+  "title": "Association Between Cycle Threshold Value and Vaccination Status Among Severe Acute Respiratory Syndrome Coronavirus 2 Omicron Variant Cases in Ontario, Canada, in December 2021",
+  "journal": "Open forum infectious diseases",
+  "year": 2023,
+  "doi": "10.1093/ofid/ofad282",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:37273292",
+  "posted": 1685923200,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.7759/cureus.38506",
+  "title": "Immune Reconstitution Inflammatory Syndrome Reaction in Patient on Long-Term Prednisone",
+  "journal": "Cureus",
+  "year": 2023,
+  "doi": "10.7759/cureus.38506",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:37257867",
   "posted": 1685577600,
   "authors": [
@@ -15814,6 +17085,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 5.2
+ },
+ {
+  "key": "pmid:37228022",
+  "posted": 1684972800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taad052",
+  "title": "Middle East respiratory syndrome coronavirus and the 2022 world cup football tournament in Qatar",
+  "journal": "Journal of travel medicine",
+  "year": 2023,
+  "doi": "10.1093/jtm/taad052",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37224160",
@@ -16000,6 +17284,20 @@
   "impact": 6.0
  },
  {
+  "key": "pmid:37151070",
+  "posted": 1683504000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.2174/1570162X21666230505152846",
+  "title": "Biomarkers of Growth Faltering and Neurodevelopmental Delay in Children who are HIV-Exposed but Uninfected: A Systematic Review",
+  "journal": "Current HIV research",
+  "year": 2023,
+  "doi": "10.2174/1570162X21666230505152846",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:37143066",
   "posted": 1683244800,
   "authors": [
@@ -16029,6 +17327,33 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.3
+ },
+ {
+  "key": "pmid:37116861",
+  "posted": 1682726400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.cmi.2023.04.025",
+  "title": "Molecular characterization of Candida auris outbreak isolates in Qatar from patients with COVID-19 reveals the emergence of isolates resistant to three classes of antifungal drugs",
+  "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+  "year": 2023,
+  "doi": "10.1016/j.cmi.2023.04.025",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:37110346",
+  "posted": 1682640000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.3390/microorganisms11040923",
+  "title": "Pediatric Malaria with Respiratory Distress: Prognostic Significance of Point-of-Care Lactate",
+  "journal": "Microorganisms",
+  "year": 2023,
+  "doi": "10.3390/microorganisms11040923",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:37103776",
@@ -16314,6 +17639,20 @@
   "first": "Suefay Liu"
  },
  {
+  "key": "pmid:37003423",
+  "posted": 1680393600,
+  "authors": [
+   "Jennifer Tat"
+  ],
+  "link": "https://doi.org/10.1016/j.jse.2023.02.135",
+  "title": "Arthroscopic tissue biopsy as a preoperative diagnostic test for periprosthetic shoulder arthroplasty infections: a systematic review and meta-analysis",
+  "journal": "Journal of shoulder and elbow surgery",
+  "year": 2023,
+  "doi": "10.1016/j.jse.2023.02.135",
+  "source": "pubmed",
+  "first": "Jennifer Tat"
+ },
+ {
   "key": "pmid:36998629",
   "posted": 1680307200,
   "authors": [
@@ -16343,6 +17682,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 11.4
+ },
+ {
+  "key": "pmid:37000033",
+  "posted": 1680307200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1021/acs.analchem.2c04630",
+  "title": "Genotyping SARS-CoV-2 Variants Using Ratiometric Nucleic Acid Barcode Panels",
+  "journal": "Analytical chemistry",
+  "year": 2023,
+  "doi": "10.1021/acs.analchem.2c04630",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36986869",
@@ -16470,6 +17822,19 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:36963058",
+  "posted": 1679702400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1371/journal.pgph.0001608",
+  "title": "Geographic clustering of travel-acquired infections in Ontario, Canada, 2008-2020",
+  "journal": "PLOS global public health",
+  "year": 2023,
+  "doi": "10.1371/journal.pgph.0001608",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36950028",
   "posted": 1679616000,
   "authors": [
@@ -16498,6 +17863,33 @@
   "source": "pubmed",
   "oa": false,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:36941250",
+  "posted": 1679443200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1080/14767058.2023.2191774",
+  "title": "Letter to the editor regarding the article: comparison of obstetric to institutional antibiogram as an approach to advance antimicrobial stewardship in maternal care",
+  "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+  "year": 2023,
+  "doi": "10.1080/14767058.2023.2191774",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:36942534",
+  "posted": 1679443200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciad148",
+  "title": "Evaluating the Impact of Statin Use on Influenza Vaccine Effectiveness and Influenza Infection in Older Adults",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2023,
+  "doi": "10.1093/cid/ciad148",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36937263",
@@ -16605,6 +17997,19 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:36913963",
+  "posted": 1678752000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/S1473-3099(23)00058-0",
+  "title": "Long-term COVID-19 booster effectiveness by infection history and clinical vulnerability and immune imprinting: a retrospective population-based cohort study",
+  "journal": "The Lancet. Infectious diseases",
+  "year": 2023,
+  "doi": "10.1016/S1473-3099(23)00058-0",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36893502",
   "posted": 1678406400,
   "authors": [
@@ -16648,6 +18053,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.6
+ },
+ {
+  "key": "pmid:36882416",
+  "posted": 1678233600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1038/s41467-023-36566-1",
+  "title": "Effectiveness of mRNA COVID-19 vaccine booster doses against Omicron severe outcomes",
+  "journal": "Nature communications",
+  "year": 2023,
+  "doi": "10.1038/s41467-023-36566-1",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36874687",
@@ -16792,6 +18210,32 @@
   "impact": 25.4
  },
  {
+  "key": "pmid:36844759",
+  "posted": 1677542400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1016/j.idm.2023.02.003",
+  "title": "Comparing the transmission potential from sequence and surveillance data of 2009 North American influenza pandemic waves",
+  "journal": "Infectious Disease Modelling",
+  "year": 2023,
+  "doi": "10.1016/j.idm.2023.02.003",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36849176",
+  "posted": 1677542400,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.220951",
+  "title": "Primary varicella in 2 adult immigrants to Canada",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2023,
+  "doi": "10.1503/cmaj.220951",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36839501",
   "posted": 1677369600,
   "authors": [
@@ -16822,6 +18266,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.5
+ },
+ {
+  "key": "pmid:36824313",
+  "posted": 1677283200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1111/irv.13073",
+  "title": "Results from the second WHO external quality assessment for the molecular detection of respiratory syncytial virus, 2019-2020",
+  "journal": "Influenza and other respiratory viruses",
+  "year": 2023,
+  "doi": "10.1111/irv.13073",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36806593",
@@ -16904,6 +18361,19 @@
   "impact": 2.3
  },
  {
+  "key": "pmid:36790320",
+  "posted": 1676505600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1002/chem.202300075",
+  "title": "Detection of Large Genomic RNA via DNAzyme-Mediated RNA Cleavage and Rolling Circle Amplification: SARS-CoV-2 as a Model",
+  "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+  "year": 2023,
+  "doi": "10.1002/chem.202300075",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36786646",
   "posted": 1676419200,
   "authors": [
@@ -16929,6 +18399,32 @@
   "journal": "JAMA network open",
   "year": 2023,
   "doi": "10.1001/jamanetworkopen.2022.55758",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36756631",
+  "posted": 1675987200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofac648",
+  "title": "Environmental Surface Contamination With Monkeypox Virus in the Ambulatory Setting in Toronto, Canada",
+  "journal": "Open forum infectious diseases",
+  "year": 2023,
+  "doi": "10.1093/ofid/ofac648",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36754426",
+  "posted": 1675900800,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1136/bmj-2022-074035",
+  "title": "Maternal mRNA covid-19 vaccination during pregnancy and delta or omicron infection or hospital admission in infants: test negative design study",
+  "journal": "BMJ (Clinical research ed.)",
+  "year": 2023,
+  "doi": "10.1136/bmj-2022-074035",
   "source": "pubmed"
  },
  {
@@ -16960,6 +18456,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 3.0
+ },
+ {
+  "key": "pmid:36738760",
+  "posted": 1675555200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/S1473-3099(23)00005-1",
+  "title": "BNT162b2 antigen dose and SARS-CoV-2 omicron infection in adolescents",
+  "journal": "The Lancet. Infectious diseases",
+  "year": 2023,
+  "doi": "10.1016/S1473-3099(23)00005-1",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36735222",
@@ -17019,7 +18528,8 @@
   "key": "pmid:36729117",
   "posted": 1675382400,
   "authors": [
-   "Agatha Jassem"
+   "Agatha Jassem",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.2807/1560-7917.ES.2023.28.5.2300043",
   "title": "Vaccine effectiveness estimates from an early-season influenza A(H3N2) epidemic, including unique genetic diversity with reassortment, Canada, 2022/23",
@@ -17298,6 +18808,19 @@
   "last": "Daniel Leung"
  },
  {
+  "key": "pmid:36652342",
+  "posted": 1674086400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMc2214114",
+  "title": "Protection against Reinfection with the Omicron BA.2.75 Subvariant",
+  "journal": "The New England journal of medicine",
+  "year": 2023,
+  "doi": "10.1056/NEJMc2214114",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36649247",
   "posted": 1674000000,
   "authors": [
@@ -17341,6 +18864,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.3
+ },
+ {
+  "key": "pmid:36632417",
+  "posted": 1673568000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofac664",
+  "title": "Burden of Severe Illness Associated With Laboratory-Confirmed Influenza in Adults Aged 50-64 Years, 2010-2011 to 2016-2017",
+  "journal": "Open forum infectious diseases",
+  "year": 2023,
+  "doi": "10.1093/ofid/ofac664",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36609358",
@@ -17518,6 +19054,19 @@
   "last": "Dave Goldfarb"
  },
  {
+  "key": "pmid:36593649",
+  "posted": 1672790400,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1136/bmjgh-2022-008907",
+  "title": "The role of emergent champions in policy implementation for decentralised drug-resistant tuberculosis care in South Africa",
+  "journal": "BMJ global health",
+  "year": 2022,
+  "doi": "10.1136/bmjgh-2022-008907",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36579780",
   "posted": 1672358400,
   "authors": [
@@ -17624,6 +19173,33 @@
   "last": "Horacio Bach"
  },
  {
+  "key": "pmid:36560606",
+  "posted": 1671840000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.3390/v14122602",
+  "title": "Chitinase-3-like Protein 1 Is Associated with Poor Virologic Control and Immune Activation in Children Living with HIV",
+  "journal": "Viruses",
+  "year": 2022,
+  "doi": "10.3390/v14122602",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36562081",
+  "posted": 1671840000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/20477724.2022.2160885",
+  "title": "Circulating markers of neutrophil activation and lung injury in pediatric pneumonia in low-resource settings",
+  "journal": "Pathogens and global health",
+  "year": 2023,
+  "doi": "10.1080/20477724.2022.2160885",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:36545783",
   "posted": 1671753600,
   "authors": [
@@ -17681,6 +19257,19 @@
   "impact": 2.3
  },
  {
+  "key": "pmid:36542362",
+  "posted": 1671667200,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.25318/82-003-x202201200004-eng",
+  "title": "Sociodemographic Disparities in COVID-19 Vaccine Uptake and Vaccination Intent in Canada",
+  "journal": "Health reports",
+  "year": 2022,
+  "doi": "10.25318/82-003-x202201200004-eng",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36537362",
   "posted": 1671580800,
   "authors": [
@@ -17727,6 +19316,19 @@
   "oa": false,
   "impact": 11.4,
   "last": "Kevin Afra"
+ },
+ {
+  "key": "pmid:36520671",
+  "posted": 1671148800,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1021/jacs.2c09870",
+  "title": "Three on Three: Universal and High-Affinity Molecular Recognition of the Symmetric Homotrimeric Spike Protein of SARS-CoV-2 with a Symmetric Homotrimeric Aptamer",
+  "journal": "Journal of the American Chemical Society",
+  "year": 2022,
+  "doi": "10.1021/jacs.2c09870",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36516548",
@@ -17791,6 +19393,19 @@
   "oa": true,
   "impact": 13.3,
   "last": "Yossaf Av-Gay"
+ },
+ {
+  "key": "pmid:36482216",
+  "posted": 1670630400,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciac932",
+  "title": "A Phase 2A Trial of the Safety and Tolerability of Increased Dose Rifampicin and Adjunctive Linezolid, With or Without Aspirin, for Human Immunodeficiency Virus-Associated Tuberculous Meningitis: The LASER-TBM Trial",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2023,
+  "doi": "10.1093/cid/ciac932",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36476452",
@@ -17884,6 +19499,47 @@
   "impact": 6.3
  },
  {
+  "key": "pmid:36451299",
+  "posted": 1669939200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1111/hiv.13449",
+  "title": "Evolution of prevention of vertical HIV transmission in Uganda: 2008-2017",
+  "journal": "HIV medicine",
+  "year": 2023,
+  "doi": "10.1111/hiv.13449",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:36450441",
+  "posted": 1669852800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1136/archdischild-2022-324559",
+  "title": "Cerebrospinal fluid shunt infections in children",
+  "journal": "Archives of disease in childhood",
+  "year": 2023,
+  "doi": "10.1136/archdischild-2022-324559",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:36448814",
+  "posted": 1669852800,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1128/jcm.01204-22",
+  "title": "Utility of the Signal-to-Cutoff Ratio and Antigen Index from Fourth- and Fifth-Generation HIV-1/HIV-2 Antigen/Antibody Assays for the Diagnosis of Acute HIV Infection: Applicability for Real-Time Use for Immediate Initiation of Antiretroviral Therapy",
+  "journal": "Journal of clinical microbiology",
+  "year": 2022,
+  "doi": "10.1128/jcm.01204-22",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36442064",
   "posted": 1669680000,
   "authors": [
@@ -17944,6 +19600,20 @@
   "last": "William Connors"
  },
  {
+  "key": "pmid:36409090",
+  "posted": 1669075200,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1128/spectrum.03442-22",
+  "title": "Microbiological Characterization of Actinotignum schaalii Strains Causing Invasive Infections during a Multiyear Period in a Large Canadian Health Care Region",
+  "journal": "Microbiology spectrum",
+  "year": 2022,
+  "doi": "10.1128/spectrum.03442-22",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
+ },
+ {
   "key": "pmid:36399361",
   "posted": 1668816000,
   "authors": [
@@ -17972,6 +19642,19 @@
   "impact": 3.7
  },
  {
+  "key": "pmid:36389298",
+  "posted": 1668729600,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.21037/jtd-22-287",
+  "title": "A comprehensive overview of pneumococcal vaccination recommendations for adults in South Africa, 2022",
+  "journal": "Journal of thoracic disease",
+  "year": 2022,
+  "doi": "10.21037/jtd-22-287",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36381253",
   "posted": 1668643200,
   "authors": [
@@ -17989,6 +19672,19 @@
   "oa": true,
   "impact": 0.8,
   "last": "Yazdan Mirzanejad"
+ },
+ {
+  "key": "pmid:36375482",
+  "posted": 1668470400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/S2666-5247(22)00287-7",
+  "title": "Protection from previous natural infection compared with mRNA vaccination against SARS-CoV-2 infection and severe COVID-19 in Qatar: a retrospective cohort study",
+  "journal": "The Lancet. Microbe",
+  "year": 2022,
+  "doi": "10.1016/S2666-5247(22)00287-7",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36366515",
@@ -18216,6 +19912,20 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:36337353",
+  "posted": 1667865600,
+  "authors": [
+   "Shaqil Peermohamed"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2021-0027",
+  "title": "Bacteremia and polyarticular septic arthritis secondary to Moraxella bovis in a pregnant patient with HIV who injects drugs",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2022,
+  "doi": "10.3138/jammi-2021-0027",
+  "source": "pubmed",
+  "last": "Shaqil Peermohamed"
+ },
+ {
   "key": "pmid:36336339",
   "posted": 1667779200,
   "authors": [
@@ -18264,6 +19974,19 @@
   "impact": 5.9
  },
  {
+  "key": "pmid:36327164",
+  "posted": 1667520000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.15585/mmwr.mm7144e1",
+  "title": "Severe Monkeypox in Hospitalized Patients - United States, August 10-October 10, 2022",
+  "journal": "MMWR. Morbidity and mortality weekly report",
+  "year": 2022,
+  "doi": "10.15585/mmwr.mm7144e1",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:38298531",
   "posted": 1667433600,
   "authors": [
@@ -18277,6 +20000,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.1
+ },
+ {
+  "key": "pmid:36322837",
+  "posted": 1667433600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMoa2210058",
+  "title": "Covid-19 Vaccine Protection among Children and Adolescents in Qatar",
+  "journal": "The New England journal of medicine",
+  "year": 2022,
+  "doi": "10.1056/NEJMoa2210058",
+  "source": "pubmed"
  },
  {
   "key": "doi.org/10.1016/j.cjco.2022.07.010",
@@ -18408,6 +20144,19 @@
   "last": "David Moore"
  },
  {
+  "key": "pmid:36269702",
+  "posted": 1666396800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0276234",
+  "title": "Sex as a determinant of disease severity and clinical outcome in febrile children under five presenting to a regional referral hospital in Uganda",
+  "journal": "PloS one",
+  "year": 2022,
+  "doi": "10.1371/journal.pone.0276234",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36258173",
   "posted": 1666137600,
   "authors": [
@@ -18500,6 +20249,46 @@
   "source": "pubmed",
   "oa": true,
   "impact": 10.9
+ },
+ {
+  "key": "pmid:36223534",
+  "posted": 1665619200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMc2211055",
+  "title": "Immune Imprinting and Protection against Repeat Reinfection with SARS-CoV-2",
+  "journal": "The New England journal of medicine",
+  "year": 2022,
+  "doi": "10.1056/NEJMc2211055",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36223653",
+  "posted": 1665619200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.3201/eid2812.221160",
+  "title": "Monkeypox Virus Detection in Different Clinical Specimen Types",
+  "journal": "Emerging infectious diseases",
+  "year": 2022,
+  "doi": "10.3201/eid2812.221160",
+  "source": "pubmed",
+  "last": "Jonathan Gubbay"
+ },
+ {
+  "key": "pmid:36222515",
+  "posted": 1665619200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1128/jcm.00665-22",
+  "title": "A Prolonged Outbreak of Human Adenovirus A31 (HAdV-A31) Infection on a Pediatric Hematopoietic Stem Cell Transplantation Ward with Whole Genome Sequencing Evidence of International Linkages",
+  "journal": "Journal of clinical microbiology",
+  "year": 2022,
+  "doi": "10.1128/jcm.00665-22",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36214688",
@@ -18599,6 +20388,19 @@
   "impact": 6.7
  },
  {
+  "key": "pmid:36198139",
+  "posted": 1665014400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMc2209306",
+  "title": "Protective Effect of Previous SARS-CoV-2 Infection against Omicron BA.4 and BA.5 Subvariants",
+  "journal": "The New England journal of medicine",
+  "year": 2022,
+  "doi": "10.1056/NEJMc2209306",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36191940",
   "posted": 1664841600,
   "authors": [
@@ -18627,6 +20429,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.7
+ },
+ {
+  "key": "pmid:36177014",
+  "posted": 1664582400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3389/fimmu.2022.984784",
+  "title": "Effects of SARS-CoV-2 Alpha, Beta, and Delta variants, age, vaccination, and prior infection on infectiousness of SARS-CoV-2 infections",
+  "journal": "Frontiers in immunology",
+  "year": 2022,
+  "doi": "10.3389/fimmu.2022.984784",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36179099",
+  "posted": 1664582400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taac109",
+  "title": "Duration of immune protection of SARS-CoV-2 natural infection against reinfection",
+  "journal": "Journal of travel medicine",
+  "year": 2022,
+  "doi": "10.1093/jtm/taac109",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36174438",
@@ -18663,6 +20491,19 @@
   "oa": true,
   "impact": 7.6,
   "last": "Jeffrey Joy"
+ },
+ {
+  "key": "pmid:36169260",
+  "posted": 1664409600,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.2217/fmb-2022-0049",
+  "title": "Characterizing Actinotignum schaalii infections in a large Canadian healthcare region",
+  "journal": "Future microbiology",
+  "year": 2022,
+  "doi": "10.2217/fmb-2022-0049",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36159791",
@@ -18770,7 +20611,8 @@
   "key": "pmid:36148674",
   "posted": 1663977600,
   "authors": [
-   "Agatha Jassem"
+   "Agatha Jassem",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.2807/1560-7917.ES.2022.27.38.2200720",
   "title": "Influenza vaccine effectiveness against A(H3N2) during the delayed 2021/22 epidemic in Canada",
@@ -18797,6 +20639,46 @@
   "impact": 9.0
  },
  {
+  "key": "pmid:36150023",
+  "posted": 1663977600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taac107",
+  "title": "Resurgence of influenza A infections in children after the relaxation of COVID-19-related social distancing measures and normalization of international travel in Qatar",
+  "journal": "Journal of travel medicine",
+  "year": 2022,
+  "doi": "10.1093/jtm/taac107",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:36147595",
+  "posted": 1663977600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofac449",
+  "title": "Effectiveness of COVID-19 Vaccines Over Time Prior to Omicron Emergence in Ontario, Canada: Test-Negative Design Study",
+  "journal": "Open forum infectious diseases",
+  "year": 2022,
+  "doi": "10.1093/ofid/ofac449",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:36136332",
+  "posted": 1663891200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1001/jamanetworkopen.2022.32760",
+  "title": "Estimated Effectiveness of COVID-19 Vaccines Against Omicron or Delta Symptomatic Infection and Severe Outcomes",
+  "journal": "JAMA network open",
+  "year": 2022,
+  "doi": "10.1001/jamanetworkopen.2022.32760",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:36121252",
   "posted": 1663632000,
   "authors": [
@@ -18812,6 +20694,20 @@
   "oa": true,
   "impact": 4.8,
   "last": "Dave Goldfarb"
+ },
+ {
+  "key": "pmid:36105872",
+  "posted": 1663286400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.eclinm.2022.101638",
+  "title": "Virus kinetics and biochemical derangements among children with Ebolavirus disease",
+  "journal": "EClinicalMedicine",
+  "year": 2022,
+  "doi": "10.1016/j.eclinm.2022.101638",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:36104675",
@@ -18873,6 +20769,19 @@
   "oa": true,
   "impact": 2.9,
   "last": "Daniel Leung"
+ },
+ {
+  "key": "pmid:36076208",
+  "posted": 1662681600,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1186/s12889-022-14090-z",
+  "title": "Measuring inequalities in COVID-19 vaccination uptake and intent: results from the Canadian Community Health Survey 2021",
+  "journal": "BMC public health",
+  "year": 2022,
+  "doi": "10.1186/s12889-022-14090-z",
+  "source": "pubmed"
  },
  {
   "key": "pmid:36053578",
@@ -19030,6 +20939,20 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:36004318",
+  "posted": 1661472000,
+  "authors": [
+   "Jason Zou"
+  ],
+  "link": "https://doi.org/10.1093/ofid/ofac395",
+  "title": "Seropositivity, Risks, and Morbidity From Varicella-Zoster Virus Infections in an Adult PWH Cohort From 2000-2020",
+  "journal": "Open forum infectious diseases",
+  "year": 2022,
+  "doi": "10.1093/ofid/ofac395",
+  "source": "pubmed",
+  "first": "Jason Zou"
+ },
+ {
   "key": "pmid:35996447",
   "posted": 1661299200,
   "authors": [
@@ -19077,6 +21000,19 @@
   "oa": true,
   "impact": 4.0,
   "last": "Julie Bettinger"
+ },
+ {
+  "key": "pmid:35982540",
+  "posted": 1660953600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciac654",
+  "title": "Environmental Testing of Surfaces in the Room of a Patient With Mpox",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2023,
+  "doi": "10.1093/cid/ciac654",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35978535",
@@ -19235,6 +21171,32 @@
   "source": "pubmed",
   "oa": true,
   "impact": 12.2
+ },
+ {
+  "key": "pmid:35945213",
+  "posted": 1660089600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41467-022-32363-4",
+  "title": "Protection of Omicron sub-lineage infection against reinfection with another Omicron sub-lineage",
+  "journal": "Nature communications",
+  "year": 2022,
+  "doi": "10.1038/s41467-022-32363-4",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35942812",
+  "posted": 1660089600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiac340",
+  "title": "Intestinal Injury in Ugandan Children Hospitalized With Malaria",
+  "journal": "The Journal of infectious diseases",
+  "year": 2022,
+  "doi": "10.1093/infdis/jiac340",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35936225",
@@ -19491,7 +21453,8 @@
   "key": "pmid:35879995",
   "posted": 1658880000,
   "authors": [
-   "Muhammad Morshed"
+   "Muhammad Morshed",
+   "Patrick Tang"
   ],
   "link": "https://doi.org/10.1038/s43856-022-00127-2",
   "title": "A diagnostic classifier for gene expression-based identification of early Lyme disease",
@@ -19675,6 +21638,19 @@
   "impact": 2.3
  },
  {
+  "key": "pmid:35830474",
+  "posted": 1657756800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1371/journal.pmed.1004057",
+  "title": "Immune and endothelial activation markers and risk stratification of childhood pneumonia in Uganda: A secondary analysis of a prospective cohort study",
+  "journal": "PLoS medicine",
+  "year": 2022,
+  "doi": "10.1371/journal.pmed.1004057",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35797728",
   "posted": 1657238400,
   "authors": [
@@ -19690,6 +21666,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:35796674",
+  "posted": 1657238400,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taac080",
+  "title": "A case of disseminated histoplasmosis mimicking miliary tuberculosis",
+  "journal": "Journal of travel medicine",
+  "year": 2022,
+  "doi": "10.1093/jtm/taac080",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35792197",
@@ -19738,6 +21727,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:35788085",
+  "posted": 1657065600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.7189/jogh.12.05032",
+  "title": "COVID-19 disease severity in persons infected with the Omicron variant compared with the Delta variant in Qatar",
+  "journal": "Journal of global health",
+  "year": 2022,
+  "doi": "10.7189/jogh.12.05032",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35775280",
   "posted": 1656720000,
   "authors": [
@@ -19751,6 +21753,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.0
+ },
+ {
+  "key": "pmid:35773743",
+  "posted": 1656633600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1186/s12916-022-02410-4",
+  "title": "Blackwater fever and acute kidney injury in children hospitalized with an acute febrile illness: pathophysiology and prognostic significance",
+  "journal": "BMC medicine",
+  "year": 2022,
+  "doi": "10.1186/s12916-022-02410-4",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35767434",
@@ -19831,6 +21846,19 @@
   "impact": 1.1
  },
  {
+  "key": "pmid:35760824",
+  "posted": 1656374400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1038/s41598-022-13995-4",
+  "title": "Emergence of a mutation in the nucleocapsid gene of SARS-CoV-2 interferes with PCR detection in Canada",
+  "journal": "Scientific reports",
+  "year": 2022,
+  "doi": "10.1038/s41598-022-13995-4",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35750544",
   "posted": 1656115200,
   "authors": [
@@ -19846,6 +21874,19 @@
   "impact": 4.0
  },
  {
+  "key": "pmid:35750065",
+  "posted": 1656115200,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1016/S1473-3099(22)00234-1",
+  "title": "Outcomes of flucytosine-containing combination treatment for cryptococcal meningitis in a South African national access programme: a cross-sectional observational study",
+  "journal": "The Lancet. Infectious diseases",
+  "year": 2022,
+  "doi": "10.1016/S1473-3099(22)00234-1",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35738558",
   "posted": 1656028800,
   "authors": [
@@ -19859,6 +21900,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.2
+ },
+ {
+  "key": "pmid:35730216",
+  "posted": 1655942400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/13623699.2022.2081056",
+  "title": "Implementation of solar powered oxygen delivery in a conflict zone: preliminary findings from Somalia on feasibility and usefulness",
+  "journal": "Medicine, conflict, and survival",
+  "year": 2022,
+  "doi": "10.1080/13623699.2022.2081056",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:35723286",
@@ -19911,6 +21966,19 @@
   "impact": 1.7,
   "first": "Adriana Cabrera",
   "last": "Manish Sadarangani"
+ },
+ {
+  "key": "pmid:35704396",
+  "posted": 1655337600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMoa2203965",
+  "title": "Effects of Previous Infection and Vaccination on Symptomatic Omicron Infections",
+  "journal": "The New England journal of medicine",
+  "year": 2022,
+  "doi": "10.1056/NEJMoa2203965",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35701145",
@@ -19975,6 +22043,19 @@
   "impact": 4.0
  },
  {
+  "key": "pmid:35675322",
+  "posted": 1654732800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciac457",
+  "title": "Soluble Urokinase-Type Plasminogen Activator Receptor as a Prognostic Marker of Ugandan Children at Risk of Severe and Fatal Malaria",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2023,
+  "doi": "10.1093/cid/ciac457",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35668700",
   "posted": 1654646400,
   "authors": [
@@ -20032,6 +22113,19 @@
   "first": "Victoria Weaver"
  },
  {
+  "key": "pmid:35654888",
+  "posted": 1654214400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41467-022-30895-3",
+  "title": "Duration of mRNA vaccine protection against SARS-CoV-2 Omicron BA.1 and BA.2 subvariants in Qatar",
+  "journal": "Nature communications",
+  "year": 2022,
+  "doi": "10.1038/s41467-022-30895-3",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35649416",
   "posted": 1654128000,
   "authors": [
@@ -20067,7 +22161,8 @@
   "posted": 1654041600,
   "authors": [
    "Alastair McAlpine",
-   "Jocelyn Srigley"
+   "Jocelyn Srigley",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1093/jpids/piac037",
   "title": "Duration of Antibiotic Therapy and Timing of Shunt Reimplantation in Pediatric CSF Shunt Infections: A Retrospective Multicenter Case Series",
@@ -20077,6 +22172,33 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.0
+ },
+ {
+  "key": "pmid:35639932",
+  "posted": 1654041600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taac068",
+  "title": "Effects of BA.1/BA.2 subvariant, vaccination and prior infection on infectiousness of SARS-CoV-2 omicron infections",
+  "journal": "Journal of travel medicine",
+  "year": 2022,
+  "doi": "10.1093/jtm/taac068",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35636482",
+  "posted": 1654041600,
+  "authors": [
+   "Jennifer Tat"
+  ],
+  "link": "https://doi.org/10.1016/j.amjmed.2022.05.005",
+  "title": "A Pseudotumor",
+  "journal": "The American journal of medicine",
+  "year": 2022,
+  "doi": "10.1016/j.amjmed.2022.05.005",
+  "source": "pubmed",
+  "first": "Jennifer Tat"
  },
  {
   "key": "pmid:35620558",
@@ -20142,6 +22264,33 @@
   "last": "Yossaf Av-Gay"
  },
  {
+  "key": "pmid:35617170",
+  "posted": 1653609600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1371/journal.pntd.0010399",
+  "title": "Bartonella quintana endocarditis in a child from Northern Manitoba, Canada",
+  "journal": "PLoS neglected tropical diseases",
+  "year": 2022,
+  "doi": "10.1371/journal.pntd.0010399",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35611653",
+  "posted": 1653523200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/jcm.02187-21",
+  "title": "Clinical Outcomes of Treated and Untreated C. difficile PCR-Positive/Toxin-Negative Adult Hospitalized Patients: a Quasi-Experimental Noninferiority Study",
+  "journal": "Journal of clinical microbiology",
+  "year": 2022,
+  "doi": "10.1128/jcm.02187-21",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
+ },
+ {
   "key": "pmid:35607951",
   "posted": 1653436800,
   "authors": [
@@ -20155,6 +22304,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.4
+ },
+ {
+  "key": "pmid:35608003",
+  "posted": 1653436800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taac065",
+  "title": "Variations in respiratory syncytial virus activity following the relaxation of COVID-19 restrictions in Qatar",
+  "journal": "Journal of travel medicine",
+  "year": 2022,
+  "doi": "10.1093/jtm/taac065",
+  "source": "pubmed",
+  "last": "Patrick Tang"
  },
  {
   "key": "pmid:35603533",
@@ -20225,6 +22388,19 @@
   "impact": 4.0
  },
  {
+  "key": "pmid:35576147",
+  "posted": 1652745600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1099/jmm.0.001499",
+  "title": "Reporting of RT-PCR cycle threshold (Ct) values during the first wave of COVID-19 in Qatar improved result interpretation in clinical and public health settings",
+  "journal": "Journal of medical microbiology",
+  "year": 2022,
+  "doi": "10.1099/jmm.0.001499",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35568306",
   "posted": 1652572800,
   "authors": [
@@ -20243,6 +22419,20 @@
   "impact": 6.0,
   "first": "Nancy Matic",
   "last": "Marc Romney"
+ },
+ {
+  "key": "pmid:35567486",
+  "posted": 1652572800,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taac061",
+  "title": "The impact of the COVID-19 pandemic on malaria in returning travellers in Canada: a retrospective population-based cohort study",
+  "journal": "Journal of travel medicine",
+  "year": 2022,
+  "doi": "10.1093/jtm/taac061",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
  },
  {
   "key": "pmid:35551522",
@@ -20392,10 +22582,24 @@
   "impact": 3.7
  },
  {
+  "key": "pmid:35491342",
+  "posted": 1651449600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1016/j.vaccine.2022.04.011",
+  "title": "Population immunity to measles in Canada using Canadian Health Measures survey data - A Canadian Immunization Research Network (CIRN) study",
+  "journal": "Vaccine",
+  "year": 2022,
+  "doi": "10.1016/j.vaccine.2022.04.011",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35477737",
   "posted": 1651190400,
   "authors": [
-   "Peter Tilley"
+   "Peter Tilley",
+   "Patrick Tang"
   ],
   "link": "https://doi.org/10.1038/s41598-022-10869-7",
   "title": "Comprehensive human amniotic fluid metagenomics supports the sterile womb hypothesis",
@@ -20454,6 +22658,19 @@
   "impact": 0.3
  },
  {
+  "key": "pmid:35467362",
+  "posted": 1650931200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/spectrum.00947-22",
+  "title": "Interepidemic Respiratory Syncytial Virus during the COVID-19 Pandemic",
+  "journal": "Microbiology spectrum",
+  "year": 2022,
+  "doi": "10.1128/spectrum.00947-22",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35461719",
   "posted": 1650844800,
   "authors": [
@@ -20471,6 +22688,20 @@
   "last": "Dave Goldfarb"
  },
  {
+  "key": "pmid:35456111",
+  "posted": 1650758400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.3390/pathogens11040436",
+  "title": "Pathophysiology of Acute Kidney Injury in Malaria and Non-Malarial Febrile Illness: A Prospective Cohort Study",
+  "journal": "Pathogens (Basel, Switzerland)",
+  "year": 2022,
+  "doi": "10.3390/pathogens11040436",
+  "source": "pubmed",
+  "first": "Michael Hawkes"
+ },
+ {
   "key": "pmid:35440485",
   "posted": 1650499200,
   "authors": [
@@ -20484,6 +22715,34 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.9
+ },
+ {
+  "key": "pmid:35442076",
+  "posted": 1650499200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/jcm.01246-21",
+  "title": "Photo Quiz: A 25-Year-Old Man with Hematuria and a Bladder Nodule",
+  "journal": "Journal of clinical microbiology",
+  "year": 2022,
+  "doi": "10.1128/jcm.01246-21",
+  "source": "pubmed",
+  "last": "Catherine Hogan"
+ },
+ {
+  "key": "pmid:35442073",
+  "posted": 1650499200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/jcm.01247-21",
+  "title": "Answer to April 2022 Photo Quiz",
+  "journal": "Journal of clinical microbiology",
+  "year": 2022,
+  "doi": "10.1128/jcm.01247-21",
+  "source": "pubmed",
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:35438175",
@@ -20619,6 +22878,33 @@
   "last": "Marthe Charles"
  },
  {
+  "key": "pmid:35404391",
+  "posted": 1649721600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciac275",
+  "title": "Coronavirus Disease 2019 Disease Severity in Children Infected With the Omicron Variant",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2022,
+  "doi": "10.1093/cid/ciac275",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35399560",
+  "posted": 1649721600,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.4102/sajid.v37i1.335",
+  "title": "SARS-CoV-2 infection in public hospital medical doctors in an Eastern Cape metro",
+  "journal": "Southern African journal of infectious diseases",
+  "year": 2022,
+  "doi": "10.4102/sajid.v37i1.335",
+  "source": "pubmed",
+  "last": "John Black"
+ },
+ {
   "key": "pmid:35397595",
   "posted": 1649635200,
   "authors": [
@@ -20685,7 +22971,8 @@
   "posted": 1649376000,
   "authors": [
    "Alastair McAlpine",
-   "Jocelyn Srigley"
+   "Jocelyn Srigley",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1097/INF.0000000000003513",
   "title": "Cerebrospinal Fluid Shunt Infections: A Multicenter Pediatric Study",
@@ -20887,6 +23174,19 @@
   "first": "Shannon Turvey"
  },
  {
+  "key": "pmid:35325492",
+  "posted": 1648166400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1111/apa.16345",
+  "title": "Importance of establishing antibody specificity in multisystem inflammatory syndrome in newborn during the COVID-19 pandemic",
+  "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+  "year": 2023,
+  "doi": "10.1111/apa.16345",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35320316",
   "posted": 1648080000,
   "authors": [
@@ -21076,6 +23376,32 @@
   "last": "Agatha Jassem"
  },
  {
+  "key": "pmid:35263534",
+  "posted": 1646870400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMoa2200797",
+  "title": "Effect of mRNA Vaccine Boosters against SARS-CoV-2 Omicron Infection in Qatar",
+  "journal": "The New England journal of medicine",
+  "year": 2022,
+  "doi": "10.1056/NEJMoa2200797",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35256135",
+  "posted": 1646784000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.aca.2022.339435",
+  "title": "A modular and reconfigurable open-channel gated device for the electrokinetic extraction of cell-free DNA assays",
+  "journal": "Analytica chimica acta",
+  "year": 2022,
+  "doi": "10.1016/j.aca.2022.339435",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35254166",
   "posted": 1646697600,
   "authors": [
@@ -21108,6 +23434,19 @@
   "impact": 2.0
  },
  {
+  "key": "pmid:35236355",
+  "posted": 1646352000,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1186/s12911-022-01790-0",
+  "title": "A treatment recommender clinical decision support system for personalized medicine: method development and proof-of-concept for drug resistant tuberculosis",
+  "journal": "BMC medical informatics and decision making",
+  "year": 2022,
+  "doi": "10.1186/s12911-022-01790-0",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35228535",
   "posted": 1646179200,
   "authors": [
@@ -21128,6 +23467,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 8.3
+ },
+ {
+  "key": "pmid:35225082",
+  "posted": 1646092800,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.1177/09564624221079070",
+  "title": "Effectiveness of an electronic health record model for HIV pre-exposure prophylaxis",
+  "journal": "International journal of STD & AIDS",
+  "year": 2022,
+  "doi": "10.1177/09564624221079070",
+  "source": "pubmed",
+  "last": "Shivanjali Shankaran"
  },
  {
   "key": "pmid:35217918",
@@ -21254,6 +23607,46 @@
   "impact": 7.0
  },
  {
+  "key": "pmid:35175905",
+  "posted": 1645142400,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1164/rccm.202107-1779OC",
+  "title": "An All-Oral 6-Month Regimen for Multidrug-Resistant Tuberculosis: A Multicenter, Randomized Controlled Clinical Trial (the NExT Study)",
+  "journal": "American journal of respiratory and critical care medicine",
+  "year": 2022,
+  "doi": "10.1164/rccm.202107-1779OC",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35170989",
+  "posted": 1645056000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1128/spectrum.00681-21",
+  "title": "Real-Time RT-PCR Allelic Discrimination Assay for Detection of N501Y Mutation in the Spike Protein of SARS-CoV-2 Associated with B.1.1.7 Variant of Concern",
+  "journal": "Microbiology spectrum",
+  "year": 2022,
+  "doi": "10.1128/spectrum.00681-21",
+  "source": "pubmed",
+  "last": "Jonathan Gubbay"
+ },
+ {
+  "key": "pmid:35169169",
+  "posted": 1645056000,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1038/s41598-022-06221-8",
+  "title": "Convalescent plasma in the treatment of moderate to severe COVID-19 pneumonia: a randomized controlled trial (PROTECT-Patient Trial)",
+  "journal": "Scientific reports",
+  "year": 2022,
+  "doi": "10.1038/s41598-022-06221-8",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35168055",
   "posted": 1644969600,
   "authors": [
@@ -21360,6 +23753,32 @@
   "impact": 20.7
  },
  {
+  "key": "pmid:35136602",
+  "posted": 1644451200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.7189/jogh.12.05004",
+  "title": "Characterizing the effective reproduction number during the COVID-19 pandemic: Insights from Qatar's experience",
+  "journal": "Journal of global health",
+  "year": 2022,
+  "doi": "10.7189/jogh.12.05004",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:35139269",
+  "posted": 1644451200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMc2200133",
+  "title": "Protection against the Omicron Variant from Previous SARS-CoV-2 Infection",
+  "journal": "The New England journal of medicine",
+  "year": 2022,
+  "doi": "10.1056/NEJMc2200133",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35134202",
   "posted": 1644364800,
   "authors": [
@@ -21374,6 +23793,19 @@
   "oa": true,
   "impact": 4.3,
   "last": "Daniel Leung"
+ },
+ {
+  "key": "pmid:35132198",
+  "posted": 1644364800,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1038/s41564-021-01053-0",
+  "title": "Effectiveness of COVID-19 vaccines against symptomatic SARS-CoV-2 infection and severe outcomes with variants of concern in Ontario",
+  "journal": "Nature microbiology",
+  "year": 2022,
+  "doi": "10.1038/s41564-021-01053-0",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35123432",
@@ -21440,6 +23872,19 @@
   "last": "Manish Sadarangani"
  },
  {
+  "key": "pmid:35100295",
+  "posted": 1643673600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0262897",
+  "title": "Assessing the performance of a serological point-of-care test in measuring detectable antibodies against SARS-CoV-2",
+  "journal": "PloS one",
+  "year": 2022,
+  "doi": "10.1371/journal.pone.0262897",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35093996",
   "posted": 1643587200,
   "authors": [
@@ -21486,6 +23931,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.6
+ },
+ {
+  "key": "pmid:35087035",
+  "posted": 1643414400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41467-022-28199-7",
+  "title": "Relative infectiousness of SARS-CoV-2 vaccine breakthrough infections, reinfections, and primary infections",
+  "journal": "Nature communications",
+  "year": 2022,
+  "doi": "10.1038/s41467-022-28199-7",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35084500",
@@ -21583,6 +24041,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.3
+ },
+ {
+  "key": "pmid:35074835",
+  "posted": 1643155200,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.211056",
+  "title": "A case of disseminated strongyloidiasis after multiple courses of immunosuppression",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2022,
+  "doi": "10.1503/cmaj.211056",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35068405",
@@ -21763,6 +24234,20 @@
   "last": "Theodore Steiner"
  },
  {
+  "key": "pmid:35040706",
+  "posted": 1642550400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1128/mbio.03789-21",
+  "title": "Vaccinating Children against COVID-19: Commentary and Mathematical Modeling",
+  "journal": "mBio",
+  "year": 2022,
+  "doi": "10.1128/mbio.03789-21",
+  "source": "pubmed",
+  "first": "Michael Hawkes"
+ },
+ {
   "key": "pmid:35033333",
   "posted": 1642377600,
   "authors": [
@@ -21808,6 +24293,33 @@
   "source": "pubmed",
   "oa": true,
   "impact": 12.2
+ },
+ {
+  "key": "pmid:35030468",
+  "posted": 1642204800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.cyto.2022.155794",
+  "title": "Soluble T cell immunoglobulin and mucin-domain containing protein 3 in children hospitalized with pneumonia in resource-limited settings",
+  "journal": "Cytokine",
+  "year": 2022,
+  "doi": "10.1016/j.cyto.2022.155794",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:35026987",
+  "posted": 1642204800,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1186/s12879-022-07032-y",
+  "title": "Effect of maternal vitamin D supplementation on nasal pneumococcal acquisition, carriage dynamics and carriage density in infants in Dhaka, Bangladesh",
+  "journal": "BMC infectious diseases",
+  "year": 2022,
+  "doi": "10.1186/s12879-022-07032-y",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35020094",
@@ -21974,6 +24486,20 @@
   "last": "Melanie Murray"
  },
  {
+  "key": "pmid:34954311",
+  "posted": 1640563200,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1016/j.ijid.2021.12.339",
+  "title": "A case of multisystem inflammatory syndrome in adults following natural infection and subsequent immunization",
+  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "year": 2022,
+  "doi": "10.1016/j.ijid.2021.12.339",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
+ },
+ {
   "key": "pmid:34947276",
   "posted": 1640390400,
   "authors": [
@@ -22021,6 +24547,20 @@
   "impact": 3.3
  },
  {
+  "key": "pmid:34937166",
+  "posted": 1640304000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/spectrum.01905-21",
+  "title": "Performance and Impact on Initial Antibiotic Choice of Direct Identification of Pathogens from Pediatric Blood Culture Bottles Using an In-House MALDI-TOF MS Protocol",
+  "journal": "Microbiology spectrum",
+  "year": 2021,
+  "doi": "10.1128/spectrum.01905-21",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
   "key": "pmid:34934020",
   "posted": 1640217600,
   "authors": [
@@ -22054,6 +24594,19 @@
   "impact": 3.9
  },
  {
+  "key": "pmid:34935861",
+  "posted": 1640217600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1001/jamainternmed.2021.7949",
+  "title": "Severity of Illness in Persons Infected With the SARS-CoV-2 Delta Variant vs Beta Variant in Qatar",
+  "journal": "JAMA internal medicine",
+  "year": 2022,
+  "doi": "10.1001/jamainternmed.2021.7949",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34932498",
   "posted": 1640131200,
   "authors": [
@@ -22085,6 +24638,33 @@
   "impact": 2.2
  },
  {
+  "key": "pmid:34929378",
+  "posted": 1640044800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.jgar.2021.12.007",
+  "title": "First report of NDM-1-producing Pseudomonas aeruginosa in the Arabian Peninsula",
+  "journal": "Journal of global antimicrobial resistance",
+  "year": 2022,
+  "doi": "10.1016/j.jgar.2021.12.007",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:34926027",
+  "posted": 1640044800,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.7759/cureus.19453",
+  "title": "Bacterial Sinusitis in the COVID-19 Era: A Reminder for Antibiotic Stewardship",
+  "journal": "Cureus",
+  "year": 2021,
+  "doi": "10.7759/cureus.19453",
+  "source": "pubmed",
+  "last": "Shivanjali Shankaran"
+ },
+ {
   "key": "pmid:34920686",
   "posted": 1639872000,
   "authors": [
@@ -22113,6 +24693,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
+ },
+ {
+  "key": "pmid:34914711",
+  "posted": 1639699200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1371/journal.pmed.1003879",
+  "title": "Introduction and expansion of the SARS-CoV-2 B.1.1.7 variant and reinfections in Qatar: A nationally representative cohort study",
+  "journal": "PLoS medicine",
+  "year": 2021,
+  "doi": "10.1371/journal.pmed.1003879",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34910140",
@@ -22276,6 +24869,19 @@
   "impact": 5.8
  },
  {
+  "key": "pmid:34878297",
+  "posted": 1639008000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/Spectrum.00785-21",
+  "title": "Evaluation of Rapid Immunochromatographic Tests for the Direct Detection of Extended Spectrum Beta-Lactamases and Carbapenemases in Enterobacterales Isolated from Positive Blood Cultures",
+  "journal": "Microbiology spectrum",
+  "year": 2021,
+  "doi": "10.1128/Spectrum.00785-21",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34874948",
   "posted": 1638921600,
   "authors": [
@@ -22289,6 +24895,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.4
+ },
+ {
+  "key": "pmid:34875584",
+  "posted": 1638921600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.cyto.2021.155775",
+  "title": "Interleukin-18 binding protein in infants and children hospitalized with pneumonia in low-resource settings",
+  "journal": "Cytokine",
+  "year": 2022,
+  "doi": "10.1016/j.cyto.2021.155775",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:34860253",
@@ -22492,6 +25112,19 @@
   "impact": 4.8
  },
  {
+  "key": "pmid:34824252",
+  "posted": 1637971200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1038/s41467-021-27215-6",
+  "title": "Risk-stratification of febrile African children at risk of sepsis using sTREM-1 as basis for a rapid triage test",
+  "journal": "Nature communications",
+  "year": 2021,
+  "doi": "10.1038/s41467-021-27215-6",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34819643",
   "posted": 1637884800,
   "authors": [
@@ -22588,6 +25221,20 @@
   "oa": true,
   "impact": 1.6,
   "last": "Mark Hull"
+ },
+ {
+  "key": "pmid:34794676",
+  "posted": 1637366400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.pcl.2021.08.008",
+  "title": "Pediatric Malaria: Global and North American Perspectives",
+  "journal": "Pediatric clinics of North America",
+  "year": 2022,
+  "doi": "10.1016/j.pcl.2021.08.008",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:34793614",
@@ -22800,6 +25447,33 @@
   "last": "Patrick Wong"
  },
  {
+  "key": "pmid:34756089",
+  "posted": 1636588800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/Spectrum.01122-21",
+  "title": "Fecal Carriage and Molecular Characterization of Carbapenemase-Producing Enterobacterales in the Pediatric Population in Qatar",
+  "journal": "Microbiology spectrum",
+  "year": 2021,
+  "doi": "10.1128/Spectrum.01122-21",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:34746712",
+  "posted": 1636416000,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1016/j.eclinm.2021.101091",
+  "title": "The geography of emergency department-based HIV testing in South Africa: Can patients link to care?",
+  "journal": "EClinicalMedicine",
+  "year": 2021,
+  "doi": "10.1016/j.eclinm.2021.101091",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34740976",
   "posted": 1636243200,
   "authors": [
@@ -22939,6 +25613,47 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.4
+ },
+ {
+  "key": "pmid:34728831",
+  "posted": 1635984000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41591-021-01583-4",
+  "title": "BNT162b2 and mRNA-1273 COVID-19 vaccine effectiveness against the SARS-CoV-2 Delta variant in Qatar",
+  "journal": "Nature medicine",
+  "year": 2021,
+  "doi": "10.1038/s41591-021-01583-4",
+  "source": "pubmed",
+  "first": "Patrick Tang"
+ },
+ {
+  "key": "pmid:34730438",
+  "posted": 1635984000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/Spectrum.00783-21",
+  "title": "Nasopharyngeal Expression of Angiotensin-Converting Enzyme 2 and Transmembrane Serine Protease 2 in Children within SARS-CoV-2-Infected Family Clusters",
+  "journal": "Microbiology spectrum",
+  "year": 2021,
+  "doi": "10.1128/Spectrum.00783-21",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:34724027",
+  "posted": 1635811200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1001/jama.2021.19623",
+  "title": "Association of Prior SARS-CoV-2 Infection With Risk of Breakthrough Infection Following mRNA Vaccination in Qatar",
+  "journal": "JAMA",
+  "year": 2021,
+  "doi": "10.1001/jama.2021.19623",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34716040",
@@ -23114,6 +25829,20 @@
   "impact": 7.0
  },
  {
+  "key": "pmid:34667667",
+  "posted": 1634774400,
+  "authors": [
+   "Shaqil Peermohamed"
+  ],
+  "link": "https://doi.org/10.7759/cureus.17989",
+  "title": "Disseminated Native Tricuspid Valve Infective Endocarditis and Vertebral Osteomyelitis Secondary to Veillonella dispar in a Patient Who Injects Drugs",
+  "journal": "Cureus",
+  "year": 2021,
+  "doi": "10.7759/cureus.17989",
+  "source": "pubmed",
+  "last": "Shaqil Peermohamed"
+ },
+ {
   "key": "pmid:34665013",
   "posted": 1634688000,
   "authors": [
@@ -23142,6 +25871,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.6
+ },
+ {
+  "key": "pmid:34657152",
+  "posted": 1634515200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciab909",
+  "title": "Severity, Criticality, and Fatality of the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Beta Variant",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2022,
+  "doi": "10.1093/cid/ciab909",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34649898",
@@ -23243,6 +25985,19 @@
   "impact": 5.8
  },
  {
+  "key": "pmid:34614327",
+  "posted": 1633564800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1056/NEJMoa2114114",
+  "title": "Waning of BNT162b2 Vaccine Protection against SARS-CoV-2 Infection in Qatar",
+  "journal": "The New England journal of medicine",
+  "year": 2021,
+  "doi": "10.1056/NEJMoa2114114",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34609485",
   "posted": 1633478400,
   "authors": [
@@ -23275,6 +26030,32 @@
   "oa": true,
   "impact": 1.2,
   "last": "Gregory Deans"
+ },
+ {
+  "key": "pmid:34605900",
+  "posted": 1633392000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/clinchem/hvab216",
+  "title": "SARS-CoV-2 Nucleocapsid Plasma Antigen for Diagnosis and Monitoring of COVID-19",
+  "journal": "Clinical chemistry",
+  "year": 2021,
+  "doi": "10.1093/clinchem/hvab216",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:34604487",
+  "posted": 1633392000,
+  "authors": [
+   "Shaqil Peermohamed"
+  ],
+  "link": "https://doi.org/10.1016/j.jdcr.2021.08.034",
+  "title": "A case of a pseudoneoplastic primary syphilis chancre on the neck",
+  "journal": "JAAD case reports",
+  "year": 2021,
+  "doi": "10.1016/j.jdcr.2021.08.034",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34598822",
@@ -23496,6 +26277,33 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.7
+ },
+ {
+  "key": "pmid:34529066",
+  "posted": 1631836800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1001/jamanetworkopen.2021.24650",
+  "title": "Seasonality of Respiratory Viruses at Northern Latitudes",
+  "journal": "JAMA network open",
+  "year": 2021,
+  "doi": "10.1001/jamanetworkopen.2021.24650",
+  "source": "pubmed",
+  "first": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:34525398",
+  "posted": 1631750400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.ijid.2021.09.006",
+  "title": "Real-Time SARS-CoV-2 Genotyping by High-Throughput Multiplex PCR Reveals the Epidemiology of the Variants of Concern in Qatar",
+  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "year": 2021,
+  "doi": "10.1016/j.ijid.2021.09.006",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34520745",
@@ -23766,7 +26574,8 @@
   "posted": 1629763200,
   "authors": [
    "Inna Sekirov",
-   "Muhammad Morshed"
+   "Muhammad Morshed",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.1016/j.diagmicrobio.2021.115412",
   "title": "Evaluation of commercial SARS-CoV-2 serological assays in Canadian public health laboratories",
@@ -23776,6 +26585,48 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.3
+ },
+ {
+  "key": "pmid:34420499",
+  "posted": 1629763200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/20477724.2021.1970909",
+  "title": "Perceptions of ebola virus disease among the bambuti hunter group: a mixed-methods study",
+  "journal": "Pathogens and global health",
+  "year": 2022,
+  "doi": "10.1080/20477724.2021.1970909",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:34424862",
+  "posted": 1629763200,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.4269/ajtmh.21-0481",
+  "title": "Bilateral Adrenal Histoplasmosis in an Immunocompetent Host",
+  "journal": "The American journal of tropical medicine and hygiene",
+  "year": 2021,
+  "doi": "10.4269/ajtmh.21-0481",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
+ },
+ {
+  "key": "pmid:34419924",
+  "posted": 1629676800,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.ebiom.2021.103546",
+  "title": "Nasopharyngeal metabolomics and machine learning approach for the diagnosis of influenza",
+  "journal": "EBioMedicine",
+  "year": 2021,
+  "doi": "10.1016/j.ebiom.2021.103546",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:34417191",
@@ -23791,6 +26642,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 1.9
+ },
+ {
+  "key": "pmid:34417165",
+  "posted": 1629590400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1136/bmj.n1943",
+  "title": "Effectiveness of BNT162b2 and mRNA-1273 covid-19 vaccines against symptomatic SARS-CoV-2 infection and severe covid-19 outcomes in Ontario, Canada: test negative design study",
+  "journal": "BMJ (Clinical research ed.)",
+  "year": 2021,
+  "doi": "10.1136/bmj.n1943",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34412784",
@@ -23893,6 +26757,19 @@
   "last": "Melanie Murray"
  },
  {
+  "key": "pmid:34386788",
+  "posted": 1628899200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1016/j.lana.2021.100015",
+  "title": "The impact of the COVID-19 pandemic on influenza, respiratory syncytial virus, and other seasonal respiratory virus circulation in Canada: A population-based study",
+  "journal": "Lancet regional health. Americas",
+  "year": 2021,
+  "doi": "10.1016/j.lana.2021.100015",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34380724",
   "posted": 1628812800,
   "authors": [
@@ -23939,6 +26816,20 @@
   "impact": 4.3
  },
  {
+  "key": "pmid:34369325",
+  "posted": 1628553600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1017/ice.2021.369",
+  "title": "Impact of coronavirus disease 2019 (COVID-19) pre-test probability on positive predictive value of high cycle threshold severe acute respiratory coronavirus virus 2 (SARS-CoV-2) real-time reverse transcription polymerase chain reaction (RT-PCR) test results",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2022,
+  "doi": "10.1017/ice.2021.369",
+  "source": "pubmed",
+  "first": "Jonathan Gubbay"
+ },
+ {
   "key": "pmid:34362800",
   "posted": 1628380800,
   "authors": [
@@ -23955,6 +26846,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
+ },
+ {
+  "key": "pmid:34363789",
+  "posted": 1628380800,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1016/S2352-3018(21)00151-X",
+  "title": "Risk factors for COVID-19-related in-hospital mortality in a high HIV and tuberculosis prevalence setting in South Africa: a cohort study",
+  "journal": "The lancet. HIV",
+  "year": 2021,
+  "doi": "10.1016/S2352-3018(21)00151-X",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34353396",
@@ -24002,6 +26906,20 @@
   "oa": false,
   "impact": 6.7,
   "last": "Troy Grennan"
+ },
+ {
+  "key": "pmid:34336062",
+  "posted": 1627948800,
+  "authors": [
+   "Laura Sauvé"
+  ],
+  "link": "https://doi.org/10.1093/pch/pxab025",
+  "title": "Group A streptococcal pharyngitis: A practical guide to diagnosis and treatment",
+  "journal": "Paediatrics & child health",
+  "year": 2021,
+  "doi": "10.1093/pch/pxab025",
+  "source": "pubmed",
+  "first": "Laura Sauvé"
  },
  {
   "key": "pmid:34305922",
@@ -24140,6 +27058,19 @@
   "last": "Aleksandra Stefanovic"
  },
  {
+  "key": "pmid:34286103",
+  "posted": 1626912000,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.12688/wellcomeopenres.16783.1",
+  "title": "Study protocol for a phase 2A trial of the safety and tolerability of increased dose rifampicin and adjunctive linezolid, with or without aspirin, for HIV-associated tuberculous meningitis [LASER-TBM]",
+  "journal": "Wellcome open research",
+  "year": 2021,
+  "doi": "10.12688/wellcomeopenres.16783.1",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34283213",
   "posted": 1626825600,
   "authors": [
@@ -24219,6 +27150,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:34267538",
+  "posted": 1626480000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.2147/IJNRD.S239157",
+  "title": "Malaria-Associated Acute Kidney Injury in African Children: Prevalence, Pathophysiology, Impact, and Management Challenges",
+  "journal": "International journal of nephrology and renovascular disease",
+  "year": 2021,
+  "doi": "10.2147/IJNRD.S239157",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34256707",
   "posted": 1626307200,
   "authors": [
@@ -24234,6 +27178,19 @@
   "oa": true,
   "impact": 7.1,
   "last": "Agatha Jassem"
+ },
+ {
+  "key": "pmid:34257090",
+  "posted": 1626307200,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.9778/cmajo.20200244",
+  "title": "Comparison of hospitalized patients with COVID-19 who did and did not live in residential care facilities in Montréal: a retrospective case series",
+  "journal": "CMAJ open",
+  "year": 2021,
+  "doi": "10.9778/cmajo.20200244",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34250191",
@@ -24270,6 +27227,46 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:34244681",
+  "posted": 1625961600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41591-021-01446-y",
+  "title": "mRNA-1273 COVID-19 vaccine effectiveness against the B.1.1.7 and B.1.351 variants and severe COVID-19 disease in Qatar",
+  "journal": "Nature medicine",
+  "year": 2021,
+  "doi": "10.1038/s41591-021-01446-y",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:34238985",
+  "posted": 1625875200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41598-021-93536-7",
+  "title": "In vitro Interleukin-7 treatment partially rescues MAIT cell dysfunction caused by SARS-CoV-2 infection",
+  "journal": "Scientific reports",
+  "year": 2021,
+  "doi": "10.1038/s41598-021-93536-7",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:34242243",
+  "posted": 1625875200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0253941",
+  "title": "Characteristics of SARS-CoV-2 testing for rapid diagnosis of COVID-19 during the initial stages of a global pandemic",
+  "journal": "PloS one",
+  "year": 2021,
+  "doi": "10.1371/journal.pone.0253941",
+  "source": "pubmed",
+  "last": "Jonathan Gubbay"
  },
  {
   "key": "pmid:34237020",
@@ -24351,6 +27348,19 @@
   "impact": 4.9
  },
  {
+  "key": "pmid:34220351",
+  "posted": 1625529600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v47i56a04",
+  "title": "Beyond flu: Trends in respiratory infection outbreaks in Ontario healthcare settings from 2007 to 2017, and implications for non-influenza outbreak management",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2021,
+  "doi": "10.14745/ccdr.v47i56a04",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34211186",
   "posted": 1625270400,
   "authors": [
@@ -24365,6 +27375,61 @@
   "oa": true,
   "impact": 25.2,
   "first": "Manish Sadarangani"
+ },
+ {
+  "key": "pmid:34213563",
+  "posted": 1625270400,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1093/jpids/piab043",
+  "title": "Systematic Review and Meta-Analysis of Diagnostic Biomarkers for Pediatric Pneumonia",
+  "journal": "Journal of the Pediatric Infectious Diseases Society",
+  "year": 2021,
+  "doi": "10.1093/jpids/piab043",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:34213544",
+  "posted": 1625270400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/jpids/piab032",
+  "title": "Effects of Maternal Vitamin D Supplementation During Pregnancy and Lactation on Infant Acute Respiratory Infections: Follow-up of a Randomized Trial in Bangladesh",
+  "journal": "Journal of the Pediatric Infectious Diseases Society",
+  "year": 2021,
+  "doi": "10.1093/jpids/piab032",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:34201948",
+  "posted": 1625270400,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.3390/idr13030056",
+  "title": "Use of Pulsed-Field Gel Electrophoresis to Determine the Source of Methicillin-Resistant Staphylococcus aureus Bacteremia",
+  "journal": "Infectious disease reports",
+  "year": 2021,
+  "doi": "10.3390/idr13030056",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
+  "key": "pmid:34199195",
+  "posted": 1625270400,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.3390/idr13020051",
+  "title": "A Case Series of Diarrheal Diseases Associated with Yersinia frederiksenii",
+  "journal": "Infectious disease reports",
+  "year": 2021,
+  "doi": "10.3390/idr13020051",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
  },
  {
   "key": "pmid:34187301",
@@ -24452,6 +27517,19 @@
   "impact": 8.8
  },
  {
+  "key": "pmid:34174710",
+  "posted": 1624752000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2021.104896",
+  "title": "One swab, two tests: Validation of dual SARS-CoV-2 testing on the Abbott ID NOW™",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2021,
+  "doi": "10.1016/j.jcv.2021.104896",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34165395",
   "posted": 1624579200,
   "authors": [
@@ -24495,6 +27573,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:34165579",
+  "posted": 1624579200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1001/jamanetworkopen.2021.14686",
+  "title": "Estimated Cost-effectiveness of Solar-Powered Oxygen Delivery for Pneumonia in Young Children in Low-Resource Settings",
+  "journal": "JAMA network open",
+  "year": 2021,
+  "doi": "10.1001/jamanetworkopen.2021.14686",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:34160592",
@@ -24542,6 +27634,33 @@
   "impact": 2.3
  },
  {
+  "key": "pmid:34139378",
+  "posted": 1623974400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.tmaid.2021.102120",
+  "title": "Trends in fecal carriage of carbapenemase-producing Enterobacterales in children before and after the implementation of international travel restrictions in response to COVID-19",
+  "journal": "Travel medicine and infectious disease",
+  "year": 2021,
+  "doi": "10.1016/j.tmaid.2021.102120",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:34138906",
+  "posted": 1623974400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0252217",
+  "title": "Duration of SARS-CoV-2 shedding: A population-based, Canadian study",
+  "journal": "PloS one",
+  "year": 2021,
+  "doi": "10.1371/journal.pone.0252217",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34134177",
   "posted": 1623888000,
   "authors": [
@@ -24556,6 +27675,47 @@
   "oa": false,
   "impact": 3.4,
   "last": "Horacio Bach"
+ },
+ {
+  "key": "pmid:34132419",
+  "posted": 1623888000,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1002/jcla.23876",
+  "title": "Evaluation of automated molecular tests for the detection of SARS-CoV-2 in pooled nasopharyngeal and saliva specimens",
+  "journal": "Journal of clinical laboratory analysis",
+  "year": 2021,
+  "doi": "10.1002/jcla.23876",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:34130121",
+  "posted": 1623801600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.jiph.2021.04.007",
+  "title": "COVID-19 versus SARS: A comparative review",
+  "journal": "Journal of infection and public health",
+  "year": 2021,
+  "doi": "10.1016/j.jiph.2021.04.007",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:34125199",
+  "posted": 1623715200,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1093/heapro/daab074",
+  "title": "Liver health events: an indigenous community-led model to enhance HCV screening and linkage to care",
+  "journal": "Health promotion international",
+  "year": 2022,
+  "doi": "10.1093/heapro/daab074",
+  "source": "pubmed",
+  "last": "Stuart Skinner"
  },
  {
   "key": "pmid:34114488",
@@ -24590,6 +27750,19 @@
   "impact": 1.8
  },
  {
+  "key": "pmid:34110166",
+  "posted": 1623369600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1021/acs.nanolett.1c01280",
+  "title": "Surveilling and Tracking COVID-19 Patients Using a Portable Quantum Dot Smartphone Device",
+  "journal": "Nano letters",
+  "year": 2021,
+  "doi": "10.1021/acs.nanolett.1c01280",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34103409",
   "posted": 1623283200,
   "authors": [
@@ -24603,6 +27776,33 @@
   "source": "pubmed",
   "oa": true,
   "impact": 2.5
+ },
+ {
+  "key": "pmid:34103044",
+  "posted": 1623283200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1186/s12887-021-02743-8",
+  "title": "COVID-19 related multisystem inflammatory syndrome in children (MIS-C): a case series from a tertiary care pediatric hospital in Qatar",
+  "journal": "BMC pediatrics",
+  "year": 2021,
+  "doi": "10.1186/s12887-021-02743-8",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:34091665",
+  "posted": 1623024000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciab523",
+  "title": "Adverse Outcomes Associated With Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Variant B.1.351 Infection in Vaccinated Residents of a Long-Term Care Home, Ontario, Canada",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2022,
+  "doi": "10.1093/cid/ciab523",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34089805",
@@ -24621,6 +27821,19 @@
   "oa": true,
   "impact": 3.7,
   "last": "Peter Tilley"
+ },
+ {
+  "key": "pmid:34088944",
+  "posted": 1622937600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41598-021-91235-x",
+  "title": "Analytic comparison between three high-throughput commercial SARS-CoV-2 antibody assays reveals minor discrepancies in a high-incidence population",
+  "journal": "Scientific reports",
+  "year": 2021,
+  "doi": "10.1038/s41598-021-91235-x",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34075683",
@@ -24691,6 +27904,19 @@
   "impact": 3.2
  },
  {
+  "key": "pmid:34059754",
+  "posted": 1622592000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1038/s41598-021-90830-2",
+  "title": "Novel electronic biosensor for automated inoculum preparation to accelerate antimicrobial susceptibility testing",
+  "journal": "Scientific reports",
+  "year": 2021,
+  "doi": "10.1038/s41598-021-90830-2",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34051770",
   "posted": 1622419200,
   "authors": [
@@ -24707,6 +27933,19 @@
   "oa": true,
   "impact": 7.1,
   "last": "Manish Sadarangani"
+ },
+ {
+  "key": "pmid:34050372",
+  "posted": 1622332800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1093/jtm/taab083",
+  "title": "Pfizer-BioNTech mRNA BNT162b2 Covid-19 vaccine protection against variants of concern after one versus two doses",
+  "journal": "Journal of travel medicine",
+  "year": 2021,
+  "doi": "10.1093/jtm/taab083",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34045357",
@@ -24792,7 +28031,8 @@
   "posted": 1622073600,
   "authors": [
    "Inna Sekirov",
-   "Muhammad Morshed"
+   "Muhammad Morshed",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.14745/ccdr.v47i04a01",
   "title": "Practical guidance for clinical laboratories for SARS-CoV-2 serology testing",
@@ -24834,6 +28074,19 @@
   "oa": false,
   "impact": 1.8,
   "first": "Christine Lukac"
+ },
+ {
+  "key": "pmid:34029770",
+  "posted": 1621900800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.jgar.2021.04.026",
+  "title": "Low-level amikacin resistance induced by AAC(6')-Ib and AAC(6')-Ib-cr in extended-spectrum β-lactamase (ESBL)-producing Enterobacterales isolated from urine in children",
+  "journal": "Journal of global antimicrobial resistance",
+  "year": 2021,
+  "doi": "10.1016/j.jgar.2021.04.026",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34023350",
@@ -25008,6 +28261,32 @@
   "last": "Jeffrey Joy"
  },
  {
+  "key": "pmid:33972221",
+  "posted": 1620777600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.202485",
+  "title": "Investigation of a severe SARS-CoV-2 outbreak in a long-term care home early in the pandemic",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2021,
+  "doi": "10.1503/cmaj.202485",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:33972248",
+  "posted": 1620777600,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1128/AAC.00140-21",
+  "title": "Plasma Pharmacokinetics of High-Dose Oral versus Intravenous Rifampicin in Patients with Tuberculous Meningitis: a Randomized Controlled Trial",
+  "journal": "Antimicrobial agents and chemotherapy",
+  "year": 2021,
+  "doi": "10.1128/AAC.00140-21",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33966631",
   "posted": 1620691200,
   "authors": [
@@ -25021,6 +28300,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 6.8
+ },
+ {
+  "key": "pmid:33968397",
+  "posted": 1620691200,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1002/cld.1117",
+  "title": "Hepatitis C Care and Elimination in Ahtahkakoop Cree Nation: An Indigenous Community-Led Model",
+  "journal": "Clinical liver disease",
+  "year": 2021,
+  "doi": "10.1002/cld.1117",
+  "source": "pubmed",
+  "last": "Stuart Skinner"
  },
  {
   "key": "pmid:33960009",
@@ -25134,6 +28427,20 @@
   "oa": true
  },
  {
+  "key": "pmid:33896957",
+  "posted": 1619481600,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/33896957/",
+  "title": "Granulicatella Infection of the Central Nervous System in a 3-Year-Old Girl",
+  "journal": "The Canadian journal of hospital pharmacy",
+  "year": 2021,
+  "doi": null,
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
   "key": "pmid:33894984",
   "posted": 1619395200,
   "authors": [
@@ -25182,6 +28489,34 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:33883190",
+  "posted": 1619136000,
+  "authors": [
+   "Kevin Meesters"
+  ],
+  "link": "https://doi.org/10.1136/archdischild-2020-320357",
+  "title": "Macrolides in children: judicious use, avoiding resistance and reducing adverse effects",
+  "journal": "Archives of disease in childhood. Education and practice edition",
+  "year": 2021,
+  "doi": "10.1136/archdischild-2020-320357",
+  "source": "pubmed",
+  "last": "Kevin Meesters"
+ },
+ {
+  "key": "pmid:33882950",
+  "posted": 1619136000,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1186/s12954-021-00492-6",
+  "title": "Hospital admissions and mortality due to complications of injection drug use in two hospitals in Regina, Canada: retrospective chart review",
+  "journal": "Harm reduction journal",
+  "year": 2021,
+  "doi": "10.1186/s12954-021-00492-6",
+  "source": "pubmed",
+  "last": "Stuart Skinner"
+ },
+ {
   "key": "pmid:33875535",
   "posted": 1618963200,
   "authors": [
@@ -25228,6 +28563,20 @@
   "oa": true,
   "impact": 3.2,
   "last": "Julie Bettinger"
+ },
+ {
+  "key": "pmid:33865070",
+  "posted": 1618704000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.diagmicrobio.2021.115365",
+  "title": "Plasma as an alternative COVID-19 diagnostic specimen in a hospitalized patient negative for SARS-CoV-2 by nasopharyngeal swab",
+  "journal": "Diagnostic microbiology and infectious disease",
+  "year": 2021,
+  "doi": "10.1016/j.diagmicrobio.2021.115365",
+  "source": "pubmed",
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:33849984",
@@ -25321,6 +28670,32 @@
   "oa": true,
   "impact": 7.1,
   "first": "Kate Salters"
+ },
+ {
+  "key": "pmid:33830171",
+  "posted": 1617926400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1001/jama.2021.5607",
+  "title": "S-Gene Target Failure as a Marker of Variant B.1.1.7 Among SARS-CoV-2 Isolates in the Greater Toronto Area, December 2020 to March 2021",
+  "journal": "JAMA",
+  "year": 2021,
+  "doi": "10.1001/jama.2021.5607",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:33830203",
+  "posted": 1617926400,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciab063",
+  "title": "Ultra-sensitive Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Antigen Detection for the Diagnosis of Coronavirus Disease 2019 (COVID-19) in Upper Respiratory Samples",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciab063",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33826423",
@@ -25439,6 +28814,20 @@
   "impact": 2.7
  },
  {
+  "key": "pmid:33819206",
+  "posted": 1617667200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1097/QAI.0000000000002626",
+  "title": "Growth Faltering and Developmental Delay in HIV-Exposed Uninfected Ugandan Infants: A Prospective Cohort Study",
+  "journal": "Journal of acquired immune deficiency syndromes (1999)",
+  "year": 2021,
+  "doi": "10.1097/QAI.0000000000002626",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:33813121",
   "posted": 1617580800,
   "authors": [
@@ -25516,6 +28905,33 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:33807036",
+  "posted": 1617494400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3390/jof7030240",
+  "title": "Genomic Epidemiology of Candida auris in Qatar Reveals Hospital Transmission Dynamics and a South Asian Origin",
+  "journal": "Journal of fungi (Basel, Switzerland)",
+  "year": 2021,
+  "doi": "10.3390/jof7030240",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:33804416",
+  "posted": 1617494400,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.3390/idr13010023",
+  "title": "A Case-Control Study on the Association between Salmonella Bacteriuria and Cystoscopy",
+  "journal": "Infectious disease reports",
+  "year": 2021,
+  "doi": "10.3390/idr13010023",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
  },
  {
   "key": "pmid:33796309",
@@ -25630,6 +29046,19 @@
   "oa": true,
   "impact": 7.0,
   "last": "Samuel Chorlton"
+ },
+ {
+  "key": "pmid:33770659",
+  "posted": 1616803200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2021.104792",
+  "title": "Combined SARS-CoV-2 nucleic acid amplification testing and respiratory virus panel RT-PCR on the Hologic Panther Fusion system",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2021,
+  "doi": "10.1016/j.jcv.2021.104792",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33755579",
@@ -25852,6 +29281,19 @@
   "first": "Kevin Afra"
  },
  {
+  "key": "pmid:33663453",
+  "posted": 1614988800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1186/s12890-021-01433-6",
+  "title": "A feasibility study evaluating a reservoir storage system for continuous oxygen delivery for children with hypoxemia in Kenya",
+  "journal": "BMC pulmonary medicine",
+  "year": 2021,
+  "doi": "10.1186/s12890-021-01433-6",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33662474",
   "posted": 1614902400,
   "authors": [
@@ -25946,6 +29388,19 @@
   "oa": true,
   "impact": 6.6,
   "last": "Troy Grennan"
+ },
+ {
+  "key": "pmid:33639409",
+  "posted": 1614470400,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2021.104757",
+  "title": "Evaluation of a measles virus multiplex, triple-target real-time RT-PCR in three specimen matrices at a U.S. academic medical center",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2021,
+  "doi": "10.1016/j.jcv.2021.104757",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33635994",
@@ -26105,6 +29560,19 @@
   "impact": 13.4
  },
  {
+  "key": "pmid:33609786",
+  "posted": 1613865600,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1016/j.cmi.2021.01.029",
+  "title": "Joint ESCMID, FEMS, IDSA, ISID and SSI position paper on the fair handling of career breaks among physicians and scientists when assessing eligibility for early-career awards",
+  "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+  "year": 2021,
+  "doi": "10.1016/j.cmi.2021.01.029",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33604265",
   "posted": 1613779200,
   "authors": [
@@ -26121,6 +29589,19 @@
   "impact": 6.5
  },
  {
+  "key": "pmid:33606010",
+  "posted": 1613779200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciab158",
+  "title": "Clinical Accuracy and Impact of Plasma Cell-Free DNA Fungal Polymerase Chain Reaction Panel for Noninvasive Diagnosis of Fungal Infection",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciab158",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33586169",
   "posted": 1613433600,
   "authors": [
@@ -26135,6 +29616,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:33582787",
+  "posted": 1613347200,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1093/heapol/czaa147",
+  "title": "'We had to manage what we had on hand, in whatever way we could': adaptive responses in policy for decentralized drug-resistant tuberculosis care in South Africa",
+  "journal": "Health policy and planning",
+  "year": 2021,
+  "doi": "10.1093/heapol/czaa147",
+  "source": "pubmed",
+  "last": "John Black"
  },
  {
   "key": "pmid:33577551",
@@ -26353,6 +29848,19 @@
   "last": "Linda Hoang"
  },
  {
+  "key": "pmid:33510449",
+  "posted": 1611964800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1038/s41598-021-82213-4",
+  "title": "Virome-wide serological profiling reveals association of herpesviruses with obesity",
+  "journal": "Scientific reports",
+  "year": 2021,
+  "doi": "10.1038/s41598-021-82213-4",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33504658",
   "posted": 1611878400,
   "authors": [
@@ -26369,6 +29877,19 @@
   "first": "Manish Sadarangani"
  },
  {
+  "key": "pmid:33504067",
+  "posted": 1611878400,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3390/microorganisms9020245",
+  "title": "Diagnostic Efficiency of Three Fully Automated Serology Assays and Their Correlation with a Novel Surrogate Virus Neutralization Test in Symptomatic and Asymptomatic SARS-COV-2 Individuals",
+  "journal": "Microorganisms",
+  "year": 2021,
+  "doi": "10.3390/microorganisms9020245",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33499996",
   "posted": 1611792000,
   "authors": [
@@ -26383,6 +29904,32 @@
   "oa": true,
   "impact": 5.7,
   "first": "Shay-Anne Daniels"
+ },
+ {
+  "key": "pmid:33501959",
+  "posted": 1611792000,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciab050",
+  "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA): 2020 Guideline on Diagnosis and Management of Babesiosis",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciab050",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:33501950",
+  "posted": 1611792000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa722",
+  "title": "Occurrence and Timing of Subsequent Severe Acute Respiratory Syndrome Coronavirus 2 Reverse-transcription Polymerase Chain Reaction Positivity Among Initially Negative Patients",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa722",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33494180",
@@ -26423,7 +29970,8 @@
   "key": "pmid:33483734",
   "posted": 1611446400,
   "authors": [
-   "William Bowie"
+   "William Bowie",
+   "Valéry Lavergne"
   ],
   "link": "https://doi.org/10.1093/cid/ciab049",
   "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
@@ -26463,6 +30011,34 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.0
+ },
+ {
+  "key": "pmid:33477649",
+  "posted": 1611360000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.3390/v13010130",
+  "title": "Prevalence of Co-Infections with Respiratory Viruses in Individuals Investigated for SARS-CoV-2 in Ontario, Canada",
+  "journal": "Viruses",
+  "year": 2021,
+  "doi": "10.3390/v13010130",
+  "source": "pubmed",
+  "last": "Jonathan Gubbay"
+ },
+ {
+  "key": "pmid:33472904",
+  "posted": 1611273600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/JCM.03278-20",
+  "title": "A Novel Point Mutation in the N Gene of SARS-CoV-2 May Affect the Detection of the Virus by Reverse Transcription-Quantitative PCR",
+  "journal": "Journal of clinical microbiology",
+  "year": 2021,
+  "doi": "10.1128/JCM.03278-20",
+  "source": "pubmed",
+  "last": "Patrick Tang"
  },
  {
   "key": "pmid:33451069",
@@ -26548,7 +30124,8 @@
   "key": "pmid:33417672",
   "posted": 1610150400,
   "authors": [
-   "William Bowie"
+   "William Bowie",
+   "Valéry Lavergne"
   ],
   "link": "https://doi.org/10.1093/cid/ciaa1215",
   "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
@@ -26604,6 +30181,47 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.4
+ },
+ {
+  "key": "pmid:33405204",
+  "posted": 1609977600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1007/s13365-020-00926-0",
+  "title": "Neuroinvasive potential of human coronavirus OC43: case report of fatal encephalitis in an immunocompromised host",
+  "journal": "Journal of neurovirology",
+  "year": 2021,
+  "doi": "10.1007/s13365-020-00926-0",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:33390144",
+  "posted": 1609804800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.2174/1570162X18999201231211658",
+  "title": "Pregnancy Among HIV-Serodiscordant Couples: Case Report of Vertical Transmission and Retrospective Case Series",
+  "journal": "Current HIV research",
+  "year": 2021,
+  "doi": "10.2174/1570162X18999201231211658",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:33385220",
+  "posted": 1609545600,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1164/rccm.202010-3943ST",
+  "title": "Informing Healthcare Decisions with Observational Research Assessing Causal Effect. An Official American Thoracic Society Research Statement",
+  "journal": "American journal of respiratory and critical care medicine",
+  "year": 2021,
+  "doi": "10.1164/rccm.202010-3943ST",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35935471",
@@ -26685,6 +30303,20 @@
   "last": "Shannon Turvey"
  },
  {
+  "key": "pmid:36340058",
+  "posted": 1609372800,
+  "authors": [
+   "Shaqil Peermohamed"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2020-0019",
+  "title": "A case of multifocal cutaneous alternariosis in a patient with hairy cell leukemia",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2020,
+  "doi": "10.3138/jammi-2020-0019",
+  "source": "pubmed",
+  "last": "Shaqil Peermohamed"
+ },
+ {
   "key": "pmid:33371478",
   "posted": 1609286400,
   "authors": [
@@ -26729,6 +30361,33 @@
   "oa": true,
   "impact": 3.3,
   "last": "Elizabeth Parfitt"
+ },
+ {
+  "key": "pmid:33361232",
+  "posted": 1609200000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.9745/GHSP-D-20-00272",
+  "title": "Prevention of COVID-19 in Internally Displaced Persons Camps in War-Torn North Kivu, Democratic Republic of the Congo: A Mixed-Methods Study",
+  "journal": "Global health, science and practice",
+  "year": 2020,
+  "doi": "10.9745/GHSP-D-20-00272",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:33354709",
+  "posted": 1608768000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa1862",
+  "title": "Influenza Vaccine Effectiveness Against All-Cause Mortality Following Laboratory-Confirmed Influenza in Older Adults, 2010-2011 to 2015-2016 Seasons in Ontario, Canada",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa1862",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33345203",
@@ -26887,6 +30546,32 @@
   "impact": 3.7
  },
  {
+  "key": "pmid:33292895",
+  "posted": 1607558400,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1017/ice.2020.1358",
+  "title": "Severe acute respiratory coronavirus virus 2 (SARS-CoV-2) seroprevalence in healthcare personnel in northern California early in the coronavirus disease 2019 (COVID-19) pandemic",
+  "journal": "Infection control and hospital epidemiology",
+  "year": 2021,
+  "doi": "10.1017/ice.2020.1358",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:33288645",
+  "posted": 1607472000,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1126/sciimmunol.abe0240",
+  "title": "Defining the features and duration of antibody responses to SARS-CoV-2 infection associated with disease severity and outcome",
+  "journal": "Science immunology",
+  "year": 2020,
+  "doi": "10.1126/sciimmunol.abe0240",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33272875",
   "posted": 1607126400,
   "authors": [
@@ -26901,6 +30586,33 @@
   "oa": false,
   "impact": 1.2,
   "first": "Chelsea Elwood"
+ },
+ {
+  "key": "pmid:33270212",
+  "posted": 1607040000,
+  "authors": [
+   "Shivanjali Shankaran"
+  ],
+  "link": "https://doi.org/10.5055/ajdm.2020.0350",
+  "title": "No human exists in isolation or as an island: The outcomes of a multidisciplinary, global, and context-specific COVID-19 consortium",
+  "journal": "American journal of disaster medicine",
+  "year": 2020,
+  "doi": "10.5055/ajdm.2020.0350",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:33262745",
+  "posted": 1606953600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.3389/fmicb.2020.581711",
+  "title": "Molecular Characterization of Extended-Spectrum β-Lactamase-Producing Escherichia coli and Klebsiella pneumoniae Among the Pediatric Population in Qatar",
+  "journal": "Frontiers in microbiology",
+  "year": 2020,
+  "doi": "10.3389/fmicb.2020.581711",
+  "source": "pubmed",
+  "last": "Patrick Tang"
  },
  {
   "key": "pmid:33257476",
@@ -26954,7 +30666,8 @@
   "key": "pmid:33251716",
   "posted": 1606780800,
   "authors": [
-   "William Bowie"
+   "William Bowie",
+   "Valéry Lavergne"
   ],
   "link": "https://doi.org/10.1002/art.41562",
   "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis, and Treatment of Lyme Disease",
@@ -26969,7 +30682,8 @@
   "key": "pmid:33251700",
   "posted": 1606780800,
   "authors": [
-   "William Bowie"
+   "William Bowie",
+   "Valéry Lavergne"
   ],
   "link": "https://doi.org/10.1002/acr.24495",
   "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis, and Treatment of Lyme Disease",
@@ -26979,6 +30693,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 4.0
+ },
+ {
+  "key": "pmid:33252652",
+  "posted": 1606780800,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa1216",
+  "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA): 2020 Guideline on Diagnosis and Management of Babesiosis",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa1216",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33249444",
@@ -27229,6 +30956,19 @@
   "impact": 7.9
  },
  {
+  "key": "pmid:33127504",
+  "posted": 1604188800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.ijid.2020.10.042",
+  "title": "Performance evaluation of five ELISA kits for detecting anti-SARS-COV-2 IgG antibodies",
+  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "year": 2021,
+  "doi": "10.1016/j.ijid.2020.10.042",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33124994",
   "posted": 1604102400,
   "authors": [
@@ -27244,6 +30984,19 @@
   "impact": 12.9
  },
  {
+  "key": "pmid:33101723",
+  "posted": 1603756800,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.4102/sajhivmed.v21i1.1115",
+  "title": "Southern African HIV Clinicians Society guidelines for antiretroviral therapy in adults: 2020 update",
+  "journal": "Southern African journal of HIV medicine",
+  "year": 2020,
+  "doi": "10.4102/sajhivmed.v21i1.1115",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:33097934",
   "posted": 1603584000,
   "authors": [
@@ -27257,6 +31010,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.8
+ },
+ {
+  "key": "pmid:33097654",
+  "posted": 1603584000,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1128/mBio.02617-20",
+  "title": "The Interaction of Natural and Vaccine-Induced Immunity with Social Distancing Predicts the Evolution of the COVID-19 Pandemic",
+  "journal": "mBio",
+  "year": 2020,
+  "doi": "10.1128/mBio.02617-20",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:33087051",
@@ -27338,6 +31105,19 @@
   "oa": true,
   "impact": 3.1,
   "last": "Theodore Steiner"
+ },
+ {
+  "key": "pmid:33074767",
+  "posted": 1603152000,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1089/mdr.2020.0073",
+  "title": "Spectrum of Bacterial Colonization in Patients Hospitalized for Treatment of Multidrug-Resistant Tuberculosis",
+  "journal": "Microbial drug resistance (Larchmont, N.Y.)",
+  "year": 2021,
+  "doi": "10.1089/mdr.2020.0073",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33059493",
@@ -27481,6 +31261,19 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:33004275",
+  "posted": 1601683200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1016/j.jamda.2020.08.018",
+  "title": "Diagnostic Sensitivity of Nasopharyngeal RT-PCR in a Long-Term Care Home Outbreak",
+  "journal": "Journal of the American Medical Directors Association",
+  "year": 2020,
+  "doi": "10.1016/j.jamda.2020.08.018",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32997698",
   "posted": 1601510400,
   "authors": [
@@ -27543,6 +31336,34 @@
   "impact": 5.7
  },
  {
+  "key": "pmid:32965474",
+  "posted": 1600905600,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa1054",
+  "title": "High Frequency of SARS-CoV-2 RNAemia and Association With Severe Disease",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa1054",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
+ },
+ {
+  "key": "pmid:32963964",
+  "posted": 1600905600,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.1016/j.idcr.2020.e00952",
+  "title": "First case report of infective endocarditis associated with Microbacterium maritypicum",
+  "journal": "IDCases",
+  "year": 2020,
+  "doi": "10.1016/j.idcr.2020.e00952",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
   "key": "pmid:32949164",
   "posted": 1600560000,
   "authors": [
@@ -27593,6 +31414,20 @@
   "source": "pubmed",
   "oa": false,
   "impact": 9.5
+ },
+ {
+  "key": "pmid:32941602",
+  "posted": 1600387200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa1412",
+  "title": "Carving Out a Niche for Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Plasma RNA Testing",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa1412",
+  "source": "pubmed",
+  "last": "Catherine Hogan"
  },
  {
   "key": "pmid:32936919",
@@ -27685,6 +31520,47 @@
   "impact": 2.4
  },
  {
+  "key": "pmid:32905808",
+  "posted": 1599696000,
+  "authors": [
+   "Michael Payne"
+  ],
+  "link": "https://doi.org/10.1016/j.clinbiochem.2020.09.002",
+  "title": "Interim analysis of the clinical performance of five SARS-Cov-2 serology assays",
+  "journal": "Clinical biochemistry",
+  "year": 2020,
+  "doi": "10.1016/j.clinbiochem.2020.09.002",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:32896232",
+  "posted": 1599609600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/20477724.2020.1816286",
+  "title": "Critical appraisal of a mHealth-assisted community-based cardiovascular disease risk screening program in rural Kenya: an operational research study",
+  "journal": "Pathogens and global health",
+  "year": 2020,
+  "doi": "10.1080/20477724.2020.1816286",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
+  "key": "pmid:32894024",
+  "posted": 1599523200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/20469047.2020.1805260",
+  "title": "Review of Ebola virus disease in children - how far have we come?",
+  "journal": "Paediatrics and international child health",
+  "year": 2021,
+  "doi": "10.1080/20469047.2020.1805260",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:32887538",
   "posted": 1599350400,
   "authors": [
@@ -27717,6 +31593,20 @@
   "last": "Natalie Prystajecky"
  },
  {
+  "key": "pmid:32890465",
+  "posted": 1599350400,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.1016/j.jcjo.2020.07.021",
+  "title": "Incidences of microorganisms isolated from neonates' eye swabs in Eastern Ontario",
+  "journal": "Canadian journal of ophthalmology. Journal canadien d'ophtalmologie",
+  "year": 2021,
+  "doi": "10.1016/j.jcjo.2020.07.021",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
+ },
+ {
   "key": "pmid:32877548",
   "posted": 1599091200,
   "authors": [
@@ -27745,6 +31635,19 @@
   "impact": 3.7
  },
  {
+  "key": "pmid:32867735",
+  "posted": 1599004800,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1186/s12890-020-01267-8",
+  "title": "Efficacy and safety of oxygen-sparing nasal reservoir cannula for treatment of pediatric hypoxemic pneumonia in Uganda: a pilot randomized clinical trial",
+  "journal": "BMC pulmonary medicine",
+  "year": 2020,
+  "doi": "10.1186/s12890-020-01267-8",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32857842",
   "posted": 1598659200,
   "authors": [
@@ -27763,7 +31666,8 @@
   "key": "pmid:32857801",
   "posted": 1598659200,
   "authors": [
-   "Ashley Roberts"
+   "Ashley Roberts",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1371/journal.pone.0238056",
   "title": "Predictive value of repeated cerebrospinal fluid parameters in the outcomes of bacterial meningitis in infants <90 days of age",
@@ -27821,6 +31725,20 @@
   "first": "Andrew Hurlburt"
  },
  {
+  "key": "pmid:32829139",
+  "posted": 1598227200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2020.104595",
+  "title": "Detection of Ebola virus from skin ulcers after clearance of viremia",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2020,
+  "doi": "10.1016/j.jcv.2020.104595",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:32816733",
   "posted": 1597968000,
   "authors": [
@@ -27853,6 +31771,19 @@
   "impact": 2.0
  },
  {
+  "key": "pmid:32820179",
+  "posted": 1597968000,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1038/s41598-020-70827-z",
+  "title": "Evolutionary and structural analyses of SARS-CoV-2 D614G spike protein mutation now documented worldwide",
+  "journal": "Scientific reports",
+  "year": 2020,
+  "doi": "10.1038/s41598-020-70827-z",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32801202",
   "posted": 1597708800,
   "authors": [
@@ -27866,6 +31797,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.7
+ },
+ {
+  "key": "pmid:32805321",
+  "posted": 1597708800,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.1016/j.ajic.2020.08.010",
+  "title": "Impact of extended use and decontamination with vaporized hydrogen peroxide on N95 respirator fit",
+  "journal": "American journal of infection control",
+  "year": 2020,
+  "doi": "10.1016/j.ajic.2020.08.010",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
  },
  {
   "key": "pmid:32797176",
@@ -28003,6 +31948,32 @@
   "first": "Caitlyn Marek"
  },
  {
+  "key": "pmid:32766836",
+  "posted": 1596931200,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiaa473",
+  "title": "Molecular Evidence for Local Acquisition of Human Alveolar Echinococcosis in Saskatchewan, Canada",
+  "journal": "The Journal of infectious diseases",
+  "year": 2021,
+  "doi": "10.1093/infdis/jiaa473",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:32761092",
+  "posted": 1596844800,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/jalm/jfaa135",
+  "title": "Comparison of a Point-of-Care Assay and a High-Complexity Assay for Detection of SARS-CoV-2 RNA",
+  "journal": "The journal of applied laboratory medicine",
+  "year": 2020,
+  "doi": "10.1093/jalm/jfaa135",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32741398",
   "posted": 1596499200,
   "authors": [
@@ -28108,6 +32079,34 @@
   "impact": 1.2
  },
  {
+  "key": "pmid:32706827",
+  "posted": 1595635200,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1371/journal.pone.0236564",
+  "title": "Detection of SARS-CoV-2 RNA by direct RT-qPCR on nasopharyngeal specimens without extraction of viral RNA",
+  "journal": "PloS one",
+  "year": 2020,
+  "doi": "10.1371/journal.pone.0236564",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:32706370",
+  "posted": 1595635200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1093/jpids/piaa077",
+  "title": "Risk of Repeated Admissions for Respiratory Syncytial Virus in a Cohort of >10 000 Hospitalized Children",
+  "journal": "Journal of the Pediatric Infectious Diseases Society",
+  "year": 2021,
+  "doi": "10.1093/jpids/piaa077",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:32701019",
   "posted": 1595548800,
   "authors": [
@@ -28122,6 +32121,20 @@
   "oa": true,
   "impact": 2.6,
   "last": "Troy Grennan"
+ },
+ {
+  "key": "pmid:32690559",
+  "posted": 1595376000,
+  "authors": [
+   "Shaqil Peermohamed"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.200189",
+  "title": "Neurosyphilis",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2020,
+  "doi": "10.1503/cmaj.200189",
+  "source": "pubmed",
+  "first": "Shaqil Peermohamed"
  },
  {
   "key": "pmid:32687555",
@@ -28251,6 +32264,19 @@
   "first": "Christine Lukac"
  },
  {
+  "key": "pmid:32650133",
+  "posted": 1594425600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1016/j.jgar.2020.06.029",
+  "title": "Plasmid-mediated colistin resistance encoded by mcr-1 gene in Escherichia coli co-carrying blaCTX-M-15 and blaNDM-1 genes in pediatric patients in Qatar",
+  "journal": "Journal of global antimicrobial resistance",
+  "year": 2020,
+  "doi": "10.1016/j.jgar.2020.06.029",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32645474",
   "posted": 1594339200,
   "authors": [
@@ -28269,7 +32295,8 @@
   "key": "pmid:32641704",
   "posted": 1594339200,
   "authors": [
-   "Peter Tilley"
+   "Peter Tilley",
+   "Patrick Tang"
   ],
   "link": "https://doi.org/10.1038/s41598-020-68159-z",
   "title": "A metagenomics-based diagnostic approach for central nervous system infections in hospital acute care setting",
@@ -28313,6 +32340,19 @@
   "oa": true,
   "impact": 6.3,
   "last": "Horacio Bach"
+ },
+ {
+  "key": "pmid:32631297",
+  "posted": 1594166400,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1186/s12889-020-09170-x",
+  "title": "The impact of HIV knowledge and attitudes on HIV testing acceptance among patients in an emergency department in the Eastern Cape, South Africa",
+  "journal": "BMC public health",
+  "year": 2020,
+  "doi": "10.1186/s12889-020-09170-x",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32628679",
@@ -28445,6 +32485,34 @@
   "impact": 4.3
  },
  {
+  "key": "pmid:32598576",
+  "posted": 1593561600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1002/ppul.24933",
+  "title": "Dramatic decrease of laboratory-confirmed influenza A after school closure in response to COVID-19",
+  "journal": "Pediatric pulmonology",
+  "year": 2020,
+  "doi": "10.1002/ppul.24933",
+  "source": "pubmed",
+  "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:32599540",
+  "posted": 1593561600,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.cyto.2020.155175",
+  "title": "Dysregulation of angiopoietin-Tie-2 axis in ugandan children hospitalized with pneumonia",
+  "journal": "Cytokine",
+  "year": 2020,
+  "doi": "10.1016/j.cyto.2020.155175",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
+ },
+ {
   "key": "pmid:32590435",
   "posted": 1593216000,
   "authors": [
@@ -28507,11 +32575,25 @@
   "impact": 7.0
  },
  {
+  "key": "pmid:32558821",
+  "posted": 1592611200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.14745/ccdr.v46i05a08",
+  "title": "Surveillance of persons-who tested negative for COVID-19 in Ontario, January 22-February 22, 2020",
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "year": 2020,
+  "doi": "10.14745/ccdr.v46i05a08",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32548133",
   "posted": 1592438400,
   "authors": [
    "Agatha Jassem",
-   "Natalie Prystajecky"
+   "Natalie Prystajecky",
+   "Patrick Tang"
   ],
   "link": "https://doi.org/10.3389/fvets.2020.00301",
   "title": "Extraction and Detection of Avian Influenza Virus From Wetland Sediment Using Enrichment-Based Targeted Resequencing",
@@ -28522,6 +32604,19 @@
   "oa": true,
   "impact": 4.0,
   "last": "Natalie Prystajecky"
+ },
+ {
+  "key": "pmid:32535398",
+  "posted": 1592179200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2020.104427",
+  "title": "Comparison of a laboratory-developed test targeting the envelope gene with three nucleic acid amplification tests for detection of SARS-CoV-2",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2020,
+  "doi": "10.1016/j.jcv.2020.104427",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32524947",
@@ -28575,6 +32670,19 @@
   "impact": 3.0
  },
  {
+  "key": "pmid:32505778",
+  "posted": 1591660800,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2020.104477",
+  "title": "Persistent detection of SARS-CoV-2 RNA in patients and healthcare workers with COVID-19",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2020,
+  "doi": "10.1016/j.jcv.2020.104477",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32504737",
   "posted": 1591488000,
   "authors": [
@@ -28619,6 +32727,45 @@
   "journal": "Journal of women's health (2002)",
   "year": 2020,
   "doi": "10.1089/jwh.2019.8121",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:32504576",
+  "posted": 1591488000,
+  "authors": [
+   "Stuart Skinner"
+  ],
+  "link": "https://doi.org/10.1016/S2352-3018(20)30082-5",
+  "title": "HIV outbreaks among people who inject drugs in Europe, North America, and Israel",
+  "journal": "The lancet. HIV",
+  "year": 2020,
+  "doi": "10.1016/S2352-3018(20)30082-5",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:32499351",
+  "posted": 1591401600,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1128/MRA.00429-20",
+  "title": "Draft Genome Sequence of an Extended-Spectrum β-Lactamase-Producing Klebsiella oxytoca Strain Bearing mcr-9 from Qatar",
+  "journal": "Microbiology resource announcements",
+  "year": 2020,
+  "doi": "10.1128/MRA.00429-20",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:32493779",
+  "posted": 1591315200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/JCM.01950-19",
+  "title": "Fourth-Generation QuantiFERON-TB Gold Plus: What Is the Evidence?",
+  "journal": "Journal of clinical microbiology",
+  "year": 2020,
+  "doi": "10.1128/JCM.01950-19",
   "source": "pubmed"
  },
  {
@@ -28762,6 +32909,20 @@
   "last": "Daniel Leung"
  },
  {
+  "key": "pmid:32461285",
+  "posted": 1590710400,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/JCM.01072-20",
+  "title": "Comparison of the Accula SARS-CoV-2 Test with a Laboratory-Developed Assay for Detection of SARS-CoV-2 RNA in Clinical Nasopharyngeal Specimens",
+  "journal": "Journal of clinical microbiology",
+  "year": 2020,
+  "doi": "10.1128/JCM.01072-20",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
+ },
+ {
   "key": "pmid:32457116",
   "posted": 1590624000,
   "authors": [
@@ -28843,7 +33004,8 @@
   "key": "pmid:32442261",
   "posted": 1590192000,
   "authors": [
-   "Agatha Jassem"
+   "Agatha Jassem",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.1093/cid/ciaa626",
   "title": "Influenza Vaccine Does Not Increase the Risk of Coronavirus or Other Noninfluenza Respiratory Viruses: Retrospective Analysis From Canada, 2010-2011 to 2016-2017",
@@ -28868,6 +33030,20 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.5
+ },
+ {
+  "key": "pmid:32434782",
+  "posted": 1590105600,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1128/JCM.00360-20",
+  "title": "Impact of Rapid Antimicrobial Susceptibility Testing in Gram-Negative Rod Bacteremia: a Quasi-experimental Study",
+  "journal": "Journal of clinical microbiology",
+  "year": 2020,
+  "doi": "10.1128/JCM.00360-20",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:32430309",
@@ -28980,6 +33156,19 @@
   "impact": 1.2
  },
  {
+  "key": "pmid:32411832",
+  "posted": 1589587200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1136/bmjpo-2020-000640",
+  "title": "Paediatric critical illness associated with respiratory infection: a single-centre, retrospective cohort study",
+  "journal": "BMJ paediatrics open",
+  "year": 2020,
+  "doi": "10.1136/bmjpo-2020-000640",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32406780",
   "posted": 1589500800,
   "authors": [
@@ -28999,7 +33188,8 @@
   "key": "pmid:32405254",
   "posted": 1589500800,
   "authors": [
-   "Natalie Prystajecky"
+   "Natalie Prystajecky",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.1016/j.jcv.2020.104433",
   "title": "Real-time PCR-based SARS-CoV-2 detection in Canadian laboratories",
@@ -29026,6 +33216,20 @@
   "oa": true,
   "impact": 3.7,
   "last": "Rolando Barrios"
+ },
+ {
+  "key": "pmid:32403009",
+  "posted": 1589414400,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2020.104410",
+  "title": "Five-minute point-of-care testing for SARS-CoV-2: Not there yet",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2020,
+  "doi": "10.1016/j.jcv.2020.104410",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:32380382",
@@ -29078,6 +33282,34 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.5
+ },
+ {
+  "key": "pmid:32349251",
+  "posted": 1588291200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.3390/pathogens9050326",
+  "title": "Validation of a Laboratory-Developed Triplex Molecular Assay for Simultaneous Detection of Gastrointestinal Adenovirus and Rotavirus in Stool Specimens",
+  "journal": "Pathogens (Basel, Switzerland)",
+  "year": 2020,
+  "doi": "10.3390/pathogens9050326",
+  "source": "pubmed",
+  "last": "Jonathan Gubbay"
+ },
+ {
+  "key": "pmid:32353760",
+  "posted": 1588291200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1016/j.jcv.2020.104383",
+  "title": "Comparison of the Panther Fusion and a laboratory-developed test targeting the envelope gene for detection of SARS-CoV-2",
+  "journal": "Journal of clinical virology : the official publication of the Pan American Society for Clinical Virology",
+  "year": 2020,
+  "doi": "10.1016/j.jcv.2020.104383",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:32340868",
@@ -29201,6 +33433,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 5.1
+ },
+ {
+  "key": "pmid:32308150",
+  "posted": 1587427200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/20477724.2020.1754654",
+  "title": "Ebola crisis in Eastern Democratic Republic of Congo: student-led community engagement",
+  "journal": "Pathogens and global health",
+  "year": 2020,
+  "doi": "10.1080/20477724.2020.1754654",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:32295554",
@@ -29330,6 +33576,20 @@
   "last": "Chris Lowe"
  },
  {
+  "key": "pmid:32250394",
+  "posted": 1586217600,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1001/jama.2020.5445",
+  "title": "Sample Pooling as a Strategy to Detect Community Transmission of SARS-CoV-2",
+  "journal": "JAMA",
+  "year": 2020,
+  "doi": "10.1001/jama.2020.5445",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
+ },
+ {
   "key": "pmid:32242366",
   "posted": 1585958400,
   "authors": [
@@ -29391,6 +33651,19 @@
   "impact": 2.9
  },
  {
+  "key": "pmid:32223179",
+  "posted": 1585699200,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1021/acsnano.0c02624",
+  "title": "Diagnosing COVID-19: The Disease and Tools for Detection",
+  "journal": "ACS nano",
+  "year": 2020,
+  "doi": "10.1021/acsnano.0c02624",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32220282",
   "posted": 1585526400,
   "authors": [
@@ -29410,7 +33683,8 @@
   "key": "pmid:32215564",
   "posted": 1585353600,
   "authors": [
-   "Agatha Jassem"
+   "Agatha Jassem",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.1093/infdis/jiaa138",
   "title": "Influenza Vaccine Effectiveness by A(H3N2) Phylogenetic Subcluster and Prior Vaccination History: 2016-2017 and 2017-2018 Epidemics in Canada",
@@ -29492,6 +33766,19 @@
   "source": "pubmed",
   "oa": false,
   "impact": 1.3
+ },
+ {
+  "key": "pmid:32192451",
+  "posted": 1584748800,
+  "authors": [
+   "Patrick Tang"
+  ],
+  "link": "https://doi.org/10.1186/s12879-020-04966-z",
+  "title": "Unusual accumulation of a wide array of antimicrobial resistance mechanisms in a patient with cytomegalovirus-associated hemophagocytic lymphohistiocytosis: a case report",
+  "journal": "BMC infectious diseases",
+  "year": 2020,
+  "doi": "10.1186/s12879-020-04966-z",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32188585",
@@ -29600,6 +33887,19 @@
   "impact": 4.6
  },
  {
+  "key": "pmid:32147731",
+  "posted": 1583798400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa227",
+  "title": "Diagnosis and Management of First Case of COVID-19 in Canada: Lessons Applied From SARS-CoV-1",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2020,
+  "doi": "10.1093/cid/ciaa227",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32145760",
   "posted": 1583712000,
   "authors": [
@@ -29627,6 +33927,20 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:32140706",
+  "posted": 1583539200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa220",
+  "title": "Reply to Muller and Chaudhury",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2020,
+  "doi": "10.1093/cid/ciaa220",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
  },
  {
   "key": "pmid:32124189",
@@ -29699,6 +34013,33 @@
   "first": "Jennifer Grant"
  },
  {
+  "key": "pmid:36339011",
+  "posted": 1583280000,
+  "authors": [
+   "Anthony Lieu"
+  ],
+  "link": "https://doi.org/10.3138/jammi.2019-11-08",
+  "title": "Progressive disseminated histoplasmosis in an apparently immunocompetent patient with a bioprosthetic aortic valve",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2020,
+  "doi": "10.3138/jammi.2019-11-08",
+  "source": "pubmed",
+  "first": "Anthony Lieu"
+ },
+ {
+  "key": "pmid:32126322",
+  "posted": 1583280000,
+  "authors": [
+   "John Black"
+  ],
+  "link": "https://doi.org/10.1016/j.ijid.2020.02.057",
+  "title": "Time to embrace access programmes for medicines: lessons from the South African flucytosine access programme",
+  "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+  "year": 2020,
+  "doi": "10.1016/j.ijid.2020.02.057",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32118181",
   "posted": 1583193600,
   "authors": [
@@ -29718,7 +34059,8 @@
   "key": "pmid:32098644",
   "posted": 1582761600,
   "authors": [
-   "Agatha Jassem"
+   "Agatha Jassem",
+   "Jonathan Gubbay"
   ],
   "link": "https://doi.org/10.2807/1560-7917.ES.2020.25.7.2000103",
   "title": "Interim estimates of 2019/20 vaccine effectiveness during early-season co-circulation of influenza A and B viruses, Canada, February 2020",
@@ -29759,6 +34101,20 @@
   "source": "pubmed",
   "oa": false,
   "impact": 2.5
+ },
+ {
+  "key": "pmid:32093984",
+  "posted": 1582675200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1016/j.vaccine.2020.02.044",
+  "title": "Prior vaccination with recombinant Vesicular Stomatitis Virus - Zaire Ebolavirus vaccine is associated with improved survival among patients with Ebolavirus infection",
+  "journal": "Vaccine",
+  "year": 2020,
+  "doi": "10.1016/j.vaccine.2020.02.044",
+  "source": "pubmed",
+  "last": "Michael Hawkes"
  },
  {
   "key": "pmid:32091496",
@@ -29882,6 +34238,19 @@
   "impact": 2.2
  },
  {
+  "key": "pmid:32040889",
+  "posted": 1581379200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1002/ppul.24679",
+  "title": "Oxygen insecurity and mortality in resource-constrained healthcare facilities in rural Kenya",
+  "journal": "Pediatric pulmonology",
+  "year": 2020,
+  "doi": "10.1002/ppul.24679",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:32026249",
   "posted": 1581033600,
   "authors": [
@@ -29911,6 +34280,19 @@
   "oa": false,
   "impact": 7.0,
   "first": "Sara Belga"
+ },
+ {
+  "key": "pmid:32025121",
+  "posted": 1581033600,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1016/j.jor.2019.11.028",
+  "title": "Calcium sulphate mixed with antibiotics does not decrease efficacy against Cutibacterium acnes (formerly Propionibacterium acnes), in vitro study",
+  "journal": "Journal of orthopaedics",
+  "year": 2020,
+  "doi": "10.1016/j.jor.2019.11.028",
+  "source": "pubmed"
  },
  {
   "key": "pmid:32019222",
@@ -29989,6 +34371,20 @@
   "impact": 1.9
  },
  {
+  "key": "pmid:31991674",
+  "posted": 1580342400,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.3390/v12020140",
+  "title": "Presence of Flavivirus Antibodies Does Not Lead to a Greater Number of Symptoms in a Small Cohort of Canadian Travelers Infected with Zika Virus",
+  "journal": "Viruses",
+  "year": 2020,
+  "doi": "10.3390/v12020140",
+  "source": "pubmed",
+  "last": "Jonathan Gubbay"
+ },
+ {
   "key": "pmid:31983586",
   "posted": 1580169600,
   "authors": [
@@ -30052,6 +34448,20 @@
   "impact": 5.1
  },
  {
+  "key": "pmid:31942944",
+  "posted": 1579219200,
+  "authors": [
+   "Catherine Hogan"
+  ],
+  "link": "https://doi.org/10.1093/cid/ciaa035",
+  "title": "Clinical Impact of Metagenomic Next-Generation Sequencing of Plasma Cell-Free DNA for the Diagnosis of Infectious Diseases: A Multicenter Retrospective Cohort Study",
+  "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+  "year": 2021,
+  "doi": "10.1093/cid/ciaa035",
+  "source": "pubmed",
+  "first": "Catherine Hogan"
+ },
+ {
   "key": "pmid:31937260",
   "posted": 1579132800,
   "authors": [
@@ -30065,6 +34475,33 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.5
+ },
+ {
+  "key": "pmid:31937397",
+  "posted": 1579132800,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.2807/1560-7917.ES.2020.25.1.1900245",
+  "title": "The impact of repeated vaccination using 10-year vaccination history on protection against influenza in older adults: a test-negative design study across the 2010/11 to 2015/16 influenza seasons in Ontario, Canada",
+  "journal": "Euro surveillance : bulletin Europeen sur les maladies transmissibles = European communicable disease bulletin",
+  "year": 2020,
+  "doi": "10.2807/1560-7917.ES.2020.25.1.1900245",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:31932342",
+  "posted": 1579046400,
+  "authors": [
+   "Eugene Yeung"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.73957",
+  "title": "Candida auris can be identified accurately",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2020,
+  "doi": "10.1503/cmaj.73957",
+  "source": "pubmed",
+  "first": "Eugene Yeung"
  },
  {
   "key": "pmid:31918727",
@@ -30244,6 +34681,20 @@
   "impact": 1.9
  },
  {
+  "key": "pmid:31826697",
+  "posted": 1576195200,
+  "authors": [
+   "Michael Hawkes"
+  ],
+  "link": "https://doi.org/10.1080/08880018.2019.1701161",
+  "title": "Anemia and transfusion requirements among Ugandan children with severe malaria treated with intravenous artesunate",
+  "journal": "Pediatric hematology and oncology",
+  "year": 2020,
+  "doi": "10.1080/08880018.2019.1701161",
+  "source": "pubmed",
+  "first": "Michael Hawkes"
+ },
+ {
   "key": "pmid:31812680",
   "posted": 1575936000,
   "authors": [
@@ -30262,7 +34713,8 @@
   "key": "pmid:31794519",
   "posted": 1575417600,
   "authors": [
-   "Laura Sauvé"
+   "Laura Sauvé",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1097/QAD.0000000000002454",
   "title": "Challenges to achieving and maintaining viral suppression among children living with HIV",
@@ -30310,7 +34762,8 @@
   "posted": 1574380800,
   "authors": [
    "Natalie Prystajecky",
-   "Agatha Jassem"
+   "Agatha Jassem",
+   "Patrick Tang"
   ],
   "link": "https://pubmed.ncbi.nlm.nih.gov/31750776/",
   "title": "TARGETED RESEQUENCING OF WETLAND SEDIMENT AS A TOOL FOR AVIAN INFLUENZA VIRUS SURVEILLANCE",
@@ -30417,6 +34870,32 @@
   "impact": 4.0
  },
  {
+  "key": "pmid:31693729",
+  "posted": 1573084800,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiz359",
+  "title": "Cell-Free Hemoglobin Is Associated With Increased Vascular Resistance and Reduced Peripheral Perfusion in Severe Malaria",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiz359",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:31693130",
+  "posted": 1573084800,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiz568",
+  "title": "Reduced Cardiac Index Reserve and Hypovolemia in Severe Falciparum Malaria",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiz568",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:31661630",
   "posted": 1572393600,
   "authors": [
@@ -30462,6 +34941,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 3.6
+ },
+ {
+  "key": "pmid:31549165",
+  "posted": 1569369600,
+  "authors": [
+   "Jonathan Gubbay"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiz419",
+  "title": "Influenza Vaccine Effectiveness in Preventing Hospitalizations in Older Patients With Chronic Obstructive Pulmonary Disease",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiz419",
+  "source": "pubmed"
  },
  {
   "key": "pmid:31524309",
@@ -30554,6 +35046,19 @@
   "oa": true,
   "impact": 3.9,
   "first": "Muhammad Morshed"
+ },
+ {
+  "key": "pmid:31504666",
+  "posted": 1568160000,
+  "authors": [
+   "Katherine Plewes"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiz449",
+  "title": "Associations Between Restrictive Fluid Management and Renal Function and Tissue Perfusion in Adults With Severe Falciparum Malaria: A Prospective Observational Study",
+  "journal": "The Journal of infectious diseases",
+  "year": 2020,
+  "doi": "10.1093/infdis/jiz449",
+  "source": "pubmed"
  },
  {
   "key": "pmid:31498547",
@@ -30697,6 +35202,19 @@
   "last": "Manish Sadarangani"
  },
  {
+  "key": "pmid:31112801",
+  "posted": 1558483200,
+  "authors": [
+   "Valéry Lavergne"
+  ],
+  "link": "https://doi.org/10.1016/j.jclinepi.2019.05.002",
+  "title": "Defining ranges for certainty ratings of diagnostic accuracy: a GRADE concept paper",
+  "journal": "Journal of clinical epidemiology",
+  "year": 2020,
+  "doi": "10.1016/j.jclinepi.2019.05.002",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:31092068",
   "posted": 1558051200,
   "authors": [
@@ -30731,7 +35249,8 @@
   "key": "pmid:30919879",
   "posted": 1553817600,
   "authors": [
-   "Laura Sauvé"
+   "Laura Sauvé",
+   "Michael Hawkes"
   ],
   "link": "https://doi.org/10.1093/cid/ciz251",
   "title": "Clinical Correlates of Human Immunodeficiency Virus-1 (HIV-1) DNA and Inducible HIV-1 RNA Reservoirs in Peripheral Blood in Children With Perinatally Acquired HIV-1 Infection With Sustained Virologic Suppression for at Least 5 Years",
