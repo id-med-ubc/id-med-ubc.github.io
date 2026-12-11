@@ -68,18 +68,47 @@ footer{max-width:900px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
       <option value="oa">Open access papers</option>
     </select>
     <select id="dir" aria-label="Order"></select>
+    <select id="site" aria-label="Health authority or hospital"><option value="">All health authorities &amp; hospitals</option></select>
   </div>
   <div id="list"></div>
 </main>
 <p class="disclaimer">Unofficial list. This page is not affiliated with, maintained by, or endorsed by the University of British Columbia or its Division of Infectious Diseases. For official information visit <a href="https://id.med.ubc.ca/">id.med.ubc.ca</a>.</p>
-<footer id="foot">Impact = the journal's average citations per paper over two years, from OpenAlex (an open stand-in for the impact factor, not the official Clarivate figure). Compiled from Google Scholar alerts and PubMed (papers since January 2020). Only UBC ID and medical microbiology authors are listed with each paper; each paper links to the journal.</footer>
+<footer id="foot">Impact = the journal's average citations per paper over two years, from OpenAlex (an open stand-in for the impact factor, not the official Clarivate figure). Compiled from Google Scholar alerts and PubMed (papers since January 2020). Only UBC ID and medical microbiology authors are listed with each paper; each paper links to the journal. Health authority and hospital come from the affiliations each author gave on that paper; papers where our authors list only UBC are not tagged.</footer>
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const surname = n => n.trim().split(/\s+/).pop();
 const slug = n => n.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-");
 const byName = (a, b) => surname(a).localeCompare(surname(b)) || a.localeCompare(b);
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-let pubs = [], people = [], trainees = new Set();  // trainees.json: "^" roster people, labelled Trainee (Dec 9, 2026)  // people.json: everyone who could be listed, papers or not (David, Dec 9, 2026)
+let pubs = [], people = [], trainees = new Set(), sites = {};  // sites.json: paper key -> {author: ["HA" or "HA/HOSPITAL"]}, from the affiliations each author gave on that paper (David, Dec 11, 2026)
+const HA = {VCH: "Vancouver Coastal Health", PHC: "Providence Health Care", PHSA: "Provincial Health Services Authority",
+  FH: "Fraser Health", IH: "Island Health", INT: "Interior Health", NH: "Northern Health", LIFELABS: "LifeLabs"};
+const HOSP = {"VCH/VGH": "Vancouver General Hospital", "VCH/UBCH": "UBC Hospital", "VCH/LGH": "Lions Gate Hospital", "VCH/RH": "Richmond Hospital",
+  "PHC/SPH": "St. Paul's Hospital", "PHC/MSJ": "Mount Saint Joseph Hospital", "PHC/CFE": "BC Centre for Excellence in HIV/AIDS", "PHC/BCCSU": "BC Centre on Substance Use",
+  "PHSA/BCCH": "BC Children's Hospital", "PHSA/BCW": "BC Women's Hospital", "PHSA/BCCDC": "BC Centre for Disease Control", "PHSA/BCC": "BC Cancer",
+  "FH/SMH": "Surrey Memorial Hospital", "FH/RCH": "Royal Columbian Hospital", "FH/BH": "Burnaby Hospital", "FH/ARH": "Abbotsford Regional Hospital", "FH/LMH": "Langley Memorial Hospital",
+  "IH/RJH": "Royal Jubilee Hospital", "IH/VGHV": "Victoria General Hospital", "IH/NRGH": "Nanaimo Regional General Hospital",
+  "INT/KGH": "Kelowna General Hospital", "INT/RIH": "Royal Inland Hospital", "INT/VJH": "Vernon Jubilee Hospital", "INT/PRH": "Penticton Regional Hospital",
+  "NH/UHNBC": "University Hospital of Northern BC"};
+const atSite = (v, codes) => (codes || []).some(c => c === v || c.startsWith(v + "/"));
+const siteOk = (p, a) => { const v = $("site").value; return !v || atSite(v, (sites[p.key] || {})[a]); };
+const paperAtSite = p => { const v = $("site").value; return !v || p.authors.some(a => siteOk(p, a)); };
+function fillSites() {
+  const n = {};
+  for (const p of pubs) {
+    const per = sites[p.key] || {}, here = new Set();
+    for (const cs of Object.values(per)) for (const c of cs) { here.add(c); here.add(c.split("/")[0]); }
+    for (const c of here) n[c] = (n[c] || 0) + 1;
+  }
+  let html = `<option value="">All health authorities &amp; hospitals</option>`;
+  for (const [ha, name] of Object.entries(HA)) {
+    if (!n[ha]) continue;
+    const kids = Object.keys(HOSP).filter(c => c.startsWith(ha + "/") && n[c]);
+    html += `<optgroup label="${esc(name)}"><option value="${ha}">All ${esc(name)} (${n[ha]})</option>` +
+      kids.map(c => `<option value="${c}">${esc(HOSP[c])} (${n[c]})</option>`).join("") + `</optgroup>`;
+  }
+  $("site").innerHTML = html;
+}  // trainees.json: "^" roster people, labelled Trainee (Dec 9, 2026)  // people.json: everyone who could be listed, papers or not (David, Dec 9, 2026)
 const SINCE = 2020, YEAR_AGO = Date.now() / 1000 - 365 * 86400, PAGE = 50;
 const KEEP_OLDER = ["David Harris"];  // shows his earlier papers too (David, Dec 6, 2026)
 const expanded = new Set();
@@ -136,12 +165,12 @@ function section(key, title, list, sub, skip, forceOpen) {
 function render() {
   const q = $("q").value.trim().toLowerCase(), sort = $("sort").value, desc = $("dir").value === "desc";
   const collab = sort === "collab", oaOnly = sort === "oa";
-  const hits = pubs.filter(p => (!collab || p.authors.length >= 2) && (!oaOnly || p.oa) &&
+  const hits = pubs.filter(p => (!collab || p.authors.length >= 2) && (!oaOnly || p.oa) && paperAtSite(p) &&
     (!q || (p.title + " " + (p.journal || "") + " " + p.authors.join(" ")).toLowerCase().includes(q)));
   // searching for a person's name shows just that person's section, not all their co-authors
   const nameHits = q ? new Set(hits.flatMap(p => p.authors).filter(a => a.toLowerCase().includes(q))) : null;
   const authorOk = a => !nameHits || !nameHits.size || nameHits.has(a);
-  const authors = new Set(hits.flatMap(p => p.authors).filter(authorOk));
+  const authors = new Set(hits.flatMap(p => p.authors.filter(a => siteOk(p, a))).filter(authorOk));
   $("count").textContent = `${plural(hits.length, "paper")} · ${plural(authors.size, "author")}`;
   let html = "";
   const byDate = (a, b) => desc ? b.posted - a.posted : a.posted - b.posted;
@@ -177,8 +206,8 @@ function render() {
     const dir = $("dir").value, role = dir === "first" || dir === "last" ? dir : null;
     const by = {};
     for (const p of hits) for (const a of p.authors)
-      if (authorOk(a) && (!role || p[role] === a)) (by[a] ||= []).push(p);
-    if (!role && sort === "author" && !collab && !oaOnly)
+      if (authorOk(a) && siteOk(p, a) && (!role || p[role] === a)) (by[a] ||= []).push(p);
+    if (!role && sort === "author" && !collab && !oaOnly && !$("site").value)
       for (const n of people) if (!by[n] && (!q || n.toLowerCase().includes(q))) by[n] = [];
     $("count").textContent = `${plural(hits.length, "paper")} · ${plural(Object.keys(by).length, "author")}`;
     const names = Object.keys(by).sort(byName);
@@ -196,7 +225,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "d4390949de";
+const BUILD = "77ca495a3c";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);
@@ -207,7 +236,9 @@ checkBuild();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) checkBuild(); });
 Promise.all([fetch("publications.json", {cache: "no-cache"}).then(r => r.json()),
              fetch("people.json", {cache: "no-cache"}).then(r => r.json()).catch(() => []),
-             fetch("trainees.json", {cache: "no-cache"}).then(r => r.json()).catch(() => [])]).then(([d, ppl, tr]) => {
+             fetch("trainees.json", {cache: "no-cache"}).then(r => r.json()).catch(() => []),
+             fetch("sites.json", {cache: "no-cache"}).then(r => r.json()).catch(() => ({}))]).then(([d, ppl, tr, st]) => {
+  sites = st && typeof st === "object" ? st : {};
   people = Array.isArray(ppl) ? ppl : [];
   trainees = new Set(Array.isArray(tr) ? tr : []);
   // Show the year a paper came out online: journals often date the print issue a year
@@ -218,6 +249,7 @@ Promise.all([fetch("publications.json", {cache: "no-cache"}).then(r => r.json())
   }
   pubs = d.filter(p => !p.year || p.year >= SINCE || p.authors.some(a => KEEP_OLDER.includes(a)));
   fillDirs(savedDir);
+  fillSites();
   const last = Math.max(...pubs.map(p => p.posted));
   if (isFinite(last)) $("foot").insertAdjacentText("beforeend",
     " Last updated " + new Date(last * 1000).toLocaleDateString("en-CA", {year: "numeric", month: "long", day: "numeric"}) + ".");
@@ -227,6 +259,9 @@ Promise.all([fetch("publications.json", {cache: "no-cache"}).then(r => r.json())
 $("q").addEventListener("input", () => { dateShown = PAGE; render(); });
 $("sort").addEventListener("change", () => {
   fillDirs();
+  dateShown = PAGE; render();
+});
+$("site").addEventListener("change", () => {
   dateShown = PAGE; render();
 });
 $("dir").addEventListener("change", () => {
