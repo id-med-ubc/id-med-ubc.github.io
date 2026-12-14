@@ -13,21 +13,6 @@
   "oa": false
  },
  {
-  "key": "tandfonline.com/doi/pdf/10.1080/14760584.2026.2773292",
-  "posted": 1797264030,
-  "authors": [
-   "Manish Sadarangani"
-  ],
-  "link": "https://www.tandfonline.com/doi/pdf/10.1080/14760584.2026.2773292",
-  "title": "Vaccines against antimicrobial resistance: an underused strategy in the antibiotic era",
-  "journal": "Expert Review of Vaccines",
-  "year": 2026,
-  "doi": "10.1080/14760584.2026.2773292",
-  "oa": true,
-  "last": "Manish Sadarangani",
-  "impact": 6.6
- },
- {
   "key": "bmjopen.bmj.com/lookup/doi/10.1136/bmjopen-2026-123256",
   "posted": 1797177637,
   "authors": [
@@ -41,35 +26,6 @@
   "doi": "10.1136/bmjopen-2026-123256",
   "oa": true,
   "impact": 3.7
- },
- {
-  "key": "linkinghub.elsevier.com/retrieve/pii/s0891552026000917",
-  "posted": 1796915972,
-  "authors": [
-   "Emma Finlayson-Trick",
-   "Sara Belga"
-  ],
-  "link": "https://linkinghub.elsevier.com/retrieve/pii/S0891552026000917",
-  "title": "Bacterial Infections Associated with Biologic Therapies",
-  "journal": "Infectious Disease Clinics of North America",
-  "year": 2026,
-  "doi": "10.1016/j.idc.2026.10.008",
-  "oa": false,
-  "impact": 4.1
- },
- {
-  "key": "academic.oup.com/ofid/article/doi/10.1093/ofid/ofag627/8869044",
-  "posted": 1796880452,
-  "authors": [
-   "Jollee Fung"
-  ],
-  "link": "https://academic.oup.com/ofid/article/doi/10.1093/ofid/ofag627/8869044",
-  "title": "Risk Factors and Outcomes of Vancomycin-Resistant Enterococcus faecium Bloodstream Infection in Hematologic Malignancies and Stem Cell Transplant Recipients: A Case-Control Study",
-  "journal": "Open Forum Infectious Diseases",
-  "year": 2026,
-  "doi": "10.1093/ofid/ofag627",
-  "oa": true,
-  "impact": 1.6
  },
  {
   "key": "jamanetwork.com/journals/jama/fullarticle/2856169",
@@ -117,55 +73,12 @@
   "impact": 2.9
  },
  {
-  "key": "link.springer.com/article/10.1186/s13722-026-00723-w",
-  "posted": 1796831429,
-  "authors": [
-   "Julio Montaner"
-  ],
-  "link": "https://link.springer.com/article/10.1186/s13722-026-00723-w",
-  "title": "Symptom-inhibited fentanyl induction (SIFI) for hospitalized patients with opioid use disorder: a retrospective chart review",
-  "journal": "Addiction Science & Clinical Practice",
-  "year": 2026,
-  "doi": "10.1186/s13722-026-00723-w",
-  "oa": true,
-  "impact": 3.3
- },
- {
-  "key": "utppublishing.com/doi/10.3138/canlivj-2026-0026",
-  "posted": 1796830793,
-  "authors": [
-   "Anthony Lieu",
-   "Suefay Liu"
-  ],
-  "link": "https://utppublishing.com/doi/10.3138/canlivj-2026-0026",
-  "title": "Clonorchis sinensis infection in an explanted liver in a patient with chronic hepatitis B infection and hepatocellular carcinoma",
-  "journal": "Canadian Liver Journal",
-  "year": 2026,
-  "doi": "10.3138/canlivj-2026-0026",
-  "oa": true,
-  "impact": 1.4
- },
- {
-  "key": "frontiersin.org/articles/10.3389/frtra.2026.1867958/full",
-  "posted": 1796830143,
-  "authors": [
-   "Sara Belga"
-  ],
-  "link": "https://www.frontiersin.org/articles/10.3389/frtra.2026.1867958/full",
-  "title": "Multinational, multicenter, retrospective cohort study assessing treatment patterns and outcomes in solid organ transplant recipients considered refractory, resistant, or intolerant to anti-CMV therapies",
-  "journal": "Frontiers in Transplantation",
-  "year": 2026,
-  "doi": "10.3389/frtra.2026.1867958",
-  "oa": true,
-  "impact": 2.6
- },
- {
-  "key": "tandfonline.com/doi/full/10.1080/14760584.2026.2773292",
+  "key": "tandfonline.com/doi/pdf/10.1080/14760584.2026.2773292",
   "posted": 1796829518,
   "authors": [
    "Manish Sadarangani"
   ],
-  "link": "https://www.tandfonline.com/doi/full/10.1080/14760584.2026.2773292",
+  "link": "https://www.tandfonline.com/doi/pdf/10.1080/14760584.2026.2773292",
   "title": "Vaccines against antimicrobial resistance: an underused strategy in the antibiotic era",
   "journal": "Expert Review of Vaccines",
   "year": 2026,
@@ -175,18 +88,19 @@
   "impact": 6.6
  },
  {
-  "key": "pmid:43154925",
+  "key": "linkinghub.elsevier.com/retrieve/pii/s0891552026000917",
   "posted": 1796774400,
   "authors": [
    "Emma Finlayson-Trick",
    "Sara Belga"
   ],
-  "link": "https://doi.org/10.1016/j.idc.2026.10.008",
+  "link": "https://linkinghub.elsevier.com/retrieve/pii/S0891552026000917",
   "title": "Bacterial Infections Associated with Biologic Therapies",
-  "journal": "Infectious disease clinics of North America",
+  "journal": "Infectious Disease Clinics of North America",
   "year": 2026,
   "doi": "10.1016/j.idc.2026.10.008",
-  "source": "pubmed"
+  "oa": false,
+  "impact": 4.1
  },
  {
   "key": "academic.oup.com/ofid/article-abstract/13/supplement_3/ofag633.1969/9178645",
@@ -232,20 +146,6 @@
   "impact": 1.6
  },
  {
-  "key": "sciencedirect.com/science/article/pii/s0264410x26012405",
-  "posted": 1796757475,
-  "authors": [
-   "Patrick Tang"
-  ],
-  "link": "https://www.sciencedirect.com/science/article/pii/S0264410X26012405",
-  "title": "Misclassification bias in severity undermines estimates of COVID-19 vaccine effectiveness: Evidence from a national study",
-  "journal": "Vaccine",
-  "year": 2027,
-  "doi": "10.1016/j.vaccine.2026.129431",
-  "oa": true,
-  "impact": 4.0
- },
- {
   "key": "academic.oup.com/ofid/article-abstract/13/supplement_3/ofag633.1497/9177520",
   "posted": 1796658071,
   "authors": [
@@ -273,20 +173,6 @@
   "oa": true,
   "first": "Vanessa Gow-Lee",
   "impact": 1.6
- },
- {
-  "key": "jmir.org/2026/1/e98305",
-  "posted": 1796656794,
-  "authors": [
-   "Melanie Murray",
-   "Elizabeth King"
-  ],
-  "link": "https://www.jmir.org/2026/1/e98305/",
-  "title": "Combining Community Engagement and AI-Assisted Translation for Health Research Materials: Tutorial From a Community-Engaged HIV Study",
-  "journal": "Journal of Medical Internet Research",
-  "year": 2026,
-  "doi": "10.2196/98305",
-  "oa": false
  },
  {
   "key": "bmjopen.bmj.com/content/bmjopen/16/12/e115150.full.pdf",
@@ -331,48 +217,45 @@
   "impact": 5.8
  },
  {
-  "key": "pmid:43135153",
+  "key": "frontiersin.org/articles/10.3389/frtra.2026.1867958/full",
   "posted": 1796342400,
   "authors": [
    "Sara Belga"
   ],
-  "link": "https://doi.org/10.3389/frtra.2026.1867958",
+  "link": "https://www.frontiersin.org/articles/10.3389/frtra.2026.1867958/full",
   "title": "Multinational, multicenter, retrospective cohort study assessing treatment patterns and outcomes in solid organ transplant recipients considered refractory, resistant, or intolerant to anti-CMV therapies",
-  "journal": "Frontiers in transplantation",
+  "journal": "Frontiers in Transplantation",
   "year": 2026,
   "doi": "10.3389/frtra.2026.1867958",
-  "source": "pubmed",
   "oa": true,
   "impact": 2.6
  },
  {
-  "key": "pmid:43131605",
+  "key": "sciencedirect.com/science/article/pii/s0264410x26012405",
   "posted": 1796256000,
   "authors": [
    "Patrick Tang"
   ],
-  "link": "https://doi.org/10.1016/j.vaccine.2026.129431",
+  "link": "https://www.sciencedirect.com/science/article/pii/S0264410X26012405",
   "title": "Misclassification bias in severity undermines estimates of COVID-19 vaccine effectiveness: Evidence from a national study",
   "journal": "Vaccine",
-  "year": 2026,
+  "year": 2027,
   "doi": "10.1016/j.vaccine.2026.129431",
-  "source": "pubmed",
   "oa": true,
   "impact": 4.0
  },
  {
-  "key": "pmid:43122091",
+  "key": "utppublishing.com/doi/10.3138/canlivj-2026-0026",
   "posted": 1796169600,
   "authors": [
    "Anthony Lieu",
    "Suefay Liu"
   ],
-  "link": "https://doi.org/10.3138/canlivj-2026-0026",
+  "link": "https://utppublishing.com/doi/10.3138/canlivj-2026-0026",
   "title": "Clonorchis sinensis infection in an explanted liver in a patient with chronic hepatitis B infection and hepatocellular carcinoma",
-  "journal": "Canadian liver journal",
+  "journal": "Canadian Liver Journal",
   "year": 2026,
   "doi": "10.3138/canlivj-2026-0026",
-  "source": "pubmed",
   "oa": true,
   "impact": 1.4
  },
@@ -409,36 +292,33 @@
   "impact": 1.9
  },
  {
-  "key": "pmid:43114572",
+  "key": "link.springer.com/article/10.1186/s13722-026-00723-w",
   "posted": 1796083200,
   "authors": [
    "Julio Montaner"
   ],
-  "link": "https://doi.org/10.1186/s13722-026-00723-w",
+  "link": "https://link.springer.com/article/10.1186/s13722-026-00723-w",
   "title": "Symptom-inhibited fentanyl induction (SIFI) for hospitalized patients with opioid use disorder: a retrospective chart review",
-  "journal": "Addiction science & clinical practice",
+  "journal": "Addiction Science & Clinical Practice",
   "year": 2026,
   "doi": "10.1186/s13722-026-00723-w",
-  "source": "pubmed",
   "oa": true,
   "impact": 3.3
  },
  {
-  "key": "pmid:43119333",
+  "key": "jmir.org/2026/1/e98305",
   "posted": 1796083200,
   "authors": [
    "Tetiana Povshedna",
    "Elizabeth King",
    "Melanie Murray"
   ],
-  "link": "https://doi.org/10.2196/98305",
+  "link": "https://www.jmir.org/2026/1/e98305/",
   "title": "Combining Community Engagement and AI-Assisted Translation for Health Research Materials: Tutorial From a Community-Engaged HIV Study",
-  "journal": "Journal of medical Internet research",
+  "journal": "Journal of Medical Internet Research",
   "year": 2026,
   "doi": "10.2196/98305",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 12.9,
+  "oa": false,
   "last": "Melanie Murray"
  },
  {
@@ -1050,6 +930,25 @@
   "last": "David Moore"
  },
  {
+  "key": "academic.oup.com/ofid/article/doi/10.1093/ofid/ofag627/8869044",
+  "posted": 1792281600,
+  "authors": [
+   "Jollee Fung",
+   "Allison Mah",
+   "Alissa Wright",
+   "Marthe Charles",
+   "Sara Belga"
+  ],
+  "link": "https://academic.oup.com/ofid/article/doi/10.1093/ofid/ofag627/8869044",
+  "title": "Risk Factors and Outcomes of Vancomycin-Resistant Enterococcus faecium Bloodstream Infection in Hematologic Malignancies and Stem Cell Transplant Recipients: A Case-Control Study",
+  "journal": "Open Forum Infectious Diseases",
+  "year": 2026,
+  "doi": "10.1093/ofid/ofag627",
+  "oa": true,
+  "impact": 1.6,
+  "last": "Sara Belga"
+ },
+ {
   "key": "pmid:42891984",
   "posted": 1792281600,
   "authors": [
@@ -1064,26 +963,6 @@
   "oa": true,
   "impact": 4.6,
   "last": "Horacio Bach"
- },
- {
-  "key": "pmid:42892792",
-  "posted": 1792281600,
-  "authors": [
-   "Jollee Fung",
-   "Allison Mah",
-   "Alissa Wright",
-   "Marthe Charles",
-   "Sara Belga"
-  ],
-  "link": "https://doi.org/10.1093/ofid/ofag627",
-  "title": "Risk Factors and Outcomes of Vancomycin-Resistant Enterococcus faecium Bloodstream Infection in Hematologic Malignancies and Stem Cell Transplant Recipients: A Case-Control Study",
-  "journal": "Open forum infectious diseases",
-  "year": 2026,
-  "doi": "10.1093/ofid/ofag627",
-  "source": "pubmed",
-  "oa": true,
-  "impact": 1.6,
-  "last": "Sara Belga"
  },
  {
   "key": "pmid:42888371",
