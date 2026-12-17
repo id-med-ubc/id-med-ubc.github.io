@@ -125,5 +125,37 @@
     "link": "https://doi.org/10.1128/spectrum.02168-26"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "items": [
+   {
+    "names": [
+     "David Moore"
+    ],
+    "title": "Effective benchmarking rather than scoring methods enhances sensitivity of ecosystem condition reports",
+    "journal": "Marine Environmental Research",
+    "year": 2027,
+    "link": "https://doi.org/10.1016/j.marenvres.2026.108616"
+   },
+   {
+    "names": [
+     "William Connors"
+    ],
+    "title": "Counselling best practices for frontline care of people with expanded resistance to newer TB drugs",
+    "journal": "IJTLD Open",
+    "year": 2026,
+    "link": "https://doi.org/10.5588/ijtldopen.26.0399"
+   },
+   {
+    "names": [
+     "David Patrick"
+    ],
+    "title": "Evaluating a provincial prescriber audit-and-feedback intervention to reduce antibiotic use in primary care: a study protocol for the CANBuild-AMR randomised controlled trial in British Columbia, Canada",
+    "journal": "BMJ Open",
+    "year": 2026,
+    "link": "https://doi.org/10.1136/bmjopen-2026-126930"
+   }
+  ]
  }
 ]
