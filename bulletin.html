@@ -51,9 +51,18 @@ footer{max-width:760px;margin:10px auto 40px;padding:0 16px;color:var(--muted);f
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nice = d => new Date(d + "T12:00:00").toLocaleDateString("en-CA", {weekday: "long", year: "numeric", month: "long", day: "numeric"});
-let all = [], trainees = new Set();
+let all = [], trainees = new Set(), tries = 0;
 function show() {
   const want = decodeURIComponent(location.hash.slice(1));
+  // A link to a day that isn't up yet (GitHub still publishing) used to show the previous day's
+  // bulletin; now it says so and checks again (David, Dec 17, 2026)
+  if (want && !all.some(x => x.date === want) && tries < 20) {
+    document.getElementById("h").textContent = "New publications · " + nice(want);
+    document.getElementById("list").innerHTML = '<p class="empty">This bulletin is still being published. It will appear here in a minute or two.</p>';
+    tries++;
+    setTimeout(load, 20000);
+    return;
+  }
   const b = all.find(x => x.date === want) || all[0];
   if (!b) { document.getElementById("list").innerHTML = '<p class="empty">No bulletins yet.</p>'; return; }
   document.getElementById("h").textContent = "New publications · " + nice(b.date);
@@ -66,12 +75,15 @@ function show() {
     `<li><a href="#${esc(x.date)}">${esc(nice(x.date))}</a> · ${x.items.length} paper${x.items.length === 1 ? "" : "s"}</li>`).join("") || '<li class="empty">None yet.</li>';
   window.scrollTo(0, 0);
 }
-Promise.all([fetch("bulletins.json", {cache: "no-cache"}).then(r => r.json()).catch(() => []),
-             fetch("trainees.json", {cache: "no-cache"}).then(r => r.json()).catch(() => [])]).then(([b, t]) => {
-  all = (Array.isArray(b) ? b : []).sort((x, y) => y.date.localeCompare(x.date));
-  trainees = new Set(Array.isArray(t) ? t : []);
-  show();
-});
+function load() {
+  Promise.all([fetch("bulletins.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).catch(() => []),
+               fetch("trainees.json", {cache: "no-cache"}).then(r => r.json()).catch(() => [])]).then(([b, t]) => {
+    all = (Array.isArray(b) ? b : []).sort((x, y) => y.date.localeCompare(x.date));
+    trainees = new Set(Array.isArray(t) ? t : []);
+    show();
+  });
+}
+load();
 addEventListener("hashchange", show);
 </script>
 </body>
