@@ -798,3 +798,18 @@ function initUBCPublications() {
     });
 
 }
+
+
+// Automatically initialize when DOM is ready
+if (document.readyState === "loading") {
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        initUBCPublications
+    );
+
+} else {
+
+    initUBCPublications();
+
+}
