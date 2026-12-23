@@ -1,5 +1,22 @@
 [
  {
+  "key": "sciencedirect.com/science/article/pii/s2590136226001737",
+  "posted": 1798041668,
+  "authors": [
+   "Agatha Jassem",
+   "Deb Money",
+   "Inna Sekirov"
+  ],
+  "link": "https://www.sciencedirect.com/science/article/pii/S2590136226001737",
+  "title": "Serum IgA and IgG responses to COVID-19 vaccination in antenatal samples from British Columbia, Canada",
+  "journal": "Vaccine: X",
+  "year": 2027,
+  "doi": "10.1016/j.jvacx.2026.100949",
+  "oa": true,
+  "last": "Inna Sekirov",
+  "impact": 3.5
+ },
+ {
   "key": "pubmed.ncbi.nlm.nih.gov/43225843",
   "posted": 1798041657,
   "authors": [
