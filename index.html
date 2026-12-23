@@ -174,17 +174,21 @@ function render() {
   const authorOk = a => !nameHits || !nameHits.size || nameHits.has(a);
   const authors = new Set(hits.flatMap(p => p.authors.filter(a => siteOk(p, a))).filter(authorOk));
   $("count").textContent = `${plural(hits.length, "paper")} · ${plural(authors.size, "author")}`;
-  if (trOnly) $("count").textContent = `${plural(hits.length, "paper")} · ${plural([...authors].filter(a => trainees.has(a)).length, "trainee")}`;
+  // every trainee is listed on the trainee view, papers or not (David, Dec 23, 2026)
+  const allTr = trOnly && !q && !$("site").value;
+  if (trOnly) $("count").textContent = `${plural(hits.length, "paper")} · ${plural(allTr ? trainees.size : [...authors].filter(a => trainees.has(a)).length, "trainee")}`;
   let html = "";
   const byDate = (a, b) => desc ? b.posted - a.posted : a.posted - b.posted;
   if (trOnly && $("dir").value === "bytrainee") {
     const by = {};
     for (const p of hits) for (const a of p.authors) if (trainees.has(a) && authorOk(a) && siteOk(p, a)) (by[a] ||= []).push(p);
+    if (allTr) for (const t of trainees) by[t] ||= [];
     const names = Object.keys(by).sort(byName);
     $("count").textContent = `${plural(hits.length, "paper")} · ${plural(names.length, "trainee")}`;
-    html = names.map(n => section(n, n, by[n], plural(by[n].length, "paper"), n, names.length === 1)).join("");
+    html = names.map(n => section(n, n, by[n], by[n].length ? plural(by[n].length, "paper") : "No papers yet", n, names.length === 1)).join("");
   } else if (sort === "date" || sort === "oa" || trOnly) {
-    html = flat(hits.slice().sort(byDate), p => p.year || "Undated");
+    html = (allTr ? `<section class="author"><h2>Trainees<small>${plural(trainees.size, "trainee")}</small></h2><div class="meta authors">${[...trainees].sort(byName).map(esc).join(", ")}</div></section>` : "") +
+      flat(hits.slice().sort(byDate), p => p.year || "Undated");
   } else if (sort === "collab") {
     const all = hits.slice().sort((a, b) => (desc ? b.authors.length - a.authors.length : a.authors.length - b.authors.length) || b.posted - a.posted);
     html = flat(all, p => `${p.authors.length} UBC authors`);
@@ -234,7 +238,7 @@ function render() {
 }
 // Home-screen web apps keep an old cached copy of this page; compare against the live
 // page's BUILD and reload under a fresh URL when it changed (David, Dec 6, 2026)
-const BUILD = "c102082a8f";
+const BUILD = "735ef261c5";
 function checkBuild() {
   fetch("./?nocache=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
     const m = t.match(/const BUILD = "([^"]*)";/);

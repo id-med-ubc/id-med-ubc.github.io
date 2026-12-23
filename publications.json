@@ -363,6 +363,20 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:43149040",
+  "posted": 1796601600,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.1503/cmaj.251852",
+  "title": "Aortic graft infection with enlarging sternal mass secondary to chronic Q fever",
+  "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+  "year": 2026,
+  "doi": "10.1503/cmaj.251852",
+  "source": "pubmed",
+  "first": "Alhanouf Alanazi"
+ },
+ {
   "key": "bmjopen.bmj.com/content/bmjopen/16/12/e115150.full.pdf",
   "posted": 1796570918,
   "authors": [
@@ -935,6 +949,19 @@
   "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
   "year": 2026,
   "doi": "10.3138/jammi-2025-0045",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:43017415",
+  "posted": 1794441600,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2026-0013",
+  "title": "Statin utilization and determinants of prescribing among people living with HIV in a Canadian tertiary care cohort",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2026,
+  "doi": "10.3138/jammi-2026-0013",
   "source": "pubmed"
  },
  {
@@ -2276,6 +2303,32 @@
   "impact": 1.6
  },
  {
+  "key": "pmid:42403491",
+  "posted": 1783296000,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2025-0038",
+  "title": "Adherence to cervical screening and follow-up care in HIV-positive women at a Canadian tertiary care centre",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2026,
+  "doi": "10.3138/jammi-2025-0038",
+  "source": "pubmed"
+ },
+ {
+  "key": "pmid:42403495",
+  "posted": 1783296000,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.3138/jammi-2025-0019",
+  "title": "Integrating AI into infection control: Evaluating the accuracy and consistency of four leading platforms across three regions",
+  "journal": "Journal of the Association of Medical Microbiology and Infectious Disease Canada = Journal officiel de l'Association pour la microbiologie medicale et l'infectiologie Canada",
+  "year": 2026,
+  "doi": "10.3138/jammi-2025-0019",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:42395897",
   "posted": 1783036800,
   "authors": [
@@ -2389,7 +2442,8 @@
    "Samuel Chorlton",
    "Nancy Matic",
    "Victor Leung",
-   "Marc Romney"
+   "Marc Romney",
+   "Awatif AlEnazi"
   ],
   "link": "https://doi.org/10.3201/eid3207.251914",
   "title": "Phormia regina Fly as Vector for Ignatzschineria spp. Bacteremia in Persons Experiencing Homelessness, Canada, 2025",
@@ -3371,7 +3425,7 @@
   "key": "pmid:42007693",
   "posted": 1776643200,
   "authors": [
-   "Genevieve Amaral",
+   "Gen Amaral",
    "Abdulrahman Almodahka",
    "Dave Goldfarb",
    "Jocelyn Srigley",
@@ -3392,7 +3446,7 @@
   "posted": 1776643200,
   "authors": [
    "Calvin Lo",
-   "Genevieve Amaral",
+   "Gen Amaral",
    "Hasan Hamze",
    "Jen Grant",
    "Victor Yuen"
@@ -5700,6 +5754,20 @@
   "impact": 2.3
  },
  {
+  "key": "pmid:41180341",
+  "posted": 1762128000,
+  "authors": [
+   "Nicholas Robichaud"
+  ],
+  "link": "https://doi.org/10.1016/j.cjco.2025.06.018",
+  "title": "Percutaneous Mechanical Aspiration in Endocarditis",
+  "journal": "CJC open",
+  "year": 2025,
+  "doi": "10.1016/j.cjco.2025.06.018",
+  "source": "pubmed",
+  "first": "Nicholas Robichaud"
+ },
+ {
   "key": "pmid:41175103",
   "posted": 1761955200,
   "authors": [
@@ -5865,6 +5933,20 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:41146639",
+  "posted": 1761609600,
+  "authors": [
+   "Yi Zhen Jia"
+  ],
+  "link": "https://doi.org/10.12688/mep.20786.2",
+  "title": "Evaluation of the \"Resident as teacher\" curriculum: a needs assessment in medical education at a large academic institution",
+  "journal": "MedEdPublish (2016)",
+  "year": 2025,
+  "doi": "10.12688/mep.20786.2",
+  "source": "pubmed",
+  "first": "Yi Zhen Jia"
+ },
+ {
   "key": "pmid:41142987",
   "posted": 1761523200,
   "authors": [
@@ -5893,6 +5975,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 7.1
+ },
+ {
+  "key": "pmid:41130930",
+  "posted": 1761264000,
+  "authors": [
+   "Alan Gou"
+  ],
+  "link": "https://doi.org/10.1177/11206721251389427",
+  "title": "To ac tap or not to ac tap: Multi-centre outcomes of patients receiving anti-VEGF injections",
+  "journal": "European journal of ophthalmology",
+  "year": 2026,
+  "doi": "10.1177/11206721251389427",
+  "source": "pubmed"
  },
  {
   "key": "pmid:41110443",
@@ -6888,7 +6983,7 @@
   "key": "pmid:40753700",
   "posted": 1754265600,
   "authors": [
-   "Genevieve Amaral",
+   "Gen Amaral",
    "Calvin Lo",
    "Gordon Ritchie",
    "Chris Lowe",
@@ -8355,6 +8450,20 @@
   "impact": 4.7,
   "first": "Calvin Lo",
   "last": "Shazia Masud"
+ },
+ {
+  "key": "pmid:40260184",
+  "posted": 1745280000,
+  "authors": [
+   "Christine Lukac"
+  ],
+  "link": "https://doi.org/10.1016/j.lana.2025.101024",
+  "title": "Hospitalizations for all-cause pediatric acute respiratory diseases in Alberta, Canada, before, during, and after the COVID-19 pandemic: a population-level retrospective cohort study from 2010 to 2024",
+  "journal": "Lancet regional health. Americas",
+  "year": 2025,
+  "doi": "10.1016/j.lana.2025.101024",
+  "source": "pubmed",
+  "first": "Christine Lukac"
  },
  {
   "key": "pmid:40252962",
@@ -10399,6 +10508,19 @@
   "last": "Eugene Yeung"
  },
  {
+  "key": "pmid:39539790",
+  "posted": 1731542400,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.4103/sjmms.sjmms_582_23",
+  "title": "Prevalence, Risk Factors, and Outcome of Carbapenem-resistant Acinetobacter Infections in a Community Hospital in Madinah, Saudi Arabia",
+  "journal": "Saudi journal of medicine & medical sciences",
+  "year": 2024,
+  "doi": "10.4103/sjmms.sjmms_582_23",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:39531372",
   "posted": 1731456000,
   "authors": [
@@ -11111,6 +11233,20 @@
   "oa": true,
   "impact": 1.6,
   "last": "Melanie Murray"
+ },
+ {
+  "key": "pmid:39302123",
+  "posted": 1726876800,
+  "authors": [
+   "Karoliina Koivisto"
+  ],
+  "link": "https://doi.org/10.1093/jpids/piae101",
+  "title": "Parental Socioeconomic Status and an Infant's Risk of Hospital Admission for Respiratory Syncytial Virus",
+  "journal": "Journal of the Pediatric Infectious Diseases Society",
+  "year": 2024,
+  "doi": "10.1093/jpids/piae101",
+  "source": "pubmed",
+  "first": "Karoliina Koivisto"
  },
  {
   "key": "pmid:39287138",
@@ -12250,6 +12386,20 @@
   "first": "Michael Payne"
  },
  {
+  "key": "pmid:40964202",
+  "posted": 1718323200,
+  "authors": [
+   "Alan Gou"
+  ],
+  "link": "https://doi.org/10.1177/22925503241258153",
+  "title": "Accessibility and Insurance Coverage for Gender-affirming Surgery in Canada: A Cross-Sectional Analysis",
+  "journal": "Plastic surgery (Oakville, Ont.)",
+  "year": 2025,
+  "doi": "10.1177/22925503241258153",
+  "source": "pubmed",
+  "first": "Alan Gou"
+ },
+ {
   "key": "pmid:38869761",
   "posted": 1718236800,
   "authors": [
@@ -12693,6 +12843,19 @@
   "doi": "10.1111/dar.13863",
   "source": "pubmed",
   "last": "Eugenia Socías"
+ },
+ {
+  "key": "pmid:38721588",
+  "posted": 1715212800,
+  "authors": [
+   "Alan Gou"
+  ],
+  "link": "https://doi.org/10.1155/2024/6055245",
+  "title": "Incongruence between Cardiorespiratory Fitness and Subjective Reports of Physical Activity in Multiple Sclerosis: A Focus on Sex Differences",
+  "journal": "Multiple sclerosis international",
+  "year": 2024,
+  "doi": "10.1155/2024/6055245",
+  "source": "pubmed"
  },
  {
   "key": "pmid:38714447",
@@ -14962,6 +15125,19 @@
   "source": "pubmed",
   "oa": true,
   "impact": 4.8
+ },
+ {
+  "key": "pmid:37964960",
+  "posted": 1700006400,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.3389/fendo.2023.1239524",
+  "title": "Hypoglycemia unawareness among insulin-treated diabetic patients in Madinah, Saudi Arabia: prevalence and risk factors",
+  "journal": "Frontiers in endocrinology",
+  "year": 2023,
+  "doi": "10.3389/fendo.2023.1239524",
+  "source": "pubmed"
  },
  {
   "key": "pmid:37962924",
@@ -20737,6 +20913,20 @@
   "impact": 3.9
  },
  {
+  "key": "pmid:36302268",
+  "posted": 1666915200,
+  "authors": [
+   "Bazlin Ramly"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/36302268/",
+  "title": "Bacteriological Profiles in Early-Onset-Sepsis (EOS) and Late-Onset-Sepsis (LOS) in Neonates",
+  "journal": "Irish medical journal",
+  "year": 2022,
+  "doi": null,
+  "source": "pubmed",
+  "first": "Bazlin Ramly"
+ },
+ {
   "key": "pmid:36286520",
   "posted": 1666828800,
   "authors": [
@@ -22608,6 +22798,19 @@
   "impact": 2.0
  },
  {
+  "key": "pmid:35721439",
+  "posted": 1655769600,
+  "authors": [
+   "Othman Alhekail"
+  ],
+  "link": "https://doi.org/10.1016/j.ijregi.2021.11.009",
+  "title": "Seroprevalence of SARS-CoV-2 antibodies in healthcare workers at a tertiary care hospital in Riyadh, Saudi Arabia",
+  "journal": "IJID regions",
+  "year": 2022,
+  "doi": "10.1016/j.ijregi.2021.11.009",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35712892",
   "posted": 1655510400,
   "authors": [
@@ -24239,6 +24442,19 @@
   "source": "pubmed"
  },
  {
+  "key": "pmid:35229756",
+  "posted": 1646179200,
+  "authors": [
+   "Othman Alhekail"
+  ],
+  "link": "https://doi.org/10.4103/sjg.sjg_445_21",
+  "title": "Efficacy of ursodeoxycholic acid for primary biliary cholangitis: Experience from a tertiary care centre in Saudi Arabia",
+  "journal": "Saudi journal of gastroenterology : official journal of the Saudi Gastroenterology Association",
+  "year": 2023,
+  "doi": "10.4103/sjg.sjg_445_21",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:35225082",
   "posted": 1646092800,
   "authors": [
@@ -24251,6 +24467,19 @@
   "doi": "10.1177/09564624221079070",
   "source": "pubmed",
   "last": "Shivanjali Shankaran"
+ },
+ {
+  "key": "pmid:35225865",
+  "posted": 1646092800,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.3390/diseases10010013",
+  "title": "Acute Demyelinating Encephalomyelitis Post-COVID-19 Vaccination: A Case Report and Literature Review",
+  "journal": "Diseases (Basel, Switzerland)",
+  "year": 2022,
+  "doi": "10.3390/diseases10010013",
+  "source": "pubmed"
  },
  {
   "key": "pmid:35217918",
@@ -26742,6 +26971,19 @@
   "last": "Jan Hajek"
  },
  {
+  "key": "pmid:34644459",
+  "posted": 1634169600,
+  "authors": [
+   "Bazlin Ramly"
+  ],
+  "link": "https://doi.org/10.1002/ppul.25719",
+  "title": "Influenza and respiratory syncytial virus during the COVID-19 pandemic: Time for a new paradigm?",
+  "journal": "Pediatric pulmonology",
+  "year": 2022,
+  "doi": "10.1002/ppul.25719",
+  "source": "pubmed"
+ },
+ {
   "key": "pmid:34630432",
   "posted": 1633996800,
   "authors": [
@@ -28574,6 +28816,20 @@
   "last": "Patrick Tang"
  },
  {
+  "key": "pmid:34129040",
+  "posted": 1623801600,
+  "authors": [
+   "Karoliina Koivisto"
+  ],
+  "link": "https://doi.org/10.1093/infdis/jiab315",
+  "title": "Respiratory Syncytial Virus (RSV)-Specific Antibodies in Pregnant Women and Subsequent Risk of RSV Hospitalization in Young Infants",
+  "journal": "The Journal of infectious diseases",
+  "year": 2022,
+  "doi": "10.1093/infdis/jiab315",
+  "source": "pubmed",
+  "first": "Karoliina Koivisto"
+ },
+ {
   "key": "pmid:34125199",
   "posted": 1623715200,
   "authors": [
@@ -28674,6 +28930,19 @@
   "doi": "10.1097/MD.0000000000025763",
   "source": "pubmed",
   "last": "David Moore"
+ },
+ {
+  "key": "pmid:34103465",
+  "posted": 1623283200,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.12659/AJCR.931532",
+  "title": "Challenges in the Management of an Echis coloratus Adult Snakebite Victim at a Tertiary Care Hospital: A Case Report",
+  "journal": "The American journal of case reports",
+  "year": 2021,
+  "doi": "10.12659/AJCR.931532",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34091665",
@@ -30922,6 +31191,19 @@
   "doi": "10.1128/JCM.03278-20",
   "source": "pubmed",
   "last": "Patrick Tang"
+ },
+ {
+  "key": "pmid:33464019",
+  "posted": 1611100800,
+  "authors": [
+   "Bazlin Ramly"
+  ],
+  "link": "https://doi.org/10.1097/INF.0000000000003052",
+  "title": "Schools Closures During the COVID-19 Pandemic: A Catastrophic Global Situation",
+  "journal": "The Pediatric infectious disease journal",
+  "year": 2021,
+  "doi": "10.1097/INF.0000000000003052",
+  "source": "pubmed"
  },
  {
   "key": "pmid:33451069",

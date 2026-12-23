@@ -348,11 +348,16 @@ function initUBCPublications() {
         $("count").textContent =
             `${plural(hits.length, "paper")} · ${plural(authors.size, "author")}`;
 
+        // Every trainee is listed on the trainee view, papers or not (David, Dec 23, 2026)
+        const allTr = trOnly && !q && !$("site").value;
+
         if (trOnly) {
             $("count").textContent =
                 `${plural(hits.length, "paper")} · ` +
                 plural(
-                    [...authors].filter(a => trainees.has(a)).length,
+                    allTr
+                        ? trainees.size
+                        : [...authors].filter(a => trainees.has(a)).length,
                     "trainee"
                 );
         }
@@ -382,6 +387,12 @@ function initUBCPublications() {
                 }
             }
 
+            if (allTr) {
+                for (const t of trainees) {
+                    by[t] ||= [];
+                }
+            }
+
             const names = Object.keys(by).sort(byName);
 
             $("count").textContent =
@@ -392,7 +403,9 @@ function initUBCPublications() {
                     n,
                     n,
                     by[n],
-                    plural(by[n].length, "paper"),
+                    by[n].length
+                        ? plural(by[n].length, "paper")
+                        : "No papers yet",
                     n,
                     names.length === 1
                 )
@@ -405,10 +418,16 @@ function initUBCPublications() {
             trOnly
         ) {
 
-            html = flat(
-                hits.slice().sort(byDate),
-                p => p.year || "Undated"
-            );
+            html = (allTr
+                ? `<section class="author">
+                    <h2>Trainees<small>${plural(trainees.size, "trainee")}</small></h2>
+                    <div class="meta authors">${[...trainees].sort(byName).map(esc).join(", ")}</div>
+                   </section>`
+                : "") +
+                flat(
+                    hits.slice().sort(byDate),
+                    p => p.year || "Undated"
+                );
 
         // Collaboration
         } else if (sort === "collab") {
