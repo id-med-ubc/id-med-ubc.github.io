@@ -97,6 +97,21 @@
   "impact": 4.1
  },
  {
+  "key": "academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag858/9260448",
+  "posted": 1798034734,
+  "authors": [
+   "Daniel Leung"
+  ],
+  "link": "https://academic.oup.com/ofid/advance-article/doi/10.1093/ofid/ofag858/9260448",
+  "title": "Rule-Guided Prompting of Large Language Models for Clinical Symptom Extraction in Pediatric Diarrhea",
+  "journal": "Open Forum Infectious Diseases",
+  "year": 2026,
+  "doi": "10.1093/ofid/ofag858",
+  "oa": true,
+  "last": "Daniel Leung",
+  "impact": 1.6
+ },
+ {
   "key": "nature.com/articles/s41586-026-11422-6",
   "posted": 1797970010,
   "authors": [
