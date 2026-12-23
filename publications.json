@@ -5965,6 +5965,20 @@
   "impact": 4.4
  },
  {
+  "key": "pmid:41146639",
+  "posted": 1761609600,
+  "authors": [
+   "Yi Zhen Jia"
+  ],
+  "link": "https://doi.org/10.12688/mep.20786.2",
+  "title": "Evaluation of the \"Resident as teacher\" curriculum: a needs assessment in medical education at a large academic institution",
+  "journal": "MedEdPublish (2016)",
+  "year": 2025,
+  "doi": "10.12688/mep.20786.2",
+  "source": "pubmed",
+  "first": "Yi Zhen Jia"
+ },
+ {
   "key": "pmid:41142987",
   "posted": 1761523200,
   "authors": [
@@ -28882,6 +28896,19 @@
   "doi": "10.1097/MD.0000000000025763",
   "source": "pubmed",
   "last": "David Moore"
+ },
+ {
+  "key": "pmid:34103465",
+  "posted": 1623283200,
+  "authors": [
+   "Alhanouf Alanazi"
+  ],
+  "link": "https://doi.org/10.12659/AJCR.931532",
+  "title": "Challenges in the Management of an Echis coloratus Adult Snakebite Victim at a Tertiary Care Hospital: A Case Report",
+  "journal": "The American journal of case reports",
+  "year": 2021,
+  "doi": "10.12659/AJCR.931532",
+  "source": "pubmed"
  },
  {
   "key": "pmid:34091665",
