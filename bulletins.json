@@ -218,5 +218,31 @@
     "link": "https://doi.org/10.1186/s13293-026-01035-z"
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "items": [
+   {
+    "names": [
+     "Daniel Leung"
+    ],
+    "title": "Rule-Guided Prompting of Large Language Models for Clinical Symptom Extraction in Pediatric Diarrhea",
+    "journal": "Open Forum Infectious Diseases",
+    "year": 2026,
+    "link": "https://doi.org/10.1093/ofid/ofag858"
+   },
+   {
+    "names": [
+     "Manish Sadarangani",
+     "Ted Steiner",
+     "Chad Poloni",
+     "Laura Cook"
+    ],
+    "title": "In cancer patients, a real-world assessment of humoral and cellular immunity to COVID-19 vaccination: Lessons learned",
+    "journal": "Vaccine",
+    "year": 2027,
+    "link": "https://doi.org/10.1016/j.vaccine.2026.129471"
+   }
+  ]
  }
 ]
