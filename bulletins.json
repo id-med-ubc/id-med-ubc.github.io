@@ -244,5 +244,38 @@
     "link": "https://doi.org/10.1016/j.vaccine.2026.129471"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "items": [
+   {
+    "names": [
+     "Mary Kestler"
+    ],
+    "title": "Personalized Outreach and Equitable Treatment in Rheumatology",
+    "journal": "Annals of the Rheumatic Diseases",
+    "year": 2026,
+    "link": "https://doi.org/10.1016/j.ard.2026.10.2016"
+   },
+   {
+    "names": [
+     "Gregory Deans"
+    ],
+    "title": "Oral azithromycin and rifampicin for chronic suppression of a recurrent prosthetic joint infection: A case report",
+    "journal": "Diagnostic Microbiology and Infectious Disease",
+    "year": 2027,
+    "link": "https://doi.org/10.1016/j.diagmicrobio.2026.117856"
+   },
+   {
+    "names": [
+     "Josh Douglas",
+     "Jen Grant"
+    ],
+    "title": "Temporal changes in demographics, characteristics and treatments for patients enrolled in the Canadian treatments for COVID-19 trial: a retrospective analysis of a multicentre, randomised controlled trial",
+    "journal": "BMJ Open",
+    "year": 2026,
+    "link": "https://doi.org/10.1136/bmjopen-2025-112795"
+   }
+  ]
  }
 ]
