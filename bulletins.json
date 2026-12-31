@@ -291,5 +291,20 @@
     "link": "https://doi.org/10.3389/ftubr.2026.2069264"
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "items": [
+   {
+    "names": [
+     "Yossef Av-Gay"
+    ],
+    "title": "HCS DataExploreR—a graphical user interface for high content and microplate data analysis and visualization",
+    "journal": "BioTechniques",
+    "year": 2026,
+    "date": "2026-12-28",
+    "link": "https://doi.org/10.1080/07366205.2026.2781997"
+   }
+  ]
  }
 ]
